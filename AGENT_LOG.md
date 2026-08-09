@@ -1,5 +1,5 @@
 # Portfolio Enhancement Agent Log — jehadurre.me
-Last updated: 2026-08-01
+Last updated: 2026-08-02
 Stack: React + TypeScript + Vite + Supabase
 Domain: https://jehadurre.me
 
@@ -64,6 +64,7 @@ Domain: https://jehadurre.me
 
 | # | Date | Slug | Title | Category | Words |
 |---|------|------|-------|----------|-------|
+| 8 | 2026-08-02 | building-bengali-pdf-flutter-harfbuzz | Project Breakdown: Native Bengali PDF Generation in Flutter | Project | 802 |
 | 7 | 2026-08-01 | react-dark-mode-system-preference-localstorage | React Dark Mode: System Preference & LocalStorage Guide | Tutorial | 721 |
 | 6 | 2026-07-27 | the-state-of-web-performance-vite-react | The State of Web Performance: Vite, React, and the Death of Create React App | Industry | 938 |
 | 5 | 2026-07-26 | how-i-approached-multi-cloud-certifications | How I Approached Multi-Cloud Certifications as a Full-Stack Developer | Career | 843 |
@@ -77,7 +78,7 @@ Domain: https://jehadurre.me
 ## JEHAD'S DETECTED INTERESTS
 > Inferred from codebase — update if new info found
 - Tech stack: React, TypeScript, Vite, Supabase, Tailwind CSS, Framer Motion
-- Projects: Work in progress aimed at generating detailed images from Bangla textual descriptions using generative models. ML models for software engineering and data analysis.
+- Projects: Work in progress aimed at generating detailed images from Bangla textual descriptions using generative models. ML models for software engineering and data analysis. bengali_pdf (HarfBuzz-shaped, searchable Bengali PDF text for Flutter native platforms using Dart & C++).
 - Research areas: Machine Learning Approaches for Software Engineering
 - Certifications: AWS Certified Solutions Architect, Google Cloud Professional Developer, Certified Kubernetes Administrator, MongoDB Certified Developer, PMP, Machine Learning Specialization (Stanford)
 - Blog categories used: Tutorial, Project, Research, Tools, Industry, Career
@@ -87,6 +88,8 @@ Domain: https://jehadurre.me
 ## HUMAN ACTION REQUIRED / COMPLETED
 > Updated session status — all CLI & codebase tasks completed
 
+- 🚫 Run SQL insert script `blog-posts/drafts/building-bengali-pdf-flutter-harfbuzz.sql` in Supabase
+- 🚫 Create `public/blog/building-bengali-pdf-flutter-harfbuzz-cover.jpg` (1200x630px)
 - 🚫 Run SQL insert script `blog-posts/drafts/react-dark-mode-system-preference-localstorage.sql` in Supabase
 - 🚫 Create `public/blog/react-dark-mode-system-preference-localstorage-cover.jpg` (1200x630px)
 - ✅ Run SQL insert script `blog-posts/drafts/the-state-of-web-performance-vite-react.sql` in Supabase (Pushed via Supabase CLI) [2026-07-27]
@@ -100,6 +103,25 @@ Domain: https://jehadurre.me
 ---
 
 ## DAILY LOG
+
+### 2026-08-02 — Day 13 — WRITE MODE
+**Branch:** blog/building-bengali-pdf-flutter-harfbuzz-2026-08-02
+**PR:** blog: "Project Breakdown: Native Bengali PDF Generation in Flutter" — Project
+**Mode:** WRITE
+**Files changed:**
+- `content/blog/building-bengali-pdf-flutter-harfbuzz.md`: Created new project breakdown blog post.
+- `blog-posts/drafts/building-bengali-pdf-flutter-harfbuzz.sql`: Created SQL draft for the new blog post.
+
+**If WRITE:**
+- Post title: Project Breakdown: Native Bengali PDF Generation in Flutter
+- Slug: /blog/building-bengali-pdf-flutter-harfbuzz
+- Category: Project
+- Word count: 802
+- Primary keyword: flutter bengali pdf harfbuzz
+- File: content/blog/building-bengali-pdf-flutter-harfbuzz.md
+
+**Build:** pnpm lint ✅ | pnpm build ✅
+**Notes:** Wrote a deep dive post analyzing the 'bengali_pdf' project, focusing on how it leverages C++, Dart, and HarfBuzz to solve text shaping issues in Flutter for Bengali scripts. This touches on a unique engineering problem within the detected portfolio's scope.
 
 ### 2026-08-01 — Day 12 — BOTH MODE
 **Branch:** feat-blog/dark-mode-hook-and-post-2026-08-01
