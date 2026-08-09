@@ -49,3 +49,6 @@
 ## 2024-08-01 - Add Keyboard Shortcut Hints to Tooltips
 **Learning:** Users who primarily use a mouse may never discover global keyboard shortcuts (like Cmd/Ctrl + K) if they are not visually indicated.
 **Action:** Always include keyboard shortcut hints within the native `title` attribute or tooltip on elements that trigger the same action, improving discoverability for sighted users.
+## 2025-02-28 - Link Toggle Buttons to Content & Hide Icons
+**Learning:** Found a recurring pattern in this app's UI components (Header toggles, Search modal) where global toggle buttons lacked `aria-controls` bindings to their corresponding content, and inner SVG/Lucide icons were visible to screen readers, causing redundant or confusing announcements.
+**Action:** Always link toggle buttons to their expanding containers using `aria-controls="[id]"` and enforce `aria-hidden="true"` on internal decorative icons when the parent button already has a descriptive `aria-label`.
