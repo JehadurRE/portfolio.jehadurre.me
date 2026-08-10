@@ -121,3 +121,7 @@
 ## 2024-12-10 - Throttle scroll event listeners with requestAnimationFrame
 **Learning:** Unthrottled scroll event listeners that read layout properties (like `window.scrollY` or `document.body.scrollHeight`) can cause layout thrashing and severe scroll jank because they trigger synchronous style calculations on the main thread multiple times per frame.
 **Action:** Always wrap the callback inside `requestAnimationFrame` to ensure the layout readings and state updates only happen once per frame. Additionally, use `{ passive: true }` on the event listener to prevent it from blocking the browser's default scroll behavior.
+
+## 2024-12-11 - Combine Multiple Array Filters into a Single Pass
+**Learning:** Sequential `.filter()` calls on an array (e.g., `data.filter(cond1).filter(cond2)`) force the JavaScript engine to traverse the array multiple times, creating intermediate array allocations. This is an $O(k \times N)$ operation where $k$ is the number of filters. Additionally, if the first filter condition checks if a filter is active (e.g., `selectedTag === 'all' ? posts : posts.filter(...)`), and no filters are active, the original state array is passed by reference, leading to accidental state mutation if a mutating operation like `.sort()` follows.
+**Action:** Always combine multiple filter conditions into a single `.filter()` callback to ensure a single $O(N)$ pass. Doing this avoids intermediate allocations and guarantees a new array is returned, preventing accidental mutation of the original state array when sorting.

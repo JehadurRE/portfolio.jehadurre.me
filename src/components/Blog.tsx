@@ -59,22 +59,29 @@ const Blog: React.FC = () => {
 
   // Apply filters, search, and sorting
   const processedPosts = useMemo(() => {
-    let filtered = selectedTag === 'all'
-      ? posts
-      : posts.filter(post => post.tags.includes(selectedTag));
+    const query = searchQuery.trim().toLowerCase();
 
-    if (selectedCategory !== 'all') {
-      filtered = filtered.filter(post => (post.category || 'Uncategorized') === selectedCategory);
-    }
+    // ⚡ Bolt Performance Optimization:
+    // Combine multiple O(N) array filter iterations into a single O(N) pass.
+    // Also use [...posts] to avoid mutating the original array when sorting.
+    const filtered = posts.filter(post => {
+      // 1. Tag filter
+      if (selectedTag !== 'all' && !post.tags.includes(selectedTag)) return false;
 
-    if (searchQuery.trim() !== '') {
-      const query = searchQuery.toLowerCase();
-      filtered = filtered.filter(post =>
-        post.title.toLowerCase().includes(query) ||
-        post.excerpt.toLowerCase().includes(query) ||
-        post.tags.some(tag => tag.toLowerCase().includes(query))
-      );
-    }
+      // 2. Category filter
+      if (selectedCategory !== 'all' && (post.category || 'Uncategorized') !== selectedCategory) return false;
+
+      // 3. Search query filter
+      if (query !== '') {
+        const matchesQuery =
+          post.title.toLowerCase().includes(query) ||
+          post.excerpt.toLowerCase().includes(query) ||
+          post.tags.some(tag => tag.toLowerCase().includes(query));
+        if (!matchesQuery) return false;
+      }
+
+      return true;
+    });
 
     return filtered.sort((a, b) => {
       if (sortBy === 'latest') {
