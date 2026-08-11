@@ -14,6 +14,16 @@
             <link>https://jehadurre.me</link>
         </image>
         <copyright>All rights reserved 2026, Jehadur Rahman Emran</copyright>
+                <item>
+            <title><![CDATA[Project Breakdown: Building bijoy2unicode for Legacy Bengali Text Conversion]]></title>
+            <link>https://jehadurre.me/blog/project-breakdown-building-bijoy2unicode</link>
+            <guid isPermaLink="false">https://jehadurre.me/blog/project-breakdown-building-bijoy2unicode</guid>
+            <pubDate>Tue, 11 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A deep dive into the architecture and development of bijoy2unicode, a full-stack tool for converting legacy Bijoy and Sutonny MJ text to Unicode Bengali.]]></description>
+            <content:encoded><![CDATA[A deep dive into the architecture and development of bijoy2unicode, a full-stack tool for converting legacy Bijoy and Sutonny MJ text to Unicode Bengali.]]></content:encoded>
+            <author>emran.jehadur@gmail.com (Jehadur Rahman Emran)</author>
+            <enclosure url="https://jehadurre.me/blog/project-breakdown-building-bijoy2unicode-cover.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Building a Type-Safe Supabase Client in React with TypeScript]]></title>
             <link>https://jehadurre.me/blog/building-type-safe-supabase-client-react-typescript</link>
