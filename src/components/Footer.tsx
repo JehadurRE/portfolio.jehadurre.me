@@ -209,7 +209,11 @@ const Footer: React.FC = () => {
                 className="flex space-x-2"
                 onSubmit={handleNewsletterSubmit}
               >
+                <label htmlFor="newsletter-email" className="sr-only">
+                  Email address for newsletter
+                </label>
                 <input
+                  id="newsletter-email"
                   type="email"
                   maxLength={255}
                   placeholder="Your email"
