@@ -130,5 +130,15 @@
             <content:encoded><![CDATA[Discover advanced CSS techniques including Grid, Flexbox, and CSS Custom Properties to create stunning user interfaces.]]></content:encoded>
             <author>emran.jehadur@gmail.com (Jehadur Rahman Emran)</author>
         </item>
-    </channel>
+            <item>
+            <title><![CDATA[Project Breakdown: Building a Bijoy to Unicode Converter]]></title>
+            <link>https://jehadurre.me/blog/project-breakdown-bijoy2unicode</link>
+            <guid isPermaLink="false">https://jehadurre.me/blog/project-breakdown-bijoy2unicode</guid>
+            <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A deep dive into the architecture, challenges, and lessons learned while building a tool to convert legacy Bijoy / Sutonny MJ Bangla text to Unicode in the browser and Node.js.]]></description>
+            <content:encoded><![CDATA[A deep dive into the architecture, challenges, and lessons learned while building a tool to convert legacy Bijoy / Sutonny MJ Bangla text to Unicode in the browser and Node.js.]]></content:encoded>
+            <author>emran.jehadur@gmail.com (Jehadur Rahman Emran)</author>
+            <enclosure url="https://jehadurre.me/blog/project-breakdown-bijoy2unicode-cover.jpg" length="0" type="image/jpg"/>
+        </item>
+</channel>
 </rss>
