@@ -49,3 +49,6 @@
 ## 2024-08-01 - Add Keyboard Shortcut Hints to Tooltips
 **Learning:** Users who primarily use a mouse may never discover global keyboard shortcuts (like Cmd/Ctrl + K) if they are not visually indicated.
 **Action:** Always include keyboard shortcut hints within the native `title` attribute or tooltip on elements that trigger the same action, improving discoverability for sighted users.
+## 2024-08-12 - Added Visually Hidden Label for Newsletter Form
+**Learning:** The newsletter signup form input in `Footer.tsx` lacked an explicit associated `<label>` tag, relying only on `aria-label`, which is less robust for screen readers and breaks click-to-focus behavior.
+**Action:** Always include a visually hidden `<label>` with a matching `htmlFor` attribute pointing to the input's `id` for standalone form fields to ensure maximum accessibility and robust structural markup.
