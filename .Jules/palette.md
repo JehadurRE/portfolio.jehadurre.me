@@ -49,3 +49,6 @@
 ## 2024-08-01 - Add Keyboard Shortcut Hints to Tooltips
 **Learning:** Users who primarily use a mouse may never discover global keyboard shortcuts (like Cmd/Ctrl + K) if they are not visually indicated.
 **Action:** Always include keyboard shortcut hints within the native `title` attribute or tooltip on elements that trigger the same action, improving discoverability for sighted users.
+## 2024-10-27 - Hide decorative icons in buttons from screen readers
+**Learning:** Icons (like SVGs or Lucide icons) inside buttons that already have an `aria-label` or visible text create noise for screen reader users by being announced unnecessarily.
+**Action:** Always add `aria-hidden="true"` to decorative icons or loading spinners that reside inside buttons, especially when the button itself has an `aria-label` or accessible text that conveys its purpose or state.
