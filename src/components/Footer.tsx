@@ -228,7 +228,7 @@ const Footer: React.FC = () => {
                   aria-label="Subscribe to newsletter"
                 >
                   {isSubscribing ? (
-                    <RefreshCw className="w-4 h-4 animate-spin" />
+                    <RefreshCw className="w-4 h-4 animate-spin" aria-hidden="true" />
                   ) : (
                     'Subscribe'
                   )}
