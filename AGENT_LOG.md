@@ -1,5 +1,5 @@
 # Portfolio Enhancement Agent Log — jehadurre.me
-Last updated: 2026-08-01
+Last updated: 2026-08-14
 Stack: React + TypeScript + Vite + Supabase
 Domain: https://jehadurre.me
 
@@ -64,6 +64,7 @@ Domain: https://jehadurre.me
 
 | # | Date | Slug | Title | Category | Words |
 |---|------|------|-------|----------|-------|
+| 8 | 2026-08-14 | ats-optimized-resume-nextjs-react | Building an ATS-Optimized Resume Generator with Next.js and React | Project | 848 |
 | 7 | 2026-08-01 | react-dark-mode-system-preference-localstorage | React Dark Mode: System Preference & LocalStorage Guide | Tutorial | 721 |
 | 6 | 2026-07-27 | the-state-of-web-performance-vite-react | The State of Web Performance: Vite, React, and the Death of Create React App | Industry | 938 |
 | 5 | 2026-07-26 | how-i-approached-multi-cloud-certifications | How I Approached Multi-Cloud Certifications as a Full-Stack Developer | Career | 843 |
@@ -76,8 +77,8 @@ Domain: https://jehadurre.me
 
 ## JEHAD'S DETECTED INTERESTS
 > Inferred from codebase — update if new info found
-- Tech stack: React, TypeScript, Vite, Supabase, Tailwind CSS, Framer Motion
-- Projects: Work in progress aimed at generating detailed images from Bangla textual descriptions using generative models. ML models for software engineering and data analysis.
+- Tech stack: React, TypeScript, Vite, Supabase, Tailwind CSS, Framer Motion, Next.js
+- Projects: Work in progress aimed at generating detailed images from Bangla textual descriptions using generative models. ML models for software engineering and data analysis. atsresume (ATS-optimized resume generator).
 - Research areas: Machine Learning Approaches for Software Engineering
 - Certifications: AWS Certified Solutions Architect, Google Cloud Professional Developer, Certified Kubernetes Administrator, MongoDB Certified Developer, PMP, Machine Learning Specialization (Stanford)
 - Blog categories used: Tutorial, Project, Research, Tools, Industry, Career
@@ -87,6 +88,8 @@ Domain: https://jehadurre.me
 ## HUMAN ACTION REQUIRED / COMPLETED
 > Updated session status — all CLI & codebase tasks completed
 
+- 🚫 Run SQL insert script `blog-posts/drafts/ats-optimized-resume-nextjs-react.sql` in Supabase
+- 🚫 Create `public/blog/ats-optimized-resume-nextjs-react-cover.jpg` (1200x630px)
 - 🚫 Run SQL insert script `blog-posts/drafts/react-dark-mode-system-preference-localstorage.sql` in Supabase
 - 🚫 Create `public/blog/react-dark-mode-system-preference-localstorage-cover.jpg` (1200x630px)
 - ✅ Run SQL insert script `blog-posts/drafts/the-state-of-web-performance-vite-react.sql` in Supabase (Pushed via Supabase CLI) [2026-07-27]
@@ -100,6 +103,28 @@ Domain: https://jehadurre.me
 ---
 
 ## DAILY LOG
+
+### 2026-08-14 — Day 13 — WRITE MODE
+**Branch:** blog/ats-optimized-resume-nextjs-react-2026-08-14
+**PR:** blog: "Building an ATS-Optimized Resume Generator with Next.js and React" — Project
+**Mode:** WRITE
+**Files changed:**
+- `content/blog/ats-optimized-resume-nextjs-react.md`: Created new project deep dive blog post.
+- `blog-posts/drafts/ats-optimized-resume-nextjs-react.sql`: Created SQL draft for the new blog post.
+- `AGENT_LOG.md`: Updated with the new blog post and human action items.
+- `public/sitemap.xml`: Appended new blog post route.
+- `public/rss.xml`: Appended new blog post to RSS feed.
+
+**If WRITE:**
+- Post title: Building an ATS-Optimized Resume Generator with Next.js and React
+- Slug: /blog/ats-optimized-resume-nextjs-react
+- Category: Project
+- Word count: 848
+- Primary keyword: ATS-optimized resume, Next.js, React
+- File: content/blog/ats-optimized-resume-nextjs-react.md
+
+**Build:** pnpm lint ✅ | pnpm build ✅
+**Notes:** Generated a comprehensive deep dive on building an ATS-optimized resume generator with Next.js and React, inspired by the atsresume project. Focuses on semantic HTML for successful parsing and data structure management.
 
 ### 2026-08-01 — Day 12 — BOTH MODE
 **Branch:** feat-blog/dark-mode-hook-and-post-2026-08-01
