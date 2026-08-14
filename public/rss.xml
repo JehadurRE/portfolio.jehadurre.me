@@ -130,5 +130,15 @@
             <content:encoded><![CDATA[Discover advanced CSS techniques including Grid, Flexbox, and CSS Custom Properties to create stunning user interfaces.]]></content:encoded>
             <author>emran.jehadur@gmail.com (Jehadur Rahman Emran)</author>
         </item>
+        <item>
+            <title><![CDATA[Building an ATS-Optimized Resume Generator with Next.js and React]]></title>
+            <link>https://jehadurre.me/blog/ats-optimized-resume-nextjs-react</link>
+            <guid isPermaLink="false">https://jehadurre.me/blog/ats-optimized-resume-nextjs-react</guid>
+            <pubDate>Fri, 14 Aug 2026 05:41:32 GMT</pubDate>
+            <description><![CDATA[A deep dive into creating a resume builder that parses perfectly in Applicant Tracking Systems using modern Next.js and React techniques.]]></description>
+            <content:encoded><![CDATA[A deep dive into creating a resume builder that parses perfectly in Applicant Tracking Systems using modern Next.js and React techniques.]]></content:encoded>
+            <author>emran.jehadur@gmail.com (Jehadur Rahman Emran)</author>
+            <enclosure url="https://jehadurre.me/blog/ats-optimized-resume-nextjs-react-cover.jpg" length="0" type="image/jpg"/>
+        </item>
     </channel>
 </rss>
