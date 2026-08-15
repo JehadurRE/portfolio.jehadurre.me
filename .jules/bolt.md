@@ -121,3 +121,6 @@
 ## 2024-12-10 - Throttle scroll event listeners with requestAnimationFrame
 **Learning:** Unthrottled scroll event listeners that read layout properties (like `window.scrollY` or `document.body.scrollHeight`) can cause layout thrashing and severe scroll jank because they trigger synchronous style calculations on the main thread multiple times per frame.
 **Action:** Always wrap the callback inside `requestAnimationFrame` to ensure the layout readings and state updates only happen once per frame. Additionally, use `{ passive: true }` on the event listener to prevent it from blocking the browser's default scroll behavior.
+## 2025-02-23 - Prevent sequential O(N) Array Filters in useMemo replacements
+**Learning:** In the `Blog.tsx` component, chaining multiple `.filter()` calls inside `useMemo` forces $O(k \times N)$ array iterations (where $k$ is the number of filter conditions applied and $N$ is the dataset length).
+**Action:** When applying multiple filtering criteria to an array, combine the conditions into a single pass `.filter()` operation to reduce iteration overhead and optimize performance.
