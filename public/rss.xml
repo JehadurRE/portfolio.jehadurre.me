@@ -130,5 +130,15 @@
             <content:encoded><![CDATA[Discover advanced CSS techniques including Grid, Flexbox, and CSS Custom Properties to create stunning user interfaces.]]></content:encoded>
             <author>emran.jehadur@gmail.com (Jehadur Rahman Emran)</author>
         </item>
+        <item>
+            <title><![CDATA[Optimizing Bangla Text Processing for the Web]]></title>
+            <link>https://jehadurre.me/blog/optimizing-bangla-text-processing</link>
+            <guid isPermaLink="false">https://jehadurre.me/blog/optimizing-bangla-text-processing</guid>
+            <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Learn how to handle legacy Bijoy text, PDF text shaping, and contextual spell checking for Bangla in modern web applications using JavaScript and Python.]]></description>
+            <content:encoded><![CDATA[Learn how to handle legacy Bijoy text, PDF text shaping, and contextual spell checking for Bangla in modern web applications using JavaScript and Python.]]></content:encoded>
+            <author>emran.jehadur@gmail.com (Jehadur Rahman Emran)</author>
+            <enclosure url="https://jehadurre.me/blog/optimizing-bangla-text-processing-cover.jpg" length="0" type="image/jpg"/>
+        </item>
     </channel>
 </rss>

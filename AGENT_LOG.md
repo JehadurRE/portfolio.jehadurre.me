@@ -1,5 +1,5 @@
 # Portfolio Enhancement Agent Log — jehadurre.me
-Last updated: 2026-08-01
+Last updated: 2026-08-15
 Stack: React + TypeScript + Vite + Supabase
 Domain: https://jehadurre.me
 
@@ -64,6 +64,7 @@ Domain: https://jehadurre.me
 
 | # | Date | Slug | Title | Category | Words |
 |---|------|------|-------|----------|-------|
+| 8 | 2026-08-15 | optimizing-bangla-text-processing | Optimizing Bangla Text Processing for the Web | Project | 910 |
 | 7 | 2026-08-01 | react-dark-mode-system-preference-localstorage | React Dark Mode: System Preference & LocalStorage Guide | Tutorial | 721 |
 | 6 | 2026-07-27 | the-state-of-web-performance-vite-react | The State of Web Performance: Vite, React, and the Death of Create React App | Industry | 938 |
 | 5 | 2026-07-26 | how-i-approached-multi-cloud-certifications | How I Approached Multi-Cloud Certifications as a Full-Stack Developer | Career | 843 |
@@ -87,6 +88,8 @@ Domain: https://jehadurre.me
 ## HUMAN ACTION REQUIRED / COMPLETED
 > Updated session status — all CLI & codebase tasks completed
 
+- 🚫 Run SQL insert script `blog-posts/drafts/optimizing-bangla-text-processing.sql` in Supabase
+- 🚫 Create `public/blog/optimizing-bangla-text-processing-cover.jpg` (1200x630px)
 - 🚫 Run SQL insert script `blog-posts/drafts/react-dark-mode-system-preference-localstorage.sql` in Supabase
 - 🚫 Create `public/blog/react-dark-mode-system-preference-localstorage-cover.jpg` (1200x630px)
 - ✅ Run SQL insert script `blog-posts/drafts/the-state-of-web-performance-vite-react.sql` in Supabase (Pushed via Supabase CLI) [2026-07-27]
@@ -100,6 +103,25 @@ Domain: https://jehadurre.me
 ---
 
 ## DAILY LOG
+
+### 2026-08-15 — Day 13 — WRITE MODE
+**Branch:** blog/optimizing-bangla-text-processing-2026-08-15
+**PR:** blog: "Optimizing Bangla Text Processing for the Web" — Project
+**Mode:** WRITE
+**Files changed:**
+- `content/blog/optimizing-bangla-text-processing.md`: Created new project blog post.
+- `blog-posts/drafts/optimizing-bangla-text-processing.sql`: Created SQL draft.
+
+**If WRITE:**
+- Post title: Optimizing Bangla Text Processing for the Web
+- Slug: /blog/optimizing-bangla-text-processing
+- Category: Project
+- Word count: 910
+- Primary keyword: bangla text processing
+- File: content/blog/optimizing-bangla-text-processing.md
+
+**Build:** pnpm lint ✅ | pnpm build ✅
+**Notes:** Wrote a deep dive into Bangla text processing covering Bijoy to Unicode conversion, PDF text shaping, and contextual spell checking, directly reflecting Jehad's GitHub repositories.
 
 ### 2026-08-01 — Day 12 — BOTH MODE
 **Branch:** feat-blog/dark-mode-hook-and-post-2026-08-01
