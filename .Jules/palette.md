@@ -49,3 +49,6 @@
 ## 2024-08-01 - Add Keyboard Shortcut Hints to Tooltips
 **Learning:** Users who primarily use a mouse may never discover global keyboard shortcuts (like Cmd/Ctrl + K) if they are not visually indicated.
 **Action:** Always include keyboard shortcut hints within the native `title` attribute or tooltip on elements that trigger the same action, improving discoverability for sighted users.
+## 2026-10-25 - Link UI Toggles and Hide Decorative Icons
+**Learning:** Decorative icons inside buttons that already have an explicit `aria-label` create redundant noise for screen reader users. Additionally, UI toggle buttons (like mobile menus or search modals) fail to explicitly convey their relationship to the content they control without proper ARIA attributes.
+**Action:** Always add `aria-hidden="true"` to decorative icons inside labeled buttons. For UI toggles, always link the button to its target container using `aria-controls="[id]"` and ensure it has an `aria-expanded` state.
