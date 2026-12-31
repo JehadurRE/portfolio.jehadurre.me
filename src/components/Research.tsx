@@ -1,4 +1,5 @@
 import React from 'react';
+import Section3D from './three/Section3D';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { BookOpen, ExternalLink, Users, Calendar, Award } from 'lucide-react';
@@ -124,6 +125,7 @@ const Research: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
+          <div className="section-3d-wrap"><Section3D shape="sphere" /></div>
           <h2 id="research-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-gradient">
             Jehad Urre's Research & Publications
           </h2>

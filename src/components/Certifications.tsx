@@ -7,6 +7,8 @@ import { Helmet } from 'react-helmet-async';
 import { certificationsApi, achievementsApi, type Certification, type Achievement } from '../lib/supabase';
 import Skeleton from 'react-loading-skeleton';
 import LazyImage from './LazyImage';
+import Section3D from './three/Section3D';
+import { fallbackCertifications, fallbackAchievements } from '../data/portfolio';
 import { sanitizeUrl } from '../utils/sanitizeUrl';
 
 const SKELETON_ITEMS = [1, 2, 3, 4, 5, 6];
@@ -49,11 +51,12 @@ const Certifications: React.FC = () => {
         achievementsApi.getAll()
       ]);
 
-      setCertifications(certsData);
-      setAchievements(achievementsData);
+      setCertifications(certsData.length > 0 ? certsData : fallbackCertifications);
+      setAchievements(achievementsData.length > 0 ? achievementsData : fallbackAchievements);
     } catch (err: unknown) {
       console.error('Error fetching data:', err);
-      setError('Failed to load content. Please try again later.');
+      setCertifications(fallbackCertifications);
+      setAchievements(fallbackAchievements);
     } finally {
       setLoading(false);
     }
@@ -187,6 +190,7 @@ const Certifications: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
+          <div className="section-3d-wrap"><Section3D shape="dodecahedron" /></div>
           <h2 id="certifications-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-gradient">
             Jehad Urre's Certifications & Achievements
           </h2>

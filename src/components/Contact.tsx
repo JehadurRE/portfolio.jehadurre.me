@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import Section3D from './three/Section3D';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Send, MapPin, Phone, Mail, Github, Linkedin, Twitter } from 'lucide-react';
@@ -131,6 +132,7 @@ const Contact: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
+          <div className="section-3d-wrap"><Section3D shape="bloom" /></div>
           <h2 id="contact-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-gradient">
             Get In Touch with Jehad Urre
           </h2>

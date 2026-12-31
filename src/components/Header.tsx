@@ -71,7 +71,7 @@ const Header: React.FC = () => {
               alt="Jehadur Rahman Emran"
               className="w-8 h-8 rounded-full ring-2 ring-primary-500/20"
             />
-            <span className="font-bold text-lg text-gradient">JehadurRE</span>
+            <span className="font-bold text-lg text-gradient">JehadurRE.me</span>
           </motion.a>
 
           {/* Desktop Navigation */}

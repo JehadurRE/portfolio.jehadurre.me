@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import Section3D from './three/Section3D';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { ActivityCalendar, ThemeInput } from 'react-activity-calendar';
@@ -23,8 +24,8 @@ interface RepoData {
 // Hoist static `explicitTheme` object outside the component body to prevent it
 // from being recreated on every render, which avoids unnecessary re-renders of ActivityCalendar.
 const explicitTheme: ThemeInput = {
-  light: ['#f0fdf4', '#dcfce7', '#86efac', '#22c55e', '#166534'],
-  dark: ['#1e293b', '#064e3b', '#059669', '#10b981', '#34d399'],
+  light: ['#fdf2f8', '#fbcfe8', '#f472b6', '#db2777', '#f59e0b'],
+  dark: ['#2b0b1e', '#831843', '#db2777', '#f472b6', '#fbbf24'],
 };
 
 const GithubActivity: React.FC = () => {
@@ -152,6 +153,7 @@ const GithubActivity: React.FC = () => {
       className="mt-16 w-full"
     >
       <div className="glass-card p-6 md:p-8 rounded-2xl w-full">
+        <div className="section-3d-wrap"><Section3D shape="cube" /></div>
         <h3 className="text-2xl font-bold mb-6 text-secondary-800 dark:text-secondary-200 text-center">
           GitHub Activity
         </h3>

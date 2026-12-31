@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo } from "react";
+import Section3D from './three/Section3D';
 import { formatDate } from '../utils/dateUtils';
 import { motion, AnimatePresence } from "framer-motion";
 import { useInView } from "react-intersection-observer";
@@ -75,6 +76,7 @@ const Projects: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
+          <div className="section-3d-wrap"><Section3D shape="torusKnot" /></div>
           <h2 id="projects-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-gradient">
             Jehad Urre's Featured Projects
           </h2>

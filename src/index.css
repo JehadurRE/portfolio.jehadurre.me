@@ -122,3 +122,13 @@
 ::-webkit-scrollbar-thumb:hover {
   @apply bg-primary-400 dark:bg-primary-500;
 }
+/* New-generation 3D portfolio */
+:root{--blossom:#ec4899;--blossom-text:#db2777;--blossom-dark:#f9a8d4;--plum:#2b0b1e;--plum-deep:#14060d;--amber:#f59e0b}
+.hero-3d{background:radial-gradient(900px 600px at 82% 18%,rgba(236,72,153,.28),transparent 60%),radial-gradient(700px 500px at 8% 90%,rgba(245,158,11,.14),transparent 55%),linear-gradient(160deg,#14060d 0%,#2b0b1e 55%,#14060d 100%);color:#fdf2f8}
+.hero-3d::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(20,6,13,.72),rgba(20,6,13,.18) 55%,transparent),linear-gradient(0deg,rgba(20,6,13,.65),transparent 45%)}
+@media(max-width:767px){.hero-3d::after{background:linear-gradient(0deg,rgba(20,6,13,.82),rgba(20,6,13,.25) 60%,rgba(20,6,13,.35))}}
+.hero-copy{text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.section-3d-wrap{display:flex;justify-content:center;margin-bottom:1rem}
+.card-3d{transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease}
+@media(hover:hover) and (pointer:fine){.card-3d:hover{transform:perspective(900px) rotateX(2deg) rotateY(-2deg) translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.card-3d{transition:none}.card-3d:hover{transform:none}}
