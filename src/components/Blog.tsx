@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import Section3D from './three/Section3D';
 import { formatDate } from '../utils/dateUtils';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
@@ -177,6 +178,7 @@ const Blog: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
+          <div className="section-3d-wrap"><Section3D shape="torus" /></div>
           <h2 id="blog-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-gradient">
             Jehad Urre's Blog & Insights
           </h2>

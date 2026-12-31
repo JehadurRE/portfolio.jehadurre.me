@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import decodeBase64UTF8 from '../utils/DecodeUTF';
+import { curatedProjects } from '../data/portfolio';
 
 export interface Project {
   id: number;
@@ -37,61 +38,25 @@ export const useProjects = () => {
         );
         const data = await response.json();
 
-        const filteredProjects = data
-          .filter(
-            (repo: Project) =>
-              repo.topics?.includes("jehadurre") ||
-              repo.stargazers_count > 0 ||
-              repo.forks_count > 0 ||
-              repo.description?.toLowerCase().includes("portfolio") ||
-              ["javascript", "typescript", "python", "react"].includes(
-                repo.language?.toLowerCase()
-              )
-          )
-          .slice(0, 12);
-
-        setProjects(filteredProjects);
+        const liveByName = new Map<string, Project>(
+          (Array.isArray(data) ? data : []).map((repo: Project) => [repo.name.toLowerCase(), repo])
+        );
+        // Curated order first (flagship first, bangla-normalize 13th), enriched
+        // with live GitHub data when available; then any other live repos.
+        const merged: Project[] = curatedProjects.map((curated) => {
+          const live = liveByName.get(curated.name.toLowerCase());
+          return live ? { ...curated, ...live, description: live.description || curated.description } : curated;
+        });
+        const seen = new Set(merged.map((project) => project.name.toLowerCase()));
+        for (const repo of (Array.isArray(data) ? data : []) as Project[]) {
+          if (!seen.has(repo.name.toLowerCase()) && (repo.topics?.includes('jehadurre') || repo.stargazers_count > 0)) {
+            merged.push(repo);
+          }
+        }
+        setProjects(merged);
       } catch (error: unknown) {
         console.error("Error fetching projects:", error);
-        setProjects([
-          {
-            id: 1,
-            name: "Portfolio Website",
-            description: "Modern portfolio website built with React, TypeScript, and Framer Motion",
-            html_url: "https://github.com/JehadurRE/portfolio",
-            homepage: "https://jehadur.dev",
-            stargazers_count: 15,
-            forks_count: 3,
-            language: "TypeScript",
-            topics: ["portfolio", "react", "typescript"],
-            updated_at: "2024-01-15T00:00:00Z",
-            owner: { login: "JehadurRE" },
-          },
-          {
-            id: 2,
-            name: "Research Management System",
-            description: "Full-stack application for managing research papers and collaborations",
-            html_url: "https://github.com/JehadurRE/research-system",
-            stargazers_count: 8,
-            forks_count: 2,
-            language: "JavaScript",
-            topics: ["research", "nodejs", "mongodb"],
-            updated_at: "2024-01-10T00:00:00Z",
-            owner: { login: "JehadurRE" },
-          },
-          {
-            id: 3,
-            name: "Machine Learning Toolkit",
-            description: "Collection of ML algorithms and data preprocessing utilities",
-            html_url: "https://github.com/JehadurRE/ml-toolkit",
-            stargazers_count: 12,
-            forks_count: 5,
-            language: "Python",
-            topics: ["machine-learning", "python", "data-science"],
-            updated_at: "2024-01-05T00:00:00Z",
-            owner: { login: "JehadurRE" },
-          },
-        ]);
+        setProjects(curatedProjects);
       } finally {
         setLoading(false);
       }

@@ -6,6 +6,8 @@ import { Code, Zap, Users, Award, BookOpen, Lightbulb, Download, Database, Star 
 import { skillsApi, type Skill } from '../lib/supabase';
 import { getIconComponent, getProficiencyText } from '../utils/skillUtils';
 import GithubActivity from './GithubActivity';
+import Section3D from './three/Section3D';
+import { fallbackSkills } from '../data/portfolio';
 
 // ⚡ Bolt Performance Optimization:
 // Move static arrays outside component function body to prevent recreation on every render.
@@ -25,6 +27,7 @@ const achievements = [
     { id: 'database', label: 'Database', icon: Database },
     { id: 'tools', label: 'Tools', icon: Award },
     { id: 'research', label: 'Research', icon: BookOpen },
+    { id: 'mobile', label: 'Mobile', icon: Code },
   ] as const;
 
   const skillsraw: Skill[] = [
@@ -55,7 +58,7 @@ const About: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<string>('frontend');
 
   const displayedSkills = React.useMemo(() => {
-    const source = skills.length > 0 ? skills : skillsraw;
+    const source = skills.length > 0 ? skills : [...fallbackSkills, ...skillsraw];
     return source.filter(skill => skill.category === activeCategory);
   }, [skills, activeCategory]);
 
@@ -93,6 +96,7 @@ const About: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
+          <div className="section-3d-wrap"><Section3D shape="icosahedron" /></div>
           <h2 id="about-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-gradient">
             About Jehad Urre
           </h2>

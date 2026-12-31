@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { blogApi, type BlogPost } from '../lib/supabase';
+import { fallbackBlogPosts } from '../data/portfolio';
 
 export const useBlogPosts = () => {
   const [posts, setPosts] = useState<BlogPost[]>([]);
@@ -11,10 +12,10 @@ export const useBlogPosts = () => {
       setLoading(true);
       setError(null);
       const data = await blogApi.getPublished();
-      setPosts(data);
+      setPosts(data.length > 0 ? data : fallbackBlogPosts);
     } catch (err: unknown) {
       console.error('Error fetching blog posts:', err);
-      setError('Failed to load blog posts. Please try again later.');
+      setPosts(fallbackBlogPosts);
     } finally {
       setLoading(false);
     }
