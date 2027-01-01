@@ -9,6 +9,7 @@ import {
   sortJourneyEntries,
 } from "@/lib/journey";
 import { siteUrl } from "@/lib/site-url";
+import { ArrowUpRightIcon, EyeIcon } from "./Icons";
 import { PreviewModal, type PreviewModalData } from "./PreviewModal";
 import styles from "./JourneyTimeline.module.css";
 
@@ -209,11 +210,14 @@ export function JourneyTimeline({
                           onClick={() => setPreviewEntry(entry)}
                           type="button"
                         >
-                          {hasMedia
-                            ? entry.previewMedia && entry.previewMedia.length > 1
-                              ? `Preview (${entry.previewMedia.length} files)`
-                              : "Preview certificate"
-                            : "Preview details"}
+                          <EyeIcon size={14} />
+                          <span>
+                            {hasMedia
+                              ? entry.previewMedia && entry.previewMedia.length > 1
+                                ? `Preview (${entry.previewMedia.length} files)`
+                                : "Preview certificate"
+                              : "Preview details"}
+                          </span>
                         </button>
 
                         {entry.evidence && entry.evidence.length > 0 ? (
@@ -225,8 +229,12 @@ export function JourneyTimeline({
                                 rel="noreferrer noopener"
                                 target="_blank"
                               >
-                                {evidence.label}
-                                <span className={styles.externalNote}> (external)</span>
+                                <span>{evidence.label}</span>
+                                <span className="sr-only"> (external)</span>
+                                <ArrowUpRightIcon
+                                  className={styles.externalIcon}
+                                  size={13}
+                                />
                               </a>
                             ))}
                           </div>

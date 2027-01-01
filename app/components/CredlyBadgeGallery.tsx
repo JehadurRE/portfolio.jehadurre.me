@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import type { Credential } from "@/content";
 import { formatPortfolioDate } from "@/lib/journey";
 import { siteUrl } from "@/lib/site-url";
+import { ArrowUpRightIcon, EyeIcon } from "./Icons";
 import { PreviewModal, type PreviewModalData } from "./PreviewModal";
 import styles from "./CredlyBadgeGallery.module.css";
 
@@ -127,7 +128,9 @@ export function CredlyBadgeGallery({
             rel="noreferrer noopener"
             target="_blank"
           >
-            View Credly profile ({credlyBadges.length} badges, external)
+            <span>View Credly profile ({credlyBadges.length} badges)</span>
+            <span className="sr-only"> (external)</span>
+            <ArrowUpRightIcon className={styles.externalIcon} size={14} />
           </a>
         ) : null}
       </div>
@@ -183,7 +186,8 @@ export function CredlyBadgeGallery({
                           onClick={() => setPreviewCredential(badge)}
                           type="button"
                         >
-                          Preview
+                          <EyeIcon size={13} />
+                          <span>Preview</span>
                         </button>
                         {badge.verification ? (
                           <a
@@ -192,8 +196,15 @@ export function CredlyBadgeGallery({
                             rel="noreferrer noopener"
                             target="_blank"
                           >
-                            {badge.verification.label}
-                            <span className={styles.externalNote}> (external)</span>
+                            <span>Verify</span>
+                            <span className="sr-only">
+                              {" "}
+                              on Credly (external)
+                            </span>
+                            <ArrowUpRightIcon
+                              className={styles.externalIcon}
+                              size={13}
+                            />
                           </a>
                         ) : null}
                       </div>
@@ -277,7 +288,8 @@ export function CredlyBadgeGallery({
                         onClick={() => setPreviewCredential(credential)}
                         type="button"
                       >
-                        {credential.imageUrl ? "Preview" : "Details"}
+                        <EyeIcon size={13} />
+                        <span>{credential.imageUrl ? "Preview" : "Details"}</span>
                       </button>
                       {credential.verification ? (
                         <a
@@ -286,8 +298,12 @@ export function CredlyBadgeGallery({
                           rel="noreferrer noopener"
                           target="_blank"
                         >
-                          {credential.verification.label}
-                          <span className={styles.externalNote}> (external)</span>
+                          <span>{credential.verification.label}</span>
+                          <span className="sr-only"> (external)</span>
+                          <ArrowUpRightIcon
+                            className={styles.externalIcon}
+                            size={13}
+                          />
                         </a>
                       ) : (
                         <p className={styles.verificationUnavailable}>

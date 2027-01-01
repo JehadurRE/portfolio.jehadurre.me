@@ -8,7 +8,10 @@ import { siteUrl } from "@/lib/site-url";
 import { sortWritingEntries, writingStatusLabels } from "@/lib/writing";
 import { ContactProviderPanel } from "./contact/ContactProviderPanel";
 import { CredlyBadgeGallery } from "./CredlyBadgeGallery";
+import { ArrowDownIcon, ArrowUpRightIcon, DownloadIcon } from "./Icons";
 import { JourneyTimeline } from "./JourneyTimeline";
+import { ScrollDepthObserver } from "./ScrollDepthObserver";
+import { SectionRail } from "./SectionRail";
 import { SelectedWorkSection } from "./SelectedWork";
 import { SkillStackExplorer } from "./SkillStackExplorer";
 import { SignatureExperienceLoader } from "./signature/SignatureExperienceLoader";
@@ -38,12 +41,18 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
 
   return (
     <a
+      className={isExternal ? styles.externalAnchor : undefined}
       href={href}
       rel={isExternal ? "noreferrer noopener" : undefined}
       target={isExternal ? "_blank" : undefined}
     >
-      {children}
-      {isExternal ? <span className={styles.externalNote}> (external)</span> : null}
+      <span>{children}</span>
+      {isExternal ? (
+        <>
+          <span className="sr-only"> (external)</span>
+          <ArrowUpRightIcon className={styles.externalIcon} size={13} />
+        </>
+      ) : null}
     </a>
   );
 }
@@ -94,10 +103,12 @@ export function IntroductionSection() {
 
           <nav className={styles.primaryActions} aria-label="Primary actions">
             <a className={styles.primaryAction} href="#selected-work">
-              View selected work
+              <span>View selected work</span>
+              <ArrowDownIcon className={styles.actionIcon} size={15} />
             </a>
             <a className={styles.secondaryAction} href={siteUrl(profile.resumePath)}>
-              Download résumé
+              <DownloadIcon className={styles.actionIcon} size={15} />
+              <span>Download résumé</span>
             </a>
             <a className={styles.textAction} href="#contact">
               Start a conversation
@@ -277,22 +288,26 @@ export function ResearchSection() {
           </Link>
           {scholar ? (
             <a
-              className={styles.secondaryAction}
+              className={`${styles.secondaryAction} ${styles.externalAnchor}`}
               href={scholar.url}
               rel="noreferrer noopener"
               target="_blank"
             >
-              Google Scholar (external)
+              <span>Google Scholar</span>
+              <span className="sr-only"> (external)</span>
+              <ArrowUpRightIcon className={styles.externalIcon} size={14} />
             </a>
           ) : null}
           {researchGate ? (
             <a
-              className={styles.secondaryAction}
+              className={`${styles.secondaryAction} ${styles.externalAnchor}`}
               href={researchGate.url}
               rel="noreferrer noopener"
               target="_blank"
             >
-              ResearchGate (external)
+              <span>ResearchGate</span>
+              <span className="sr-only"> (external)</span>
+              <ArrowUpRightIcon className={styles.externalIcon} size={14} />
             </a>
           ) : null}
         </div>
@@ -503,6 +518,7 @@ export function ContactSection() {
 export default function HomeNarrative() {
   return (
     <>
+      <ScrollDepthObserver />
       <IntroductionSection />
       <SelectedWorkSection />
       <CapabilitiesSection />
@@ -510,6 +526,7 @@ export default function HomeNarrative() {
       <JourneySection />
       <WritingAndCredentialsSection />
       <ContactSection />
+      <SectionRail />
     </>
   );
 }

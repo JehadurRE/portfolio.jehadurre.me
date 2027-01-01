@@ -4,6 +4,8 @@ import { siteUrl } from "@/lib/site-url";
 import { CaseStudyPreviewButton } from "./CaseStudyPreviewButton";
 import { EngagementLink } from "./EngagementLink";
 import { GithubActivityShowcase } from "./GithubActivityShowcase";
+import { ArrowUpRightIcon } from "./Icons";
+import { InteractiveCard } from "./InteractiveCard";
 import styles from "./SelectedWork.module.css";
 
 const previewLayouts = ["lead", "offset", "matrix", "dossier"] as const;
@@ -31,8 +33,9 @@ function EvidenceAnchor({
 }) {
   const content = (
     <>
-      {evidence.label}
-      <span className={styles.externalNote}> (external)</span>
+      <span>{evidence.label}</span>
+      <span className="sr-only"> (external)</span>
+      <ArrowUpRightIcon className={styles.externalIcon} size={13} />
     </>
   );
 
@@ -42,7 +45,8 @@ function EvidenceAnchor({
         event="open_repository"
         eventMetadata={{ projectSlug }}
         href={evidence.url}
-        rel="noreferrer"
+        rel="noreferrer noopener"
+        target="_blank"
       >
         {content}
       </EngagementLink>
@@ -50,7 +54,7 @@ function EvidenceAnchor({
   }
 
   return (
-    <a href={evidence.url} rel="noreferrer">
+    <a href={evidence.url} rel="noreferrer noopener" target="_blank">
       {content}
     </a>
   );
@@ -131,10 +135,12 @@ export function SelectedWorkSection() {
             };
 
             return (
-              <article
+              <InteractiveCard
+                as="article"
                 className={`${styles.workItem} ${styles[layout]}`}
                 id={`project-${project.slug}`}
                 key={project.slug}
+                maxTilt={2.4}
               >
                 <div className={styles.projectIntro}>
                   <div className={styles.recordMeta}>
@@ -222,7 +228,7 @@ export function SelectedWorkSection() {
                     </ul>
                   </section>
                 </div>
-              </article>
+              </InteractiveCard>
             );
           })}
         </div>

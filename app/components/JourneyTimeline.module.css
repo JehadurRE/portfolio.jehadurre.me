@@ -319,10 +319,23 @@
 }
 
 .links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
   color: var(--color-accent);
   font-size: var(--font-size-small);
   font-weight: 620;
   text-underline-offset: 0.24em;
+}
+
+.links a:hover .externalIcon {
+  transform: translate(2px, -2px);
+}
+
+.externalIcon {
+  flex: 0 0 auto;
+  opacity: 0.85;
+  transition: transform var(--duration-fast) var(--ease-standard);
 }
 
 .thumbPreview {

@@ -30,6 +30,7 @@
   display: inline-flex;
   min-block-size: var(--touch-target-min);
   align-items: center;
+  gap: 0.35rem;
   padding: 0.55rem 1.05rem;
   border: 1px solid var(--color-accent);
   border-radius: 999px;
@@ -37,6 +38,9 @@
   font-size: var(--font-size-small);
   font-weight: 620;
   text-decoration: none;
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
 }
 
 .credlyLink:hover {
@@ -125,14 +129,18 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
   gap: 0.45rem 0.75rem;
-  margin-block-start: 0.2rem;
+  margin-block-start: 0.35rem;
+  padding-block-start: 0.5rem;
+  border-block-start: 1px solid color-mix(in srgb, var(--color-border) 55%, transparent);
 }
 
 .previewChip {
   display: inline-flex;
   min-block-size: 2rem;
   align-items: center;
+  gap: 0.32rem;
   padding: 0.24rem 0.72rem;
   border: 1px solid color-mix(in srgb, var(--color-accent) 42%, var(--color-border));
   border-radius: 999px;
@@ -142,6 +150,10 @@
   font-size: 0.76rem;
   font-weight: 630;
   cursor: pointer;
+  transition:
+    border-color var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
 }
 
 .previewChip:hover {
@@ -354,16 +366,22 @@
   display: inline-flex;
   min-block-size: var(--touch-target-min);
   align-items: center;
+  gap: 0.28rem;
   color: var(--color-accent);
   font-size: var(--font-size-small);
   font-weight: 620;
   text-underline-offset: 0.24em;
 }
 
-.externalNote {
-  font-size: 0.76em;
-  font-weight: 450;
-  color: var(--color-ink-muted);
+.verifyLink:hover .externalIcon,
+.credlyLink:hover .externalIcon {
+  transform: translate(2px, -2px);
+}
+
+.externalIcon {
+  flex: 0 0 auto;
+  opacity: 0.85;
+  transition: transform var(--duration-fast) var(--ease-standard);
 }
 
 .verificationUnavailable {

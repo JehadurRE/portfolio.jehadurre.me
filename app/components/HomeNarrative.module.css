@@ -102,6 +102,7 @@
   min-block-size: var(--touch-target-min);
   align-items: center;
   justify-content: center;
+  gap: 0.45rem;
   padding: 0.68rem 1.2rem;
   border-radius: 0.72rem;
   font-size: var(--font-size-small);
@@ -112,6 +113,11 @@
     transform var(--duration-fast) var(--ease-standard),
     border-color var(--duration-fast) var(--ease-standard),
     background-color var(--duration-fast) var(--ease-standard);
+}
+
+.actionIcon {
+  flex: 0 0 auto;
+  opacity: 0.9;
 }
 
 .primaryAction,
@@ -306,29 +312,65 @@
   color: var(--color-accent);
   font-size: var(--font-size-small);
   font-weight: 620;
-  text-decoration-color: color-mix(in srgb, var(--color-accent) 60%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--color-accent) 55%, transparent);
   text-decoration-thickness: 0.1em;
   text-underline-offset: 0.24em;
 }
 
-.externalNote {
-  font-size: 0.74em;
-  font-weight: 450;
-  color: var(--color-ink-muted);
+.externalAnchor {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
 }
 
+.externalIcon {
+  flex: 0 0 auto;
+  opacity: 0.82;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.externalAnchor:hover .externalIcon {
+  transform: translate(2px, -2px);
+}
+
+/* Editorial hairline rows rather than heavy rounded cards to create visual rhythm */
 .capabilityMatrix {
   display: grid;
-  gap: var(--space-4);
+  border-block-start: 1px solid var(--color-border);
 }
 
 .capabilityRow {
+  position: relative;
   display: grid;
   gap: var(--space-5);
-  padding: clamp(1.25rem, 3vw, 2rem);
-  border: 1px solid var(--color-border);
-  border-radius: 1.2rem;
-  background: var(--color-surface);
+  padding: clamp(1.5rem, 3.2vw, 2.35rem) clamp(0.75rem, 2vw, 1.35rem);
+  border-block-end: 1px solid var(--color-border);
+  background: transparent;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.capabilityRow::before {
+  position: absolute;
+  inset-block: 1rem;
+  inset-inline-start: 0;
+  inline-size: 3px;
+  border-radius: 999px;
+  background: var(--color-accent);
+  opacity: 0;
+  transform: scaleY(0.35);
+  transition:
+    opacity var(--duration-fast) var(--ease-standard),
+    transform var(--duration-normal) var(--ease-bloom);
+  content: "";
+}
+
+.capabilityRow:hover {
+  background: color-mix(in srgb, var(--color-surface) 70%, transparent);
+}
+
+.capabilityRow:hover::before {
+  opacity: 1;
+  transform: scaleY(1);
 }
 
 .capabilitySummary h3 {

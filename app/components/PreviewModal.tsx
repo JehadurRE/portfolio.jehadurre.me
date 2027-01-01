@@ -9,6 +9,8 @@ import {
   ChevronLeftIcon,
   ChevronRightIcon,
   CloseIcon,
+  ZoomInIcon,
+  ZoomOutIcon,
 } from "./Icons";
 import styles from "./PreviewModal.module.css";
 
@@ -53,12 +55,14 @@ export function PreviewModal({
   const [galleryState, setGalleryState] = useState<{
     itemKey: string;
     index: number;
-  }>({ itemKey: "", index: 0 });
+    zoomed: boolean;
+  }>({ itemKey: "", index: 0, zoomed: false });
 
   const itemKey = item ? `${item.title}|${item.media?.[0]?.src ?? ""}` : "";
   const media = item?.media ?? [];
   const rawIndex = galleryState.itemKey === itemKey ? galleryState.index : 0;
   const safeIndex = rawIndex < media.length ? rawIndex : 0;
+  const isZoomed = galleryState.itemKey === itemKey && galleryState.zoomed;
   const activeMedia = media[safeIndex];
 
   const stepIndex = (delta: number) => {
@@ -68,8 +72,17 @@ export function PreviewModal({
       return {
         itemKey,
         index: (base + delta + media.length) % media.length,
+        zoomed: false,
       };
     });
+  };
+
+  const toggleZoom = () => {
+    setGalleryState((current) => ({
+      itemKey,
+      index: current.itemKey === itemKey ? current.index : 0,
+      zoomed: current.itemKey === itemKey ? !current.zoomed : true,
+    }));
   };
 
   useEffect(() => {
@@ -95,13 +108,17 @@ export function PreviewModal({
         event.preventDefault();
         setGalleryState((current) => {
           const base = current.itemKey === itemKey ? current.index : 0;
-          return { itemKey, index: (base + 1) % media.length };
+          return { itemKey, index: (base + 1) % media.length, zoomed: false };
         });
       } else if (event.key === "ArrowLeft" && media.length > 1) {
         event.preventDefault();
         setGalleryState((current) => {
           const base = current.itemKey === itemKey ? current.index : 0;
-          return { itemKey, index: (base - 1 + media.length) % media.length };
+          return {
+            itemKey,
+            index: (base - 1 + media.length) % media.length,
+            zoomed: false,
+          };
         });
       }
     };
@@ -162,12 +179,38 @@ export function PreviewModal({
           {activeMedia ? (
             <div className={styles.mediaPane}>
               <figure className={styles.figure}>
-                <div className={styles.imageStage}>
+                <div
+                  className={styles.imageStage}
+                  data-zoomed={isZoomed ? "true" : "false"}
+                >
+                  <button
+                    aria-label={
+                      isZoomed
+                        ? "Zoom out preview image"
+                        : "Zoom in preview image"
+                    }
+                    className={styles.zoomToggle}
+                    onClick={toggleZoom}
+                    type="button"
+                  >
+                    {isZoomed ? (
+                      <>
+                        <ZoomOutIcon size={14} />
+                        <span>Reset zoom</span>
+                      </>
+                    ) : (
+                      <>
+                        <ZoomInIcon size={14} />
+                        <span>Zoom</span>
+                      </>
+                    )}
+                  </button>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     alt={activeMedia.alt}
                     className={styles.previewImage}
                     decoding="async"
+                    onClick={toggleZoom}
                     referrerPolicy={
                       activeMedia.src.startsWith("https://")
                         ? "no-referrer"
@@ -202,7 +245,9 @@ export function PreviewModal({
                         className={styles.thumbButton}
                         data-active={index === safeIndex}
                         key={mediaItem.src}
-                        onClick={() => setGalleryState({ itemKey, index })}
+                        onClick={() =>
+                          setGalleryState({ itemKey, index, zoomed: false })
+                        }
                         type="button"
                       >
                         {/* eslint-disable-next-line @next/next/no-img-element */}

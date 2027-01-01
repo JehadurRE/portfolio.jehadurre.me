@@ -13,6 +13,7 @@ import {
 } from "react";
 import { Canvas, type RootState } from "@react-three/fiber";
 import type { AvatarPose } from "@/app/model/JehadurRE";
+import { NetworkNodeIcon, OrbitIcon, RotateCcwIcon } from "../Icons";
 import { AlternativeRendering, SIGNATURE_VIEWBOX } from "./AlternativeRendering";
 import styles from "./SignatureExperience.module.css";
 import type { SignatureQuality } from "./chrysanthemum-layout";
@@ -59,6 +60,48 @@ function getWebGLAvailability(): boolean | null {
   );
 }
 
+function readResolvedTheme(): "light" | "dark" {
+  if (typeof document === "undefined") return "dark";
+  const explicit = document.documentElement.dataset.theme;
+  if (explicit === "light" || explicit === "dark") return explicit;
+  if (
+    typeof window !== "undefined" &&
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(prefers-color-scheme: dark)").matches
+  ) {
+    return "dark";
+  }
+  return "light";
+}
+
+function useResolvedTheme(): "light" | "dark" {
+  const [theme, setTheme] = useState<"light" | "dark">(() => readResolvedTheme());
+
+  useEffect(() => {
+    const sync = () => setTheme(readResolvedTheme());
+    sync();
+
+    const observer = new MutationObserver(sync);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-theme"],
+    });
+
+    const media =
+      typeof window.matchMedia === "function"
+        ? window.matchMedia("(prefers-color-scheme: dark)")
+        : null;
+    media?.addEventListener("change", sync);
+
+    return () => {
+      observer.disconnect();
+      media?.removeEventListener("change", sync);
+    };
+  }, []);
+
+  return theme;
+}
+
 const cameraPresetOptions: readonly { id: CameraPreset; label: string }[] = [
   { id: "stage", label: "Stage" },
   { id: "portrait", label: "Portrait" },
@@ -84,6 +127,7 @@ export function SignatureExperience({
   const [autoRotate, setAutoRotate] = useState(false);
   const [manualMorph, setManualMorph] = useState<number | null>(null);
   const [resetToken, setResetToken] = useState(0);
+  const resolvedTheme = useResolvedTheme();
 
   const webGLAvailable = useSyncExternalStore(
     subscribeToWebGLAvailability,
@@ -176,6 +220,7 @@ export function SignatureExperience({
       data-preset={cameraPreset}
       data-quality={quality}
       data-ready={ready ? "true" : "false"}
+      data-stage-theme={resolvedTheme}
       data-testid="signature-experience"
       ref={setFrameElement}
       role="region"
@@ -183,107 +228,117 @@ export function SignatureExperience({
         aspectRatio: `${SIGNATURE_VIEWBOX.width} / ${SIGNATURE_VIEWBOX.height}`,
       }}
     >
-      <AlternativeRendering className={styles.alternative} state="loading" />
-      <CanvasBoundary onFailure={handleFailure}>
-        <Canvas
-          aria-hidden="true"
-          camera={{ fov: 32, position: [0.15, 0.15, 7.65] }}
-          className={styles.canvas}
-          dpr={motion.dpr}
-          frameloop={motion.isAnimating ? "always" : "never"}
-          gl={canvasOptions}
-          onCreated={handleCreated}
-          shadows
+      <div className={styles.stageSurface}>
+        <AlternativeRendering className={styles.alternative} state="loading" />
+        <CanvasBoundary onFailure={handleFailure}>
+          <Canvas
+            aria-hidden="true"
+            camera={{ fov: 32, position: [0.15, 0.15, 7.65] }}
+            className={styles.canvas}
+            dpr={motion.dpr}
+            frameloop={motion.isAnimating ? "always" : "never"}
+            gl={canvasOptions}
+            onCreated={handleCreated}
+            shadows
+          >
+            <Suspense fallback={null}>
+              <SignatureScene
+                autoRotate={autoRotate}
+                cameraPreset={cameraPreset}
+                networkProgress={effectiveNetworkProgress}
+                onReady={handleReady}
+                parallax={motion.parallax}
+                pose={pose}
+                quality={quality}
+                reducedMotion={motion.reducedMotion}
+                resetToken={resetToken}
+                theme={resolvedTheme}
+              />
+            </Suspense>
+          </Canvas>
+        </CanvasBoundary>
+
+        <div className={styles.stageBadge} aria-hidden="true">
+          <span className={styles.stageDot} />
+          <span>Drag to orbit · Scroll to zoom</span>
+        </div>
+
+        <div
+          aria-label="3D stage controls"
+          className={styles.controlDock}
+          role="toolbar"
         >
-          <Suspense fallback={null}>
-            <SignatureScene
-              autoRotate={autoRotate}
-              cameraPreset={cameraPreset}
-              networkProgress={effectiveNetworkProgress}
-              onReady={handleReady}
-              parallax={motion.parallax}
-              pose={pose}
-              quality={quality}
-              reducedMotion={motion.reducedMotion}
-              resetToken={resetToken}
-            />
-          </Suspense>
-        </Canvas>
-      </CanvasBoundary>
+          <div className={styles.controlGroup} aria-label="Camera angle">
+            {cameraPresetOptions.map((option) => (
+              <button
+                aria-pressed={cameraPreset === option.id}
+                className={styles.controlButton}
+                data-active={cameraPreset === option.id}
+                key={option.id}
+                onClick={() => {
+                  setCameraPreset(option.id);
+                  setResetToken((token) => token + 1);
+                }}
+                type="button"
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
 
-      <div className={styles.stageBadge} aria-hidden="true">
-        <span className={styles.stageDot} />
-        <span>Drag to orbit · Scroll to zoom</span>
-      </div>
+          <span className={styles.dockDivider} aria-hidden="true" />
 
-      <div
-        aria-label="3D stage controls"
-        className={styles.controlDock}
-        role="toolbar"
-      >
-        <div className={styles.controlGroup} aria-label="Camera angle">
-          {cameraPresetOptions.map((option) => (
+          <div className={styles.controlGroup} aria-label="Avatar animation">
+            {poseOptions.map((option) => (
+              <button
+                aria-pressed={pose === option.id}
+                className={styles.controlButton}
+                data-active={pose === option.id}
+                key={option.id}
+                onClick={() => setPose(option.id)}
+                type="button"
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+
+          <span className={styles.dockDivider} aria-hidden="true" />
+
+          <div className={styles.controlGroup} aria-label="Scene toggles">
             <button
-              aria-pressed={cameraPreset === option.id}
+              aria-pressed={effectiveNetworkProgress >= 0.5}
               className={styles.controlButton}
-              data-active={cameraPreset === option.id}
-              key={option.id}
-              onClick={() => {
-                setCameraPreset(option.id);
-                setResetToken((token) => token + 1);
-              }}
+              data-active={effectiveNetworkProgress >= 0.5}
+              onClick={() =>
+                setManualMorph((current) =>
+                  current !== null && current >= 0.5 ? 0 : 1,
+                )
+              }
               type="button"
             >
-              {option.label}
+              <NetworkNodeIcon size={13} />
+              <span>{effectiveNetworkProgress >= 0.5 ? "Bloom" : "Network"}</span>
             </button>
-          ))}
-        </div>
-
-        <div className={styles.controlGroup} aria-label="Avatar animation">
-          {poseOptions.map((option) => (
             <button
-              aria-pressed={pose === option.id}
+              aria-pressed={autoRotate}
               className={styles.controlButton}
-              data-active={pose === option.id}
-              key={option.id}
-              onClick={() => setPose(option.id)}
+              data-active={autoRotate}
+              onClick={() => setAutoRotate((current) => !current)}
               type="button"
             >
-              {option.label}
+              <OrbitIcon size={13} />
+              <span>Spin</span>
             </button>
-          ))}
-        </div>
-
-        <div className={styles.controlGroup} aria-label="Scene toggles">
-          <button
-            aria-pressed={effectiveNetworkProgress >= 0.5}
-            className={styles.controlButton}
-            data-active={effectiveNetworkProgress >= 0.5}
-            onClick={() =>
-              setManualMorph((current) =>
-                current !== null && current >= 0.5 ? 0 : 1,
-              )
-            }
-            type="button"
-          >
-            {effectiveNetworkProgress >= 0.5 ? "Bloom" : "Network"}
-          </button>
-          <button
-            aria-pressed={autoRotate}
-            className={styles.controlButton}
-            data-active={autoRotate}
-            onClick={() => setAutoRotate((current) => !current)}
-            type="button"
-          >
-            Spin
-          </button>
-          <button
-            className={styles.controlButton}
-            onClick={handleResetView}
-            type="button"
-          >
-            Reset
-          </button>
+            <button
+              className={styles.controlButton}
+              onClick={handleResetView}
+              type="button"
+            >
+              <RotateCcwIcon size={13} />
+              <span>Reset</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>

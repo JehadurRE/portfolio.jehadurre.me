@@ -1,5 +1,11 @@
 import { useEffect, useRef } from "react";
-import { ContactShadows, OrbitControls, Sparkles } from "@react-three/drei";
+import {
+  ContactShadows,
+  Environment,
+  Lightformer,
+  OrbitControls,
+  Sparkles,
+} from "@react-three/drei";
 import { useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
@@ -23,6 +29,7 @@ export type SignatureSceneProps = {
   quality: SignatureQuality;
   reducedMotion: boolean;
   resetToken?: number;
+  theme?: "light" | "dark";
 };
 
 const CAMERA_PRESETS: Readonly<
@@ -38,11 +45,13 @@ const CAMERA_PRESETS: Readonly<
 
 function CameraRig({
   autoRotate,
+  networkProgress,
   preset,
   reducedMotion,
   resetToken,
 }: {
   autoRotate: boolean;
+  networkProgress: number;
   preset: CameraPreset;
   reducedMotion: boolean;
   resetToken: number;
@@ -51,6 +60,7 @@ function CameraRig({
   const controlsRef = useRef<OrbitControlsImpl | null>(null);
   const userInteracting = useRef(false);
   const transitionActive = useRef(true);
+  const lastProgress = useRef(networkProgress);
   const targetPosition = useRef(new THREE.Vector3(...CAMERA_PRESETS.stage.position));
   const targetLookAt = useRef(new THREE.Vector3(...CAMERA_PRESETS.stage.target));
 
@@ -65,6 +75,19 @@ function CameraRig({
     const controls = controlsRef.current;
     if (!controls) return;
 
+    const progressChanged = Math.abs(networkProgress - lastProgress.current) > 0.002;
+    if (progressChanged && !userInteracting.current) {
+      lastProgress.current = networkProgress;
+      const config = CAMERA_PRESETS[preset];
+      // Subtle scroll-linked camera drift as chrysanthemum morphs into network
+      targetPosition.current.set(
+        config.position[0] - networkProgress * 0.42,
+        config.position[1] + networkProgress * 0.24,
+        config.position[2] + networkProgress * 0.48,
+      );
+      transitionActive.current = true;
+    }
+
     if (transitionActive.current && !userInteracting.current) {
       const alpha = reducedMotion ? 1 : 1 - Math.exp(-Math.min(delta, 0.1) * 5.2);
       camera.position.lerp(targetPosition.current, alpha);
@@ -72,8 +95,8 @@ function CameraRig({
       controls.update();
 
       if (
-        camera.position.distanceTo(targetPosition.current) < 0.02 &&
-        controls.target.distanceTo(targetLookAt.current) < 0.02
+        camera.position.distanceTo(targetPosition.current) < 0.015 &&
+        controls.target.distanceTo(targetLookAt.current) < 0.015
       ) {
         transitionActive.current = false;
       }
@@ -105,46 +128,62 @@ function CameraRig({
   );
 }
 
-function StagePedestal({ reducedMotion }: { reducedMotion: boolean }) {
+function StagePedestal({
+  networkProgress,
+  reducedMotion,
+  theme,
+}: {
+  networkProgress: number;
+  reducedMotion: boolean;
+  theme: "light" | "dark";
+}) {
   const ringRef = useRef<THREE.Mesh>(null);
+  const outerRingRef = useRef<THREE.Mesh>(null);
+  const isLight = theme === "light";
 
   useFrame(({ clock }) => {
-    if (reducedMotion || !ringRef.current) return;
-    ringRef.current.rotation.z = clock.getElapsedTime() * 0.22;
+    if (reducedMotion) return;
+    const elapsed = clock.getElapsedTime();
+    if (ringRef.current) {
+      ringRef.current.rotation.z = elapsed * 0.24;
+    }
+    if (outerRingRef.current) {
+      outerRingRef.current.rotation.z = -elapsed * 0.14;
+    }
   });
 
   return (
     <group position={[0, -1.9, 0.04]}>
       <mesh rotation={[-Math.PI / 2, 0, 0]}>
-        <circleGeometry args={[1.38, 48]} />
+        <circleGeometry args={[1.4, 48]} />
         <meshStandardMaterial
-          color="#1e1226"
-          metalness={0.55}
-          opacity={0.78}
-          roughness={0.35}
+          color={isLight ? "#efe6e2" : "#1e1226"}
+          metalness={isLight ? 0.18 : 0.55}
+          opacity={isLight ? 0.88 : 0.8}
+          roughness={isLight ? 0.42 : 0.3}
           transparent
         />
       </mesh>
       <mesh ref={ringRef} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.008, 0]}>
         <ringGeometry args={[1.28, 1.36, 64]} />
         <meshStandardMaterial
-          color="#eab338"
-          emissive="#eab338"
-          emissiveIntensity={0.65}
-          metalness={0.8}
-          opacity={0.75}
-          roughness={0.2}
+          color={isLight ? "#b87a14" : "#eab338"}
+          emissive={isLight ? "#d99b26" : "#eab338"}
+          emissiveIntensity={isLight ? 0.35 + networkProgress * 0.3 : 0.65 + networkProgress * 0.45}
+          metalness={0.85}
+          opacity={0.82}
+          roughness={0.18}
           side={THREE.DoubleSide}
           transparent
         />
       </mesh>
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.004, 0]}>
-        <ringGeometry args={[1.54, 1.57, 64]} />
+      <mesh ref={outerRingRef} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.004, 0]}>
+        <ringGeometry args={[1.54, 1.58, 64]} />
         <meshStandardMaterial
-          color="#e14b86"
-          emissive="#e14b86"
-          emissiveIntensity={0.5}
-          opacity={0.45}
+          color={isLight ? "#941d4d" : "#e14b86"}
+          emissive={isLight ? "#b82a63" : "#e14b86"}
+          emissiveIntensity={isLight ? 0.3 : 0.55}
+          opacity={0.5}
           side={THREE.DoubleSide}
           transparent
         />
@@ -163,9 +202,11 @@ export function SignatureScene({
   quality,
   reducedMotion,
   resetToken = 0,
+  theme = "dark",
 }: SignatureSceneProps) {
   const composition = useRef<THREE.Group>(null);
   const boundedParallax = clampParallax(parallax);
+  const isLight = theme === "light";
 
   useEffect(() => {
     onReady?.();
@@ -191,30 +232,71 @@ export function SignatureScene({
     );
   });
 
-  const sparkleCount = quality === "low" ? 16 : quality === "medium" ? 32 : 48;
+  const sparkleCount = quality === "low" ? 16 : quality === "medium" ? 30 : 44;
 
   return (
     <>
-      {/* Balanced three-point studio + botanical rim lighting */}
-      <ambientLight intensity={1.15} />
-      <hemisphereLight color="#fff6ee" groundColor="#1b0e22" intensity={1.35} />
+      {/* Procedural studio softbox reflections — zero external HDRI requests */}
+      <Environment frames={1} resolution={256}>
+        <Lightformer
+          color={isLight ? "#fff9f2" : "#fff1e0"}
+          form="rect"
+          intensity={isLight ? 2.4 : 1.75}
+          position={[0, 6, 3]}
+          rotation={[Math.PI / 2.2, 0, 0]}
+          scale={[8, 4, 1]}
+        />
+        <Lightformer
+          color={isLight ? "#f497bc" : "#ec4899"}
+          form="rect"
+          intensity={isLight ? 1.4 : 2.6}
+          position={[-5.5, 1.5, -1]}
+          rotation={[0, Math.PI / 2.4, 0]}
+          scale={[4, 6, 1]}
+        />
+        <Lightformer
+          color={isLight ? "#f5c451" : "#34d399"}
+          form="ring"
+          intensity={isLight ? 1.3 : 1.8}
+          position={[5, 0.8, -2]}
+          rotation={[0, -Math.PI / 2.5, 0]}
+          scale={3.5}
+        />
+      </Environment>
+
+      {/* Balanced three-point studio + botanical rim lighting synced to theme */}
+      <ambientLight intensity={isLight ? 1.35 : 1.05} />
+      <hemisphereLight
+        color={isLight ? "#fffaf5" : "#fff6ee"}
+        groundColor={isLight ? "#d9cad2" : "#1b0e22"}
+        intensity={isLight ? 1.65 : 1.25}
+      />
       <directionalLight
         castShadow
-        color="#fff3df"
-        intensity={2.9}
+        color={isLight ? "#fffbf2" : "#fff3df"}
+        intensity={isLight ? 3.1 : 2.8}
         position={[3.4, 5.2, 5.2]}
       />
-      <directionalLight color="#ec4899" intensity={1.9} position={[-4.2, 1.8, -1.6]} />
-      <directionalLight color="#34d399" intensity={1.15} position={[3.8, -0.4, -2.5]} />
+      <directionalLight
+        color={isLight ? "#d43b76" : "#ec4899"}
+        intensity={isLight ? 1.15 : 1.95}
+        position={[-4.2, 1.8, -1.6]}
+      />
+      <directionalLight
+        color={isLight ? "#315b4b" : "#34d399"}
+        intensity={isLight ? 0.95 : 1.2}
+        position={[3.8, -0.4, -2.5]}
+      />
       <pointLight
         color="#f5c451"
         distance={8}
-        intensity={2.4}
+        intensity={isLight ? 1.45 : 2.3 + networkProgress * 0.8}
         position={[0, 0.35, -0.8]}
       />
 
       <CameraRig
         autoRotate={autoRotate}
+        networkProgress={networkProgress}
         preset={cameraPreset}
         reducedMotion={reducedMotion}
         resetToken={resetToken}
@@ -241,16 +323,20 @@ export function SignatureScene({
           scale={1.86}
         />
 
-        <StagePedestal reducedMotion={reducedMotion} />
+        <StagePedestal
+          networkProgress={networkProgress}
+          reducedMotion={reducedMotion}
+          theme={theme}
+        />
 
         {!reducedMotion ? (
           <Sparkles
-            color="#f5c451"
+            color={isLight ? "#b87a14" : "#f5c451"}
             count={sparkleCount}
-            opacity={0.72}
+            opacity={isLight ? 0.52 : 0.72}
             position={[0, 0.2, -0.3]}
             scale={[4.8, 3.8, 2.8]}
-            size={2.2}
+            size={isLight ? 1.9 : 2.2}
             speed={0.35}
           />
         ) : null}
@@ -258,8 +344,9 @@ export function SignatureScene({
 
       <ContactShadows
         blur={2.4}
+        color={isLight ? "#4d3847" : "#0a040e"}
         far={4}
-        opacity={0.5}
+        opacity={isLight ? 0.34 : 0.52}
         position={[0, -1.88, 0]}
         scale={6}
       />

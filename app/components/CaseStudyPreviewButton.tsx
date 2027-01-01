@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { EyeIcon } from "./Icons";
 import { PreviewModal, type PreviewModalData } from "./PreviewModal";
 import styles from "./SelectedWork.module.css";
 
@@ -20,7 +21,8 @@ export function CaseStudyPreviewButton({
         onClick={() => setOpen(true)}
         type="button"
       >
-        {label}
+        <EyeIcon size={14} />
+        <span>{label}</span>
       </button>
       <PreviewModal item={open ? data : null} onClose={() => setOpen(false)} />
     </>
