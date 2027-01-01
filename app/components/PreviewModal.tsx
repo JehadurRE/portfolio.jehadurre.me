@@ -4,6 +4,12 @@ import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { EvidenceLink, PreviewMediaItem } from "@/content";
 import { siteUrl } from "@/lib/site-url";
+import {
+  ArrowUpRightIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
+  CloseIcon,
+} from "./Icons";
 import styles from "./PreviewModal.module.css";
 
 export interface PreviewModalFact {
@@ -147,7 +153,7 @@ export function PreviewModal({
             ref={closeButtonRef}
             type="button"
           >
-            <span aria-hidden="true">×</span>
+            <CloseIcon size={15} />
             <span>Close</span>
           </button>
         </div>
@@ -185,7 +191,8 @@ export function PreviewModal({
                     onClick={() => stepIndex(-1)}
                     type="button"
                   >
-                    ← Prev
+                    <ChevronLeftIcon size={15} />
+                    <span>Prev</span>
                   </button>
                   <div className={styles.thumbStrip}>
                     {media.map((mediaItem, index) => (
@@ -218,7 +225,8 @@ export function PreviewModal({
                     onClick={() => stepIndex(1)}
                     type="button"
                   >
-                    Next →
+                    <span>Next</span>
+                    <ChevronRightIcon size={15} />
                   </button>
                 </div>
               ) : null}
@@ -295,8 +303,8 @@ export function PreviewModal({
                     rel="noreferrer noopener"
                     target="_blank"
                   >
-                    {link.label}
-                    <span className={styles.externalTag}> ↗</span>
+                    <span>{link.label}</span>
+                    <ArrowUpRightIcon className={styles.externalIcon} size={15} />
                   </a>
                 ))}
               </div>
