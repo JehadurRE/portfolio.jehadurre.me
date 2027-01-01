@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#160D18"/>
-  <g fill="#D43B76">
-    <ellipse cx="32" cy="17" rx="6" ry="12"/>
-    <ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(45 32 32)"/>
-    <ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(90 32 32)"/>
-    <ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(135 32 32)"/>
-    <ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(180 32 32)"/>
-    <ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(225 32 32)"/>
-    <ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(270 32 32)"/>
-    <ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(315 32 32)"/>
-  </g>
-  <circle cx="32" cy="32" r="9" fill="#E4AC35"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#160D18" rx="12"/><g fill="#D43B76"><ellipse cx="32" cy="17" rx="6" ry="12"/><ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(45 32 32)"/><ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(90 32 32)"/><ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(135 32 32)"/><ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(180 32 32)"/><ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(225 32 32)"/><ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(270 32 32)"/><ellipse cx="32" cy="17" rx="6" ry="12" transform="rotate(315 32 32)"/></g><circle cx="32" cy="32" r="9" fill="#E4AC35"/></svg>
