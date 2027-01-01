@@ -315,6 +315,19 @@ export const researchOutputSchema = z.discriminatedUnion("status", [
     .strict(),
 ]);
 
+export const previewImageSourceSchema = z.union([
+  httpsUrlSchema,
+  internalPathSchema,
+]);
+
+export const previewMediaItemSchema = z
+  .object({
+    src: previewImageSourceSchema,
+    alt: nonEmptyText,
+    caption: nonEmptyText.optional(),
+  })
+  .strict();
+
 export const journeyEntrySchema = z
   .object({
     slug,
@@ -326,6 +339,7 @@ export const journeyEntrySchema = z
       "open-source",
       "volunteering",
     ]),
+    badgeLabel: nonEmptyText.optional(),
     title: nonEmptyText,
     organization: nonEmptyText.optional(),
     location: nonEmptyText.optional(),
@@ -336,6 +350,7 @@ export const journeyEntrySchema = z
     summary: nonEmptyText,
     highlights: z.array(nonEmptyText).optional(),
     skills: z.array(nonEmptyText).optional(),
+    previewMedia: z.array(previewMediaItemSchema).optional(),
     evidence: z.array(evidenceLinkSchema).min(1).optional(),
   })
   .strict()
@@ -357,6 +372,7 @@ export const credentialSchema = z
     issueDate: isoDateSchema,
     // Set when the source confirms an exam date rather than an issue date.
     dateLabel: z.literal("Exam date").optional(),
+    badgeLabel: nonEmptyText.optional(),
     credentialId: nonEmptyText.optional(),
     category: z
       .enum(["cloud", "ai", "technical", "professional", "academic"])
@@ -364,7 +380,7 @@ export const credentialSchema = z
     source: z
       .enum(["credly", "coursera", "linkedin", "national-exam", "other"])
       .optional(),
-    imageUrl: httpsUrlSchema.optional(),
+    imageUrl: previewImageSourceSchema.optional(),
     description: nonEmptyText.optional(),
     grade: nonEmptyText.optional(),
     skills: z.array(nonEmptyText).optional(),
@@ -426,6 +442,7 @@ export const navigationItemSchema = z
   .strict();
 
 export type EvidenceLink = z.infer<typeof evidenceLinkSchema>;
+export type PreviewMediaItem = z.infer<typeof previewMediaItemSchema>;
 export type ProfileFacts = z.infer<typeof profileFactsSchema>;
 export type AuthoredProject = z.infer<typeof authoredProjectSchema>;
 export type Contribution = z.infer<typeof contributionSchema>;

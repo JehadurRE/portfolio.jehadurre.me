@@ -1,11 +1,14 @@
 import type { JourneyEntryInput } from "../schemas";
 import { credentials, feResultListEvidence } from "./credentials";
 
-const linkedinEvidence = {
-  label: "LinkedIn profile",
-  url: "https://www.linkedin.com/in/jehadurre",
-  kind: "profile" as const,
-};
+const LINKEDIN_PROFILE_ID = "ACoAADHQ56kBK7txsXxumZRUL6DkWZQneQ7xbkI";
+
+function linkedinTreasuryUrl(
+  section: "Honor" | "Position" | "VolunteerExperience" | "Certifications",
+  itemId: string,
+): string {
+  return `https://www.linkedin.com/in/jehadurre/overlay/${section}/${itemId}/treasury/?profileId=${LINKEDIN_PROFILE_ID}`;
+}
 
 const githubEvidence = {
   label: "GitHub profile",
@@ -13,9 +16,28 @@ const githubEvidence = {
   kind: "profile" as const,
 };
 
+const hultPrizeAustEvidence = {
+  label: "HULT PRIZE at AUST on LinkedIn",
+  url: "https://www.linkedin.com/company/67149090/",
+  kind: "profile" as const,
+};
+
+const linkedinExperienceDetailsEvidence = {
+  label: "Experience record on LinkedIn",
+  url: "https://www.linkedin.com/in/jehadurre/details/experience/",
+  kind: "profile" as const,
+};
+
+const linkedinEducationDetailsEvidence = {
+  label: "Education record on LinkedIn",
+  url: "https://www.linkedin.com/in/jehadurre/details/education/",
+  kind: "profile" as const,
+};
+
 const credentialEntries: JourneyEntryInput[] = credentials.map((credential) => ({
   slug: credential.slug,
   kind: "credential",
+  badgeLabel: credential.badgeLabel,
   title: credential.title,
   organization: credential.issuer,
   startDate: credential.issueDate,
@@ -25,6 +47,17 @@ const credentialEntries: JourneyEntryInput[] = credentials.map((credential) => (
       ? "Examination listed in the BD-ITEC result list under the name Md. Jehad."
       : `Verified credential issued by ${credential.issuer}.`),
   skills: credential.skills,
+  previewMedia: credential.imageUrl
+    ? [
+        {
+          src: credential.imageUrl,
+          alt: `${credential.title} certificate or badge issued by ${credential.issuer}`,
+          caption: credential.credentialId
+            ? `${credential.issuer} · ${credential.credentialId}`
+            : credential.issuer,
+        },
+      ]
+    : undefined,
   evidence: credential.verification ? [credential.verification] : undefined,
 }));
 
@@ -67,7 +100,7 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
         url: "https://titc.com.au/",
         kind: "live",
       },
-      linkedinEvidence,
+      linkedinExperienceDetailsEvidence,
     ],
   },
   {
@@ -87,7 +120,26 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
       "Maintained alignment across all departments for flagship entrepreneurship competitions.",
     ],
     skills: ["Leadership & Team Management", "Strategic Thinking", "Logistics & Operations Management"],
-    evidence: [linkedinEvidence],
+    previewMedia: [
+      {
+        src: "/evidence/hult-prize-chief-of-strategy.webp",
+        alt: "Hult Prize at AUST Chief of Strategy recognition certificate awarded to Md. Jehad on February 9, 2023",
+        caption: "Chief of Strategy Recognition Certificate — Hult Prize Foundation (Feb 9, 2023)",
+      },
+      {
+        src: "/evidence/hult-prize-chief-of-strategy-id.webp",
+        alt: "Hult Prize at AUST Chief of Strategy official credential card for Md. Jehadur Rahman",
+        caption: "Chief of Strategy Official Organizing Committee Credential Card",
+      },
+    ],
+    evidence: [
+      {
+        label: "View Chief of Strategy certificate on LinkedIn",
+        url: linkedinTreasuryUrl("Position", "2581272169"),
+        kind: "credential",
+      },
+      hultPrizeAustEvidence,
+    ],
   },
   {
     slug: "hult-prize-aust-it-management-lead",
@@ -101,7 +153,21 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
     summary:
       "Oversaw IT infrastructure, website maintenance, audio/video production systems, and real-time technical troubleshooting across Hult Prize at AUST events.",
     skills: ["IT Infrastructure Management", "Web Development", "Troubleshooting", "Team Collaboration"],
-    evidence: [linkedinEvidence],
+    previewMedia: [
+      {
+        src: "/evidence/hult-prize-it-lead.webp",
+        alt: "Hult Prize at AUST Organizing Committee certificate awarded to Md. Jehad on March 31, 2022",
+        caption: "IT Management Lead Organizing Committee Certificate — Hult Prize Foundation (Mar 31, 2022)",
+      },
+    ],
+    evidence: [
+      {
+        label: "View IT Management Lead certificate on LinkedIn",
+        url: linkedinTreasuryUrl("Position", "1998845294"),
+        kind: "credential",
+      },
+      hultPrizeAustEvidence,
+    ],
   },
   {
     slug: "hult-prize-aust-outreach-pr",
@@ -114,7 +180,7 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
     endDate: "2021-03-31",
     summary:
       "Coordinated campus outreach, partnerships, and public relations campaigns for Hult Prize at AUST.",
-    evidence: [linkedinEvidence],
+    evidence: [hultPrizeAustEvidence, linkedinExperienceDetailsEvidence],
   },
   {
     slug: "evemac-ceo",
@@ -128,7 +194,7 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
     summary:
       "Founded and operated EVEMAC, managing event production, promotional marketing, operations, and client delivery.",
     skills: ["Event Management", "Promotional Marketing", "Leadership"],
-    evidence: [linkedinEvidence],
+    evidence: [linkedinExperienceDetailsEvidence],
   },
 
   // Education
@@ -155,7 +221,14 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
       "C#",
       "SQL",
     ],
-    evidence: [linkedinEvidence],
+    evidence: [
+      {
+        label: "AUST on LinkedIn",
+        url: "https://www.linkedin.com/school/13442796/",
+        kind: "profile",
+      },
+      linkedinEducationDetailsEvidence,
+    ],
   },
   {
     slug: "st-joseph-hsc-science",
@@ -173,7 +246,14 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
       "Vice President, Josephite Film and Drama Group.",
     ],
     skills: ["IT Management", "Mathematics", "Physics", "Chemistry", "Event Management"],
-    evidence: [linkedinEvidence],
+    evidence: [
+      {
+        label: "St. Joseph Higher Secondary School on LinkedIn",
+        url: "https://www.linkedin.com/school/13464601/",
+        kind: "profile",
+      },
+      linkedinEducationDetailsEvidence,
+    ],
   },
   {
     slug: "bhola-govt-high-school-ssc",
@@ -185,7 +265,7 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
     endDate: "2016-12-31",
     summary:
       "Graduated with a perfect GPA 5.00 in Science and served as an active school debater.",
-    evidence: [linkedinEvidence],
+    evidence: [linkedinEducationDetailsEvidence],
   },
 
   // Volunteering
@@ -199,7 +279,20 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
     endDate: "2020-05-31",
     summary:
       "Contributed to civic participation and social development programs for children, completing training in Early Childhood Development and Autism Awareness.",
-    evidence: [linkedinEvidence],
+    previewMedia: [
+      {
+        src: "/evidence/udyon-foundation-volunteer.webp",
+        alt: "Udyon Foundation Social Development Service and Civic Participation certificate awarded to Md. Jehad on January 23, 2020",
+        caption: "Udyon Foundation Certificate of Appreciation (Jan 23, 2020)",
+      },
+    ],
+    evidence: [
+      {
+        label: "View Udyon Foundation certificate on LinkedIn",
+        url: linkedinTreasuryUrl("VolunteerExperience", "470132336"),
+        kind: "credential",
+      },
+    ],
   },
   {
     slug: "hult-prize-aust-volunteer",
@@ -211,13 +304,28 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
     endDate: "2020-01-31",
     summary:
       "Volunteered in organizing campus entrepreneurship initiatives focused on social impact and economic empowerment.",
-    evidence: [linkedinEvidence],
+    previewMedia: [
+      {
+        src: "/evidence/hult-prize-volunteer.webp",
+        alt: "Hult Prize at AUST Volunteer recognition certificate awarded to MD Jehad on January 14, 2020",
+        caption: "Hult Prize at AUST Volunteer Certificate (Jan 14, 2020)",
+      },
+    ],
+    evidence: [
+      {
+        label: "View volunteer certificate on LinkedIn",
+        url: linkedinTreasuryUrl("VolunteerExperience", "471259976"),
+        kind: "credential",
+      },
+      hultPrizeAustEvidence,
+    ],
   },
 
   // Achievements & Honors
   {
     slug: "traffic-management-chapter-published",
     kind: "achievement",
+    badgeLabel: "International Publication",
     title: "Published Book Chapter — Edge-Fog-Cloud Traffic Management",
     organization: "CRC Press · Taylor & Francis",
     startDate: "2026-03-27",
@@ -234,26 +342,56 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
   {
     slug: "run-4-climate-2025-finisher",
     kind: "achievement",
+    badgeLabel: "National Event Finisher",
     title: "Run 4 Climate 2025 – 7.5K Finisher (Bib #1329)",
     organization: "Brighters Society of Bangladesh",
     startDate: "2025-02-25",
     summary:
-      "Completed the 7.5K Run 4 Climate 2025 event supporting environmental awareness and climate sustainability.",
-    evidence: [linkedinEvidence],
+      "Completed the 7.5K Run 4 Climate 2025 event held on 28 February 2025 supporting environmental awareness and climate sustainability.",
+    previewMedia: [
+      {
+        src: "/evidence/run-4-climate-2025.webp",
+        alt: "Run 4 Climate 2025 7.5K Certificate of Participation presented to Md. Jehad, Bib No. 1329",
+        caption: "Run 4 Climate 2025 — 7.5K Finisher Certificate (Bib #1329)",
+      },
+    ],
+    evidence: [
+      {
+        label: "View finisher certificate on LinkedIn",
+        url: linkedinTreasuryUrl("Honor", "1567279102"),
+        kind: "credential",
+      },
+    ],
   },
   {
     slug: "fe-examination-passed",
     kind: "achievement",
+    badgeLabel: "National Achievement",
     title: "Passed Fundamental IT Engineer (FE) Examination of ITEE",
     organization: "ITPEC · BCC · BD-ITEC",
     startDate: "2023-04-29",
     summary:
       "Achieved Passer #FE2023APR00005 in the April 2023 national IT Engineer Examination—one of only 19 full passers nationwide.",
-    evidence: [feResultListEvidence, linkedinEvidence],
+    previewMedia: [
+      {
+        src: "/evidence/itee-fe-certificate.webp",
+        alt: "Bangladesh Computer Council and ICT Division official Fundamental IT Engineer Examination (FE) certificate awarded to Md. Jehad on 29 April 2023",
+        caption: "ITEE Fundamental IT Engineer (FE) Official Certificate — Passer #FE2023APR00005",
+      },
+    ],
+    evidence: [
+      feResultListEvidence,
+      {
+        label: "View ITEE-FE certificate on LinkedIn",
+        url: linkedinTreasuryUrl("Honor", "470619335"),
+        kind: "credential",
+      },
+    ],
   },
   {
     slug: "research-excellence-award-2022",
     kind: "achievement",
+    badgeLabel: "Academic Honor",
     title: "Research Excellence Award",
     organization: "Academic Research Recognition",
     startDate: "2022-12-05",
@@ -270,22 +408,55 @@ export const journeyEntries: readonly JourneyEntryInput[] = [
   {
     slug: "bangladesh-chemistry-olympiad-finalist",
     kind: "achievement",
+    badgeLabel: "National Achievement",
     title: "Finalist — 7th Bangladesh Chemistry Olympiad 2016",
     organization: "Bangladesh Chemical Society (BCS)",
     startDate: "2017-02-06",
     summary:
-      "Advanced to the national final round of the 7th Bangladesh Chemistry Olympiad representing St. Joseph Higher Secondary School.",
-    evidence: [linkedinEvidence],
+      "Advanced from the Preliminary Round (13 Jan 2017) to the National Final Round (17 Feb 2017 at Curzon Hall, University of Dhaka) of the 7th Bangladesh Chemistry Olympiad representing St. Joseph Higher Secondary School.",
+    previewMedia: [
+      {
+        src: "/evidence/chemistry-olympiad-final.webp",
+        alt: "7th Bangladesh Chemistry Olympiad 2016 National Final Round certificate awarded to Md. Jehad of St. Joseph Higher Secondary School",
+        caption: "National Final Round Certificate — Curzon Hall, University of Dhaka (17 Feb 2017)",
+      },
+      {
+        src: "/evidence/chemistry-olympiad-prelim.webp",
+        alt: "7th Bangladesh Chemistry Olympiad 2016 Preliminary Round certificate awarded to Md. Jehad of St. Joseph Higher Secondary School",
+        caption: "Preliminary Round Certificate — Curzon Hall, University of Dhaka (13 Jan 2017)",
+      },
+    ],
+    evidence: [
+      {
+        label: "View Olympiad certificates on LinkedIn",
+        url: linkedinTreasuryUrl("Honor", "605984987"),
+        kind: "credential",
+      },
+    ],
   },
   {
     slug: "sher-e-bangla-smriti-britti-2013",
     kind: "achievement",
+    badgeLabel: "National Achievement",
     title: "Sher-e-Bangla Smriti Britti 2013 Scholarship",
     organization: "Barisal Bivag Kalyan Sangstha (BBKS)",
     startDate: "2013-12-06",
     summary:
-      "Awarded competitive merit-based academic scholarship named in honor of Sher-e-Bangla A. K. Fazlul Huq while at Bhola Govt. High School.",
-    evidence: [linkedinEvidence],
+      "Awarded competitive national merit-based academic scholarship (Roll #348006) named in honor of Sher-e-Bangla A. K. Fazlul Huq while at Bhola Govt. High School.",
+    previewMedia: [
+      {
+        src: "/evidence/sher-e-bangla-2013.webp",
+        alt: "Sher-e-Bangla Smriti Britti 2013 Scholarship certificate awarded to Md. Jehad of Bhola Govt. High School by Barisal Bivag Kalyan Sangstha, Dhaka",
+        caption: "Sher-e-Bangla Smriti Britti 2013 Merit Scholarship Certificate (Roll #348006)",
+      },
+    ],
+    evidence: [
+      {
+        label: "View scholarship certificate on LinkedIn",
+        url: linkedinTreasuryUrl("Honor", "605314892"),
+        kind: "credential",
+      },
+    ],
   },
 
   // Open-Source Milestones

@@ -112,6 +112,10 @@ const curatedCredentials: CredentialInput[] = [
     issueDate: "2026-12-16",
     category: "ai",
     source: "other",
+    imageUrl:
+      "https://media.geeksforgeeks.org/auth-certificates/1797445800/3b233843699450b9d93c10ca3d2f2ca7.png",
+    description:
+      "Hands-on certificate of completion covering agentic coding workflows and software automation with OpenAI Codex.",
     skills: ["AI Agents", "Agentic Coding"],
     verification: {
       label: "View GeeksforGeeks certificate",
@@ -284,13 +288,32 @@ const curatedCredentials: CredentialInput[] = [
     issuer: "ITPEC, BCC, BD-ITEC",
     issueDate: "2023-04-29",
     dateLabel: "Exam date",
+    badgeLabel: "National Achievement",
     credentialId: "Passer #FE2023APR00005",
     category: "professional",
     source: "national-exam",
+    imageUrl: "/evidence/itee-fe-certificate.webp",
     description:
-      "National-level IT engineering certification administered by ITPEC and Bangladesh Computer Council — one of only 19 passers in April 2023.",
+      "National-level IT engineering certification administered by ITPEC and Bangladesh Computer Council — one of only 19 passers nationwide in April 2023.",
     skills: ["Software Engineering", "Algorithms", "Systems Architecture", "IT Management"],
     verification: feResultListEvidence,
+  },
+  {
+    slug: "early-childhood-development-autism-awareness",
+    title: "Early Childhood Development and Autism Awareness",
+    issuer: "Udyon Foundation",
+    issueDate: "2020-01-23",
+    category: "professional",
+    source: "other",
+    imageUrl: "/evidence/udyon-ecd-autism-cert.webp",
+    description:
+      "Specialized certificate course in Early Childhood Development and Autism Awareness conferred jointly by Montgomery County Community College, Ekattor Foundation, and Udyon Foundation in Dhaka.",
+    skills: ["Early Childhood Development", "Autism Awareness", "Social Development"],
+    verification: {
+      label: "View certificate on LinkedIn",
+      url: "https://www.linkedin.com/in/jehadurre/overlay/Certifications/469835586/treasury/?profileId=ACoAADHQ56kBK7txsXxumZRUL6DkWZQneQ7xbkI",
+      kind: "credential",
+    },
   },
 ];
 

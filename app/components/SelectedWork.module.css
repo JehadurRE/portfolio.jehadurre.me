@@ -185,11 +185,18 @@
   object-position: top center;
 }
 
+.introActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-block-start: var(--space-5);
+}
+
 .detailLink {
   display: inline-flex;
   min-block-size: var(--touch-target-min);
   align-items: center;
-  margin-block-start: var(--space-5);
   padding: 0.55rem 1.05rem;
   border-radius: 0.65rem;
   color: #160d18;
@@ -201,6 +208,31 @@
 
 .detailLink:hover {
   filter: brightness(1.06);
+}
+
+.previewTrigger {
+  display: inline-flex;
+  min-block-size: var(--touch-target-min);
+  align-items: center;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgb(255 177 206 / 0.42);
+  border-radius: 0.65rem;
+  color: #ffb1ce;
+  background: rgb(255 255 255 / 0.05);
+  font: inherit;
+  font-size: var(--font-size-small);
+  font-weight: 640;
+  cursor: pointer;
+  transition:
+    border-color var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+.previewTrigger:hover {
+  border-color: #ffb1ce;
+  color: #160d18;
+  background: #ffb1ce;
 }
 
 .previewDetails {

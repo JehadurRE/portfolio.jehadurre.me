@@ -97,20 +97,72 @@
   transform: translateY(-2px);
 }
 
-.badgeArtwork {
+.badgeArtworkButton {
   display: grid;
   place-items: center;
   inline-size: 5.25rem;
   block-size: 5.25rem;
   padding: 0.35rem;
+  border: 1px solid transparent;
   border-radius: 0.85rem;
   background: color-mix(in srgb, var(--color-surface-muted) 72%, transparent);
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-standard);
 }
 
-.badgeArtwork img {
+.badgeArtworkButton:hover {
+  border-color: var(--color-accent);
+}
+
+.badgeArtworkButton img {
   inline-size: 100%;
   block-size: 100%;
   object-fit: contain;
+}
+
+.badgeActions,
+.cardActionRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  margin-block-start: 0.2rem;
+}
+
+.previewChip {
+  display: inline-flex;
+  min-block-size: 2rem;
+  align-items: center;
+  padding: 0.24rem 0.72rem;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 42%, var(--color-border));
+  border-radius: 999px;
+  color: var(--color-ink);
+  background: color-mix(in srgb, var(--color-accent) 10%, var(--color-surface));
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 630;
+  cursor: pointer;
+}
+
+.previewChip:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+  background: var(--color-accent);
+}
+
+.distinctionBadge {
+  padding: 0.16rem 0.56rem;
+  border: 1px solid color-mix(in srgb, #f5c451 55%, transparent);
+  border-radius: 999px;
+  color: #8c5a00;
+  background: color-mix(in srgb, #f5c451 22%, transparent);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+:global([data-theme="dark"]) .distinctionBadge {
+  color: #f8d477;
+  background: rgb(245 196 81 / 0.16);
 }
 
 .badgeBody {

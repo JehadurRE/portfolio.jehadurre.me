@@ -8,9 +8,49 @@ import {
   journeyKindOrder,
   sortJourneyEntries,
 } from "@/lib/journey";
+import { siteUrl } from "@/lib/site-url";
+import { PreviewModal, type PreviewModalData } from "./PreviewModal";
 import styles from "./JourneyTimeline.module.css";
 
 type JourneyFilter = "all" | JourneyEntry["kind"];
+
+function resolveThumbnailSrc(src: string): string {
+  return src.startsWith("/") ? siteUrl(src) : src;
+}
+
+function buildJourneyPreview(entry: JourneyEntry): PreviewModalData {
+  const dateLabel = entry.ongoing
+    ? `${formatPortfolioDate(entry.startDate)} — Present`
+    : entry.endDate
+      ? `${formatPortfolioDate(entry.startDate)} to ${formatPortfolioDate(entry.endDate)}`
+      : formatPortfolioDate(entry.startDate);
+
+  const facts: { label: string; value: string }[] = [];
+  if (entry.organization) {
+    facts.push({ label: "Organization", value: entry.organization });
+  }
+  facts.push({ label: "Date", value: dateLabel });
+  if (entry.location) {
+    facts.push({ label: "Location", value: entry.location });
+  }
+  if (entry.roleType) {
+    facts.push({ label: "Role / Context", value: entry.roleType });
+  }
+
+  return {
+    title: entry.title,
+    categoryLabel: journeyKindLabels[entry.kind],
+    badgeLabel: entry.badgeLabel,
+    subtitle: entry.organization,
+    dateLabel,
+    summary: entry.summary,
+    highlights: entry.highlights,
+    facts,
+    skills: entry.skills,
+    media: entry.previewMedia,
+    links: entry.evidence,
+  };
+}
 
 export function JourneyTimeline({
   entries,
@@ -18,6 +58,7 @@ export function JourneyTimeline({
   entries: readonly JourneyEntry[];
 }) {
   const [activeKind, setActiveKind] = useState<JourneyFilter>("all");
+  const [previewEntry, setPreviewEntry] = useState<JourneyEntry | null>(null);
   const sorted = useMemo(() => sortJourneyEntries(entries), [entries]);
 
   const countsByKind = useMemo(
@@ -37,6 +78,11 @@ export function JourneyTimeline({
         ? sorted
         : sorted.filter((entry) => entry.kind === activeKind),
     [activeKind, sorted],
+  );
+
+  const previewData = useMemo(
+    () => (previewEntry ? buildJourneyPreview(previewEntry) : null),
+    [previewEntry],
   );
 
   return (
@@ -86,79 +132,139 @@ export function JourneyTimeline({
 
       {visibleEntries.length > 0 ? (
         <ol className={styles.timeline} aria-label="Chronological journey">
-          {visibleEntries.map((entry) => (
-            <li className={styles.item} data-kind={entry.kind} key={entry.slug}>
-              <div className={styles.dateColumn}>
-                <p className={styles.dateRange}>
-                  <time data-role="start-date" dateTime={entry.startDate}>
-                    {formatPortfolioDate(entry.startDate)}
-                  </time>
-                  {entry.ongoing ? (
-                    <span> — Present</span>
-                  ) : entry.endDate ? (
-                    <>
-                      <span aria-hidden="true"> to </span>
-                      <time dateTime={entry.endDate}>
-                        {formatPortfolioDate(entry.endDate)}
-                      </time>
-                    </>
+          {visibleEntries.map((entry) => {
+            const hasMedia = Boolean(entry.previewMedia && entry.previewMedia.length > 0);
+            const firstMedia = entry.previewMedia?.[0];
+
+            return (
+              <li
+                className={styles.item}
+                data-distinction={entry.badgeLabel ? "true" : undefined}
+                data-kind={entry.kind}
+                key={entry.slug}
+              >
+                <div className={styles.dateColumn}>
+                  <p className={styles.dateRange}>
+                    <time data-role="start-date" dateTime={entry.startDate}>
+                      {formatPortfolioDate(entry.startDate)}
+                    </time>
+                    {entry.ongoing ? (
+                      <span> — Present</span>
+                    ) : entry.endDate ? (
+                      <>
+                        <span aria-hidden="true"> to </span>
+                        <time dateTime={entry.endDate}>
+                          {formatPortfolioDate(entry.endDate)}
+                        </time>
+                      </>
+                    ) : null}
+                  </p>
+                  {entry.location ? (
+                    <p className={styles.location}>{entry.location}</p>
                   ) : null}
-                </p>
-                {entry.location ? (
-                  <p className={styles.location}>{entry.location}</p>
-                ) : null}
-              </div>
+                </div>
 
-              <div className={styles.card}>
-                <p className={styles.meta}>
-                  <span className={styles.kindTag} data-kind={entry.kind}>
-                    {journeyKindLabels[entry.kind]}
-                  </span>
-                  {entry.organization ? (
-                    <span className={styles.org}>{entry.organization}</span>
-                  ) : null}
-                  {entry.roleType ? (
-                    <span className={styles.roleType}>{entry.roleType}</span>
-                  ) : null}
-                </p>
+                <div className={styles.card}>
+                  <div className={styles.cardLayout} data-has-thumb={hasMedia}>
+                    <div className={styles.cardMain}>
+                      <p className={styles.meta}>
+                        <span className={styles.kindTag} data-kind={entry.kind}>
+                          {journeyKindLabels[entry.kind]}
+                        </span>
+                        {entry.badgeLabel ? (
+                          <span className={styles.distinctionTag}>
+                            {entry.badgeLabel}
+                          </span>
+                        ) : null}
+                        {entry.organization ? (
+                          <span className={styles.org}>{entry.organization}</span>
+                        ) : null}
+                        {entry.roleType ? (
+                          <span className={styles.roleType}>{entry.roleType}</span>
+                        ) : null}
+                      </p>
 
-                <h3>{entry.title}</h3>
-                <p className={styles.summary}>{entry.summary}</p>
+                      <h3>{entry.title}</h3>
+                      <p className={styles.summary}>{entry.summary}</p>
 
-                {entry.highlights && entry.highlights.length > 0 ? (
-                  <ul className={styles.highlights}>
-                    {entry.highlights.map((highlight) => (
-                      <li key={highlight}>{highlight}</li>
-                    ))}
-                  </ul>
-                ) : null}
+                      {entry.highlights && entry.highlights.length > 0 ? (
+                        <ul className={styles.highlights}>
+                          {entry.highlights.map((highlight) => (
+                            <li key={highlight}>{highlight}</li>
+                          ))}
+                        </ul>
+                      ) : null}
 
-                {entry.skills && entry.skills.length > 0 ? (
-                  <div className={styles.skills}>
-                    {entry.skills.slice(0, 8).map((skill) => (
-                      <span key={skill}>{skill}</span>
-                    ))}
-                  </div>
-                ) : null}
+                      {entry.skills && entry.skills.length > 0 ? (
+                        <div className={styles.skills}>
+                          {entry.skills.slice(0, 8).map((skill) => (
+                            <span key={skill}>{skill}</span>
+                          ))}
+                        </div>
+                      ) : null}
 
-                {entry.evidence && entry.evidence.length > 0 ? (
-                  <div className={styles.links}>
-                    {entry.evidence.map((evidence) => (
-                      <a
-                        href={evidence.url}
-                        key={evidence.url}
-                        rel="noreferrer noopener"
-                        target="_blank"
+                      <div className={styles.actionsRow}>
+                        <button
+                          className={styles.previewButton}
+                          onClick={() => setPreviewEntry(entry)}
+                          type="button"
+                        >
+                          {hasMedia
+                            ? entry.previewMedia && entry.previewMedia.length > 1
+                              ? `Preview (${entry.previewMedia.length} files)`
+                              : "Preview certificate"
+                            : "Preview details"}
+                        </button>
+
+                        {entry.evidence && entry.evidence.length > 0 ? (
+                          <div className={styles.links}>
+                            {entry.evidence.map((evidence) => (
+                              <a
+                                href={evidence.url}
+                                key={evidence.url}
+                                rel="noreferrer noopener"
+                                target="_blank"
+                              >
+                                {evidence.label}
+                                <span className={styles.externalNote}> (external)</span>
+                              </a>
+                            ))}
+                          </div>
+                        ) : null}
+                      </div>
+                    </div>
+
+                    {firstMedia ? (
+                      <button
+                        aria-label={`Open full preview for ${entry.title}`}
+                        className={styles.thumbPreview}
+                        onClick={() => setPreviewEntry(entry)}
+                        type="button"
                       >
-                        {evidence.label}
-                        <span className={styles.externalNote}> (external)</span>
-                      </a>
-                    ))}
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          alt={firstMedia.alt}
+                          decoding="async"
+                          loading="lazy"
+                          referrerPolicy={
+                            firstMedia.src.startsWith("https://")
+                              ? "no-referrer"
+                              : undefined
+                          }
+                          src={resolveThumbnailSrc(firstMedia.src)}
+                        />
+                        <span className={styles.thumbCaption}>
+                          {entry.previewMedia && entry.previewMedia.length > 1
+                            ? `Preview · ${entry.previewMedia.length} images`
+                            : "Click to preview"}
+                        </span>
+                      </button>
+                    ) : null}
                   </div>
-                ) : null}
-              </div>
-            </li>
-          ))}
+                </div>
+              </li>
+            );
+          })}
         </ol>
       ) : (
         <div className={styles.empty}>
@@ -169,6 +275,8 @@ export function JourneyTimeline({
           </p>
         </div>
       )}
+
+      <PreviewModal item={previewData} onClose={() => setPreviewEntry(null)} />
     </div>
   );
 }

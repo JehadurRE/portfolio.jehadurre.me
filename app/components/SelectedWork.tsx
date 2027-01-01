@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { contentRepository, type EvidenceLink } from "@/content";
 import { siteUrl } from "@/lib/site-url";
+import { CaseStudyPreviewButton } from "./CaseStudyPreviewButton";
 import { EngagementLink } from "./EngagementLink";
 import { GithubActivityShowcase } from "./GithubActivityShowcase";
 import styles from "./SelectedWork.module.css";
@@ -93,9 +94,41 @@ export function SelectedWorkSection() {
           {featuredCaseStudies.map(({ caseStudy, project }, index) => {
             const keyDecision = caseStudy.decisions[0];
             const layout = previewLayouts[index] ?? "lead";
-            const visualPreview = caseStudy.media.find(
-              (item) => item.kind === "screenshot" || item.kind === "diagram",
+            const visualMedia = caseStudy.media.filter(
+              (item): item is Extract<typeof item, { kind: "screenshot" | "diagram" }> =>
+                item.kind === "screenshot" || item.kind === "diagram",
             );
+            const visualPreview = visualMedia[0];
+            const previewModalData = {
+              title: project.title,
+              categoryLabel: project.category.map(sentenceCase).join(" / "),
+              badgeLabel: `Maturity: ${maturityLabels[project.maturity]}`,
+              subtitle: `${sentenceCase(project.repositoryType)} repository`,
+              summary: project.summary,
+              highlights: [
+                `Problem: ${caseStudy.problem}`,
+                `Key decision — ${keyDecision.title}: ${keyDecision.rationale}`,
+                ...caseStudy.outcomes.slice(0, 2).map((item) => item.statement),
+              ],
+              facts: [
+                { label: "Role", value: caseStudy.role },
+                {
+                  label: "Repository",
+                  value: `${sentenceCase(project.repositoryType)} · ${maturityLabels[project.maturity]}`,
+                },
+              ],
+              skills: project.technologies,
+              media: visualMedia.map((mediaItem) => ({
+                src: mediaItem.src,
+                alt: mediaItem.alt,
+                caption: mediaItem.caption,
+              })),
+              links: caseStudy.evidence,
+              internalLink: {
+                label: "Open full Case Study",
+                href: `/work/${project.slug}`,
+              },
+            };
 
             return (
               <article
@@ -136,12 +169,15 @@ export function SelectedWorkSection() {
                     </figure>
                   ) : null}
 
-                  <Link
-                    className={styles.detailLink}
-                    href={`/work/${project.slug}`}
-                  >
-                    Read the verified Case Study
-                  </Link>
+                  <div className={styles.introActions}>
+                    <Link
+                      className={styles.detailLink}
+                      href={`/work/${project.slug}`}
+                    >
+                      Read the verified Case Study
+                    </Link>
+                    <CaseStudyPreviewButton data={previewModalData} />
+                  </div>
                 </div>
 
                 <div className={styles.previewDetails}>

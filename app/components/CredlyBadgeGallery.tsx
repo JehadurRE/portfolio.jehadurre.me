@@ -3,6 +3,8 @@
 import { useMemo, useState } from "react";
 import type { Credential } from "@/content";
 import { formatPortfolioDate } from "@/lib/journey";
+import { siteUrl } from "@/lib/site-url";
+import { PreviewModal, type PreviewModalData } from "./PreviewModal";
 import styles from "./CredlyBadgeGallery.module.css";
 
 type CredentialFilter = "all" | "credly" | "cloud" | "ai" | "technical" | "professional";
@@ -16,6 +18,56 @@ const filterOptions: readonly { id: CredentialFilter; label: string }[] = [
   { id: "professional", label: "Security & National Exam" },
 ];
 
+function resolveBadgeSrc(src: string): string {
+  return src.startsWith("/") ? siteUrl(src) : src;
+}
+
+function buildCredentialPreview(credential: Credential): PreviewModalData {
+  const facts: { label: string; value: string }[] = [
+    { label: "Issuer", value: credential.issuer },
+    {
+      label: credential.dateLabel ?? "Issued",
+      value: formatPortfolioDate(credential.issueDate),
+    },
+  ];
+  if (credential.credentialId) {
+    facts.push({ label: "Credential ID", value: credential.credentialId });
+  }
+  if (credential.grade) {
+    facts.push({ label: "Achieved Grade", value: credential.grade });
+  }
+
+  return {
+    title: credential.title,
+    categoryLabel:
+      credential.source === "credly"
+        ? "Credly Digital Badge"
+        : credential.source === "national-exam"
+          ? "National Examination"
+          : "Verified Credential",
+    badgeLabel: credential.badgeLabel,
+    subtitle: credential.issuer,
+    dateLabel: formatPortfolioDate(credential.issueDate),
+    summary:
+      credential.description ??
+      `Verified credential issued by ${credential.issuer} on ${formatPortfolioDate(credential.issueDate)}.`,
+    facts,
+    skills: credential.skills,
+    media: credential.imageUrl
+      ? [
+          {
+            src: credential.imageUrl,
+            alt: `${credential.title} badge or certificate issued by ${credential.issuer}`,
+            caption: credential.credentialId
+              ? `${credential.issuer} · ${credential.credentialId}`
+              : credential.issuer,
+          },
+        ]
+      : undefined,
+    links: credential.verification ? [credential.verification] : undefined,
+  };
+}
+
 export function CredlyBadgeGallery({
   credentials,
 }: {
@@ -23,6 +75,7 @@ export function CredlyBadgeGallery({
 }) {
   const [activeFilter, setActiveFilter] = useState<CredentialFilter>("all");
   const [showAllCredentials, setShowAllCredentials] = useState(false);
+  const [previewCredential, setPreviewCredential] = useState<Credential | null>(null);
 
   const credlyBadges = useMemo(
     () => credentials.filter((item) => item.source === "credly" && item.imageUrl),
@@ -47,6 +100,11 @@ export function CredlyBadgeGallery({
       ? filteredCredentials
       : filteredCredentials.slice(0, 12);
 
+  const previewData = useMemo(
+    () => (previewCredential ? buildCredentialPreview(previewCredential) : null),
+    [previewCredential],
+  );
+
   return (
     <aside
       className={styles.wrapper}
@@ -58,7 +116,8 @@ export function CredlyBadgeGallery({
           <h2 id="credentials-title">Credentials</h2>
           <p className={styles.subtitle}>
             Verified digital badges from Credly alongside Coursera, LinkedIn Learning,
-            GeeksforGeeks, and the national ITEE Fundamental IT Engineer Examination.
+            GeeksforGeeks, Udyon Foundation, and the national ITEE Fundamental IT Engineer
+            Examination.
           </p>
         </div>
         {credlyBadges.length > 0 ? (
@@ -88,7 +147,12 @@ export function CredlyBadgeGallery({
               <ul className={styles.badgeGrid} aria-label="Credly digital badges">
                 {credlyBadges.map((badge) => (
                   <li className={styles.badgeCard} key={badge.slug}>
-                    <div className={styles.badgeArtwork}>
+                    <button
+                      aria-label={`Preview ${badge.title} badge`}
+                      className={styles.badgeArtworkButton}
+                      onClick={() => setPreviewCredential(badge)}
+                      type="button"
+                    >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         alt={`${badge.title} badge issued by ${badge.issuer}`}
@@ -96,10 +160,10 @@ export function CredlyBadgeGallery({
                         height={88}
                         loading="eager"
                         referrerPolicy="no-referrer"
-                        src={badge.imageUrl}
+                        src={resolveBadgeSrc(badge.imageUrl!)}
                         width={88}
                       />
-                    </div>
+                    </button>
                     <div className={styles.badgeBody}>
                       <span className={styles.badgeIssuer}>{badge.issuer}</span>
                       <h4>{badge.title}</h4>
@@ -113,17 +177,26 @@ export function CredlyBadgeGallery({
                           ))}
                         </div>
                       ) : null}
-                      {badge.verification ? (
-                        <a
-                          className={styles.verifyLink}
-                          href={badge.verification.url}
-                          rel="noreferrer noopener"
-                          target="_blank"
+                      <div className={styles.badgeActions}>
+                        <button
+                          className={styles.previewChip}
+                          onClick={() => setPreviewCredential(badge)}
+                          type="button"
                         >
-                          {badge.verification.label}
-                          <span className={styles.externalNote}> (external)</span>
-                        </a>
-                      ) : null}
+                          Preview
+                        </button>
+                        {badge.verification ? (
+                          <a
+                            className={styles.verifyLink}
+                            href={badge.verification.url}
+                            rel="noreferrer noopener"
+                            target="_blank"
+                          >
+                            {badge.verification.label}
+                            <span className={styles.externalNote}> (external)</span>
+                          </a>
+                        ) : null}
+                      </div>
                     </div>
                   </li>
                 ))}
@@ -162,7 +235,11 @@ export function CredlyBadgeGallery({
                   <div className={styles.cardHeader}>
                     <div className={styles.cardTop}>
                       <span className={styles.issuerPill}>{credential.issuer}</span>
-                      {credential.grade ? (
+                      {credential.badgeLabel ? (
+                        <span className={styles.distinctionBadge}>
+                          {credential.badgeLabel}
+                        </span>
+                      ) : credential.grade ? (
                         <span className={styles.gradeBadge}>
                           Grade {credential.grade}
                         </span>
@@ -175,40 +252,49 @@ export function CredlyBadgeGallery({
                   </div>
                   <div className={styles.cardFooter}>
                     <dl className={styles.credentialFacts}>
-                    <div>
-                      <dt>Issuer</dt>
-                      <dd>{credential.issuer}</dd>
-                    </div>
-                    <div>
-                      <dt>{credential.dateLabel ?? "Issued"}</dt>
-                      <dd>
-                        <time dateTime={credential.issueDate}>
-                          {formatPortfolioDate(credential.issueDate)}
-                        </time>
-                      </dd>
-                    </div>
-                    {credential.credentialId ? (
                       <div>
-                        <dt>Credential identifier</dt>
-                        <dd>{credential.credentialId}</dd>
+                        <dt>Issuer</dt>
+                        <dd>{credential.issuer}</dd>
                       </div>
-                    ) : null}
-                  </dl>
-                    {credential.verification ? (
-                      <a
-                        className={styles.verifyLink}
-                        href={credential.verification.url}
-                        rel="noreferrer noopener"
-                        target="_blank"
+                      <div>
+                        <dt>{credential.dateLabel ?? "Issued"}</dt>
+                        <dd>
+                          <time dateTime={credential.issueDate}>
+                            {formatPortfolioDate(credential.issueDate)}
+                          </time>
+                        </dd>
+                      </div>
+                      {credential.credentialId ? (
+                        <div>
+                          <dt>Credential identifier</dt>
+                          <dd>{credential.credentialId}</dd>
+                        </div>
+                      ) : null}
+                    </dl>
+                    <div className={styles.cardActionRow}>
+                      <button
+                        className={styles.previewChip}
+                        onClick={() => setPreviewCredential(credential)}
+                        type="button"
                       >
-                        {credential.verification.label}
-                        <span className={styles.externalNote}> (external)</span>
-                      </a>
-                    ) : (
-                      <p className={styles.verificationUnavailable}>
-                        Public verification link unavailable
-                      </p>
-                    )}
+                        {credential.imageUrl ? "Preview" : "Details"}
+                      </button>
+                      {credential.verification ? (
+                        <a
+                          className={styles.verifyLink}
+                          href={credential.verification.url}
+                          rel="noreferrer noopener"
+                          target="_blank"
+                        >
+                          {credential.verification.label}
+                          <span className={styles.externalNote}> (external)</span>
+                        </a>
+                      ) : (
+                        <p className={styles.verificationUnavailable}>
+                          Public verification link unavailable
+                        </p>
+                      )}
+                    </div>
                   </div>
                 </li>
               ))}
@@ -230,6 +316,11 @@ export function CredlyBadgeGallery({
           </div>
         </>
       )}
+
+      <PreviewModal
+        item={previewData}
+        onClose={() => setPreviewCredential(null)}
+      />
     </aside>
   );
 }
