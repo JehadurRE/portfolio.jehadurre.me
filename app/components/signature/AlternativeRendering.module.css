@@ -1,0 +1,195 @@
+.frame {
+  position: relative;
+  inline-size: 100%;
+  max-inline-size: 45rem;
+  min-inline-size: 0;
+  overflow: clip;
+  isolation: isolate;
+  color: var(--color-ink);
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      color-mix(in srgb, var(--color-highlight) 13%, transparent) 0 7%,
+      transparent 31%
+    ),
+    linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--color-surface) 92%, transparent),
+      color-mix(in srgb, var(--color-surface-muted) 76%, transparent)
+    );
+  border-block: 1px solid var(--color-border);
+}
+
+.frame::before,
+.frame::after {
+  position: absolute;
+  z-index: -1;
+  inline-size: 18%;
+  aspect-ratio: 1;
+  content: "";
+  background: var(--color-accent);
+  opacity: 0.08;
+  border-radius: var(--radius-petal);
+}
+
+.frame::before {
+  inset-block-start: 6%;
+  inset-inline-end: 5%;
+  rotate: 32deg;
+}
+
+.frame::after {
+  inset-block-end: 5%;
+  inset-inline-start: 4%;
+  rotate: 204deg;
+}
+
+.composition {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.guide {
+  fill: none;
+  stroke: var(--color-border);
+  stroke-width: 1;
+  opacity: 0.38;
+  vector-effect: non-scaling-stroke;
+}
+
+.outerPetals,
+.middlePetals,
+.innerPetals {
+  stroke-linejoin: round;
+}
+
+.outerPetals {
+  fill: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  stroke: color-mix(in srgb, var(--color-accent) 42%, transparent);
+  stroke-width: 1.2;
+}
+
+.middlePetals {
+  fill: color-mix(in srgb, var(--color-accent) 18%, transparent);
+  stroke: color-mix(in srgb, var(--color-accent) 62%, transparent);
+  stroke-width: 1.4;
+}
+
+.innerPetals {
+  fill: color-mix(in srgb, var(--color-highlight) 24%, transparent);
+  stroke: color-mix(in srgb, var(--color-highlight) 74%, transparent);
+  stroke-width: 1.6;
+}
+
+.pollenRing {
+  fill: color-mix(in srgb, var(--color-highlight) 34%, var(--color-surface));
+  stroke: var(--color-highlight);
+  stroke-width: 2;
+}
+
+.pollenCore {
+  fill: var(--color-highlight);
+  opacity: 0.88;
+}
+
+.network,
+.foregroundNodes {
+  fill: var(--color-surface);
+  stroke: var(--color-verified);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.network path {
+  fill: none;
+  opacity: 0.78;
+}
+
+.network circle:nth-of-type(4n + 1),
+.foregroundNodes circle:nth-of-type(3n + 1) {
+  fill: var(--color-highlight);
+  stroke: var(--color-ink);
+}
+
+.avatarHalo {
+  fill: color-mix(in srgb, var(--color-surface) 86%, transparent);
+  stroke: color-mix(in srgb, var(--color-highlight) 72%, var(--color-border));
+  stroke-width: 12;
+  vector-effect: non-scaling-stroke;
+}
+
+.avatarBody {
+  fill: var(--color-ink);
+  stroke: var(--color-canvas);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.avatarCut {
+  fill: var(--color-canvas);
+  opacity: 0.28;
+}
+
+.avatarDetail {
+  fill: none;
+  stroke: var(--color-canvas);
+  stroke-linecap: round;
+  stroke-width: 3;
+  opacity: 0.66;
+  vector-effect: non-scaling-stroke;
+}
+
+.foregroundNodes {
+  stroke: var(--color-accent);
+  stroke-width: 2.5;
+}
+
+.foregroundNodes path {
+  fill: none;
+}
+
+@media (max-width: 39.99rem) {
+  .frame {
+    border-block-width: 0;
+  }
+
+  .guide {
+    opacity: 0.24;
+  }
+
+  .outerPetals {
+    stroke-width: 1.6;
+  }
+}
+
+@media (forced-colors: active) {
+  .frame {
+    color: CanvasText;
+    background: Canvas;
+    border-color: CanvasText;
+  }
+
+  .guide,
+  .outerPetals,
+  .middlePetals,
+  .innerPetals,
+  .pollenRing,
+  .network,
+  .foregroundNodes,
+  .avatarHalo,
+  .avatarBody,
+  .avatarDetail {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+
+  .pollenCore,
+  .network circle,
+  .foregroundNodes circle,
+  .avatarBody {
+    fill: CanvasText;
+  }
+}

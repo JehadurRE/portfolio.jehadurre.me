@@ -6,60 +6,128 @@ endobj
 << /Type /Pages /Count 1 /Kids [3 0 R] >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 750 >>
+<< /Length 2459 >>
 stream
 BT
-/F1 22 Tf
-50 730 Td
-(Md. Jehadur Rahman Emran) Tj
+/F2 20 Tf
+1 0 0 1 50 748 Tm
+(Jehadur Rahman Emran) Tj
 /F1 12 Tf
-0 -25 Td
-(Software Engineer & AI Researcher) Tj
-0 -18 Td
-(Email: emran.jehadur@gmail.com  |  Portfolio: https://jehadurre.me  |  GitHub: JehadurRE) Tj
-0 -30 Td
-(SUMMARY) Tj
-0 -15 Td
-(Passionate full-stack engineer and researcher specializing in React, TypeScript, Node.js, and Machine Learning.) Tj
-0 -30 Td
-(TECHNICAL SKILLS) Tj
-0 -15 Td
-(Languages & Tools: TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind CSS, Supabase, Git, Docker) Tj
-0 -30 Td
-(EXPERIENCE & PROJECTS) Tj
-0 -15 Td
-(Full-Stack Developer & Researcher  -  Portfolio & Open Source Projects) Tj
-0 -15 Td
-(- Architected responsive web applications using Vite, React 18, and Tailwind CSS.) Tj
-0 -15 Td
-(- Integrated Supabase backend with row-level security and real-time database capabilities.) Tj
-0 -15 Td
-(- Conducted computer science research and machine learning pipeline optimization.) Tj
-0 -30 Td
-(EDUCATION & CERTIFICATIONS) Tj
-0 -15 Td
-(B.Sc. in Computer Science & Engineering) Tj
-0 -15 Td
-(Multi-cloud technical certifications in AWS, Docker, and Web Development) Tj
+1 0 0 1 50 724 Tm
+(Software Engineer and Researcher) Tj
+/F1 9 Tf
+1 0 0 1 50 706 Tm
+(Dhaka, Bangladesh | emran.jehadur@gmail.com | github.com/JehadurRE) Tj
+/F1 9 Tf
+1 0 0 1 50 692 Tm
+(linkedin.com/in/jehadurre | jehadurre.me) Tj
+/F2 11 Tf
+1 0 0 1 50 664 Tm
+(PROFILE) Tj
+/F1 10 Tf
+1 0 0 1 50 648 Tm
+(Software engineer and researcher focused on Bangla and Unicode tooling,) Tj
+/F1 10 Tf
+1 0 0 1 50 634 Tm
+(developer infrastructure, full-stack products, and applied machine learning.) Tj
+/F1 10 Tf
+1 0 0 1 50 620 Tm
+(Current public affiliation: Cloud Connect AI.) Tj
+/F2 11 Tf
+1 0 0 1 50 592 Tm
+(SELECTED WORK) Tj
+/F2 10 Tf
+1 0 0 1 50 576 Tm
+(Bijoy2Unicode) Tj
+/F1 9 Tf
+1 0 0 1 50 562 Tm
+(TypeScript library, CLI, and browser app for legacy Bijoy document conversion.) Tj
+/F1 9 Tf
+1 0 0 1 50 548 Tm
+(github.com/JehadurRE/Bijoy2Unicode | npmjs.com/package/bijoy2unicode) Tj
+/F2 10 Tf
+1 0 0 1 50 526 Tm
+(rattle-mermaid) Tj
+/F1 9 Tf
+1 0 0 1 50 512 Tm
+(Native Mermaid renderer for CLI, documentation, and CI workflows.) Tj
+/F1 9 Tf
+1 0 0 1 50 498 Tm
+(github.com/JehadurRE/rattle-mermaid) Tj
+/F2 10 Tf
+1 0 0 1 50 476 Tm
+(bangla-normalize) Tj
+/F1 9 Tf
+1 0 0 1 50 462 Tm
+(TypeScript and Dart libraries for Bangla normalization, search, and graphemes.) Tj
+/F1 9 Tf
+1 0 0 1 50 448 Tm
+(github.com/JehadurRE/bangla-normalize) Tj
+/F2 10 Tf
+1 0 0 1 50 426 Tm
+(Onnesha Assessment Arena) Tj
+/F1 9 Tf
+1 0 0 1 50 412 Tm
+(Work-in-progress full-stack institutional examination and merit platform.) Tj
+/F1 9 Tf
+1 0 0 1 50 398 Tm
+(github.com/JehadurRE/OnneshaAssist) Tj
+/F2 11 Tf
+1 0 0 1 50 370 Tm
+(RESEARCH) Tj
+/F1 9 Tf
+1 0 0 1 50 354 Tm
+(Edge-Fog-Cloud Based Hierarchical Communication Network for Traffic) Tj
+/F1 9 Tf
+1 0 0 1 50 340 Tm
+(Management System. Book chapter, CRC Press, published 2026.) Tj
+/F1 9 Tf
+1 0 0 1 50 326 Tm
+(doi.org/10.1201/9781003485803-11) Tj
+/F2 11 Tf
+1 0 0 1 50 298 Tm
+(PUBLIC PROFILES) Tj
+/F1 9 Tf
+1 0 0 1 50 282 Tm
+(Google Scholar: scholar.google.com/citations?user=xfSa-0oAAAAJ) Tj
+/F1 9 Tf
+1 0 0 1 50 268 Tm
+(ResearchGate: researchgate.net/profile/Md-Jehad) Tj
+/F1 9 Tf
+1 0 0 1 50 254 Tm
+(Writing: dev.to/jehadurre) Tj
+/F2 11 Tf
+1 0 0 1 50 226 Tm
+(AVAILABILITY) Tj
+/F1 9 Tf
+1 0 0 1 50 210 Tm
+(Open to collaboration on developer tooling, AI infrastructure, and language) Tj
+/F1 9 Tf
+1 0 0 1 50 196 Tm
+(technology. Remote-work and employment availability are not publicly stated.) Tj
 ET
 endstream
 endobj
 5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
 xref
-0 6
+0 7
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000240 00000 n 
-0000001041 00000 n 
+0000000251 00000 n 
+0000002761 00000 n 
+0000002831 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 7 /Root 1 0 R >>
 startxref
-1112
+2906
 %%EOF

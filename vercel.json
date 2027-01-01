@@ -1,8 +1,15 @@
 {
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "NEXT_PUBLIC_BASE_PATH=/ NEXT_PUBLIC_SITE_URL=https://jehadurre.me pnpm build",
+  "outputDirectory": "out",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/project/:id", "destination": "https://github.com/JehadurRE/:id", "permanent": false },
+    { "source": "/project/:id/", "destination": "https://github.com/JehadurRE/:id", "permanent": false },
+    { "source": "/blog/:slug", "destination": "/writing/", "permanent": false },
+    { "source": "/blog/:slug/", "destination": "/writing/", "permanent": false },
+    { "source": "/admin/:path*", "destination": "/", "permanent": false }
   ]
 }

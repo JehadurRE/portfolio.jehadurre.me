@@ -1,0 +1,676 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Modernize the project toolchain and test foundation": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754353790
+      },
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754382740
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754967971
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798756542507
+      }
+    ],
+    "1.2 Implement the Chrysanthemum Identity foundations": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754354198
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798756549234
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798757260706
+      }
+    ],
+    "1.3 Build typed content models, validation, and URL helpers": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754354433
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798756550636
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798757265580
+      }
+    ],
+    "1.4 Curate and verify the initial Content Repository": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754354594
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798757272921
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758108622
+      }
+    ],
+    "1.5 Write the property test for Property 1: Evidence integrity": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754354841
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798757273940
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758125094
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758286529
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758445486
+      }
+    ],
+    "1.6 Write the property test for Property 2: Content-schema soundness": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754355005
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798757275192
+      },
+      {
+        "executionId": "172d8bda-01ea-4fd3-8893-b2d811288c8b",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758130599
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758287731
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758449500
+      }
+    ],
+    "1.8 Checkpoint: validate the content foundation": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754355200
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758455417
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758623914
+      }
+    ],
+    "2.1 Build the semantic application shell": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754355389
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758631955
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798759722795
+      }
+    ],
+    "2.2 Implement the Theme Controller without a paint flash": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754355562
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758633052
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798759735021
+      }
+    ],
+    "2.3 Build the HTML-first home-page narrative": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754355788
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758634120
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798759740439
+      }
+    ],
+    "2.4 Test the shell, navigation, theme, and static baseline": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754356147
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798759761900
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798760896525
+      }
+    ],
+    "3.1 Create the Alternative Rendering": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754356420
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798758635645
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798759748183
+      }
+    ],
+    "3.2 Build the procedural 3D chrysanthemum and avatar composition": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754357125
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798759759486
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798760901532
+      }
+    ],
+    "3.3 Implement the Motion Controller and one hero transition": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754357330
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798760908314
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798763944758
+      }
+    ],
+    "3.4 Defer and optimize Signature Experience assets": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754357545
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798760909504
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798763949606
+      }
+    ],
+    "3.5 Test Signature Experience states": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754357865
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798764472560
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766253045
+      }
+    ],
+    "4.1 Implement selected work on the home page": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754358194
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798760910684
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798763953607
+      }
+    ],
+    "4.2 Build the searchable Project Catalog": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754358467
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798764474047
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766257705
+      }
+    ],
+    "4.3 Generate Project and Case Study routes": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754358815
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798764475037
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766262171
+      }
+    ],
+    "4.4 Add Case Study media and evidence presentation": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754359206
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798764476264
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766267410
+      }
+    ],
+    "4.5 Write the property test for Property 3: Discovery equivalence": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754359432
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767180758
+      }
+    ],
+    "4.6 Test work discovery and Project routes": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754359603
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767183655
+      }
+    ],
+    "5.1 Build the evidence-linked capability matrix": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754359804
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798760912118
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798763957578
+      }
+    ],
+    "5.2 Build the Research Catalog and detail routes": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754359993
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798764477463
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766272096
+      }
+    ],
+    "5.3 Build the chronological journey, writing index, and credentials": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754360209
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766279062
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767160919
+      }
+    ],
+    "5.4 Write the property test for Property 4: Journey ordering": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754360445
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767184090
+      }
+    ],
+    "5.5 Test research, journey, writing, and credential behavior": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754360710
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767184315
+      }
+    ],
+    "6.1 Implement the global Search Palette": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754360889
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766280077
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767166040
+      }
+    ],
+    "6.2 Implement direct contact and conversion paths": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754361571
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798760912517
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798763962093
+      }
+    ],
+    "6.3 Implement the optional Contact Provider adapter and form states": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754362088
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766281140
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767170670
+      }
+    ],
+    "6.4 Implement the Analytics Adapter privacy boundary": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754362463
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798763967510
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798764465407
+      }
+    ],
+    "6.5 Write the property test for Property 5: Analytics privacy boundary": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754362877
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798766282212
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767175072
+      }
+    ],
+    "6.6 Test global search, contact, and analytics fallbacks": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754363530
+      },
+      {
+        "executionId": "cea4ceec-6375-4719-a87f-3629211fa4b6",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767184855
+      }
+    ],
+    "7.1 Implement SEO Metadata, Structured Data, and discovery files": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754364162
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767418540
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767732309
+      }
+    ],
+    "7.2 Make the Static Export base-path safe": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754364578
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798767740080
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798768363466
+      }
+    ],
+    "7.3 Consolidate deployment automation and required checks": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754364741
+      }
+    ],
+    "7.4 Add generated-output security and link checks": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754364977
+      }
+    ],
+    "7.5 Checkpoint: verify the complete static application": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754365139
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798768374125
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798771790728
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798771803375
+      },
+      {
+        "executionId": "e36fff4b-c85e-49d1-bf72-2afc445f4f37",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798772589795
+      }
+    ],
+    "8.1 Implement primary Recruiter end-to-end journeys": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754365372
+      }
+    ],
+    "8.2 Implement resilience and no-JavaScript journeys": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754365613
+      }
+    ],
+    "8.3 Complete responsive, accessibility, and visual review": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754365799
+      }
+    ],
+    "8.4 Measure and optimize production performance": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754365984
+      }
+    ],
+    "8.5 Final checkpoint: run the production release gate": [
+      {
+        "executionId": "a0b5dde6-df99-4974-90b2-25d54a374091",
+        "chatSessionId": "sess_06446317-a8de-45f2-835e-3e47e78c23d9",
+        "timestamp": 1798754366162
+      }
+    ]
+  }
+}

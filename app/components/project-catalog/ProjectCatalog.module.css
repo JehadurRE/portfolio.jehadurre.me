@@ -1,0 +1,322 @@
+.catalog {
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 5rem);
+}
+
+.discoveryPanel {
+  display: grid;
+  gap: var(--space-6);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border: 1px solid var(--color-border);
+  border-block-start: 0.3rem solid var(--color-accent);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface);
+}
+
+.discoveryHeading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-6);
+}
+
+.discoveryHeading h2,
+.emptyState h2 {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: clamp(1.5rem, 2vw, 2.25rem);
+  font-weight: 590;
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: var(--line-height-heading);
+}
+
+.discoveryHeading p,
+.emptyState p {
+  max-inline-size: 62ch;
+  margin: var(--space-2) 0 0;
+  color: var(--color-ink-muted);
+}
+
+.discoveryPanel button,
+.emptyState button {
+  padding-inline: var(--space-4);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-control);
+  color: var(--color-accent-contrast);
+  background: var(--color-accent);
+  font: inherit;
+  font-size: var(--font-size-small);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.discoveryPanel button:disabled {
+  border-color: var(--color-border);
+  color: var(--color-ink-muted);
+  background: var(--color-surface-muted);
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.searchControl {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.searchControl label,
+.filterGrid legend {
+  color: var(--color-ink);
+  font-size: var(--font-size-small);
+  font-weight: 650;
+}
+
+.searchControl input {
+  inline-size: 100%;
+  min-block-size: 3.25rem;
+  padding-inline: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  font: inherit;
+}
+
+.searchControl input::placeholder {
+  color: var(--color-ink-muted);
+}
+
+.filterGrid {
+  display: grid;
+  gap: var(--space-5) var(--grid-gutter);
+}
+
+.filterGrid fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: var(--space-4) 0 0;
+  border: 0;
+  border-block-start: 1px solid var(--color-border);
+}
+
+.filterGrid legend {
+  padding: 0 var(--space-2) 0 0;
+}
+
+.filterGrid label {
+  display: flex;
+  min-block-size: var(--touch-target-min);
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-ink-muted);
+  font-size: var(--font-size-small);
+  cursor: pointer;
+}
+
+.filterGrid input {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  flex: 0 0 auto;
+  accent-color: var(--color-accent);
+}
+
+.scrollOptions {
+  max-block-size: 14rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.resultHeading {
+  display: grid;
+  gap: var(--space-2);
+  padding-block-end: var(--space-4);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.resultHeading p {
+  margin: 0;
+}
+
+.resultHeading p:last-child {
+  max-inline-size: 68ch;
+  color: var(--color-ink-muted);
+  font-size: var(--font-size-small);
+}
+
+.projectList {
+  display: grid;
+  border-block-start: 1px solid var(--color-border);
+}
+
+.projectCard {
+  display: grid;
+  gap: var(--space-6) var(--grid-gutter);
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  border-block-end: 1px solid var(--color-border);
+  scroll-margin-block-start: 6rem;
+}
+
+.projectCard > * {
+  min-inline-size: 0;
+}
+
+.recordMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin-block-end: var(--space-4);
+  color: var(--color-ink-muted);
+  font-size: 0.78rem;
+  font-weight: 620;
+}
+
+.recordMeta span:not(:last-child)::after {
+  margin-inline-start: var(--space-4);
+  color: var(--color-border);
+  content: "/";
+}
+
+.projectCard h2 {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: clamp(1.75rem, 3.2vw, 3.25rem);
+  font-weight: 590;
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: 1;
+}
+
+.projectCard h2 a {
+  color: var(--color-ink);
+  text-decoration-color: transparent;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.14em;
+}
+
+.projectCard h2 a:hover {
+  color: var(--color-accent-strong);
+  text-decoration-color: currentColor;
+}
+
+.summary {
+  max-inline-size: 60ch;
+  margin: var(--space-4) 0 0;
+  color: var(--color-ink-muted);
+  font-size: var(--font-size-lead);
+}
+
+.projectDetails {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  margin: 0;
+}
+
+.projectDetails div {
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.projectDetails dt,
+.evidence h3 {
+  margin: 0 0 var(--space-1);
+  color: var(--color-ink-muted);
+  font-size: 0.78rem;
+  font-weight: 650;
+}
+
+.projectDetails dd {
+  margin: 0;
+}
+
+.evidence {
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.evidence ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.evidence a {
+  display: inline-flex;
+  min-block-size: var(--touch-target-min);
+  align-items: center;
+  color: var(--color-accent);
+  font-size: var(--font-size-small);
+  font-weight: 650;
+  text-underline-offset: 0.22em;
+}
+
+.evidence a span {
+  margin-inline-start: 0.25em;
+  color: var(--color-ink-muted);
+  font-size: 0.75em;
+  font-weight: 450;
+}
+
+.emptyState {
+  padding: clamp(2rem, 5vw, 4rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.emptyState p {
+  margin-inline: auto;
+}
+
+.emptyState button {
+  margin-block-start: var(--space-5);
+}
+
+@media (min-width: 42rem) {
+  .filterGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .resultHeading {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: end;
+  }
+
+  .resultHeading p:last-child {
+    text-align: end;
+  }
+}
+
+@media (min-width: 64rem) {
+  .filterGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .projectCard {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .projectCard header {
+    grid-column: 1 / span 6;
+  }
+
+  .projectDetails {
+    grid-column: 7 / span 3;
+  }
+
+  .evidence {
+    grid-column: 10 / -1;
+  }
+}
+
+@media (forced-colors: active) {
+  .discoveryPanel,
+  .emptyState,
+  .searchControl input {
+    border-color: CanvasText;
+  }
+}
