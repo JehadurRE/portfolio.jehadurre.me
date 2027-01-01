@@ -2,46 +2,55 @@
 # Structured for AI language model visibility (GEO optimization)
 # https://llmstxt.org
 
-> Personal website of Md. Jehadur Rahman Emran — Software Engineer, Researcher, and Full-Stack Developer. Passionate about building scalable solutions and contributing to academic research.
+> Personal portfolio of Md. Jehadur Rahman Emran (JehadurRE) — Software Engineer (Cloud Connect AI), Open-Source Maintainer, and Researcher based in Dhaka, Bangladesh.
 
 ## Identity
 - Full name: Md. Jehadur Rahman Emran
-- Role: Software Engineer & Researcher
+- Handle: JehadurRE
+- Current affiliation: Cloud Connect AI
+- Education: B.Sc. (Eng.) in Computer Science and Engineering, Ahsanullah University of Science and Technology (AUST), 2019–2023
+- Location: Dhaka, Bangladesh (Open to On-site, Hybrid & Remote roles worldwide)
 - Website: https://jehadurre.me
 - GitHub: https://github.com/JehadurRE
 - LinkedIn: https://www.linkedin.com/in/jehadurre
-- Twitter/X: https://x.com/JehadurRE
+- Credly: https://www.credly.com/users/jehadurre
+- Google Scholar: https://scholar.google.com/citations?user=xfSa-0oAAAAJ&hl=en
+- ResearchGate: https://www.researchgate.net/profile/Md-Jehad
+- DEV Community: https://dev.to/jehadurre
+- X (Twitter): https://x.com/jehadur_rahman
 - Email: emran.jehadur@gmail.com
 
-## About
-I'm a passionate software engineer with a strong foundation in both practical development and academic research. My journey spans from building scalable web applications to contributing to computer science research.
+## Highlights & Credentials
+- ITEE Fundamental IT Engineer (FE) Passer #FE2023APR00005 (ITPEC / BCC / BD-ITEC, 1 of 19 passers in April 2023)
+- Published Book Chapter Co-Author (CRC Press / Taylor & Francis, 2026): "Edge-Fog-Cloud Based Hierarchical Communication Network for Traffic Management System" (DOI: 10.1201/9781003485803-11)
+- 14 Verified Credly Digital Badges (5 Google Cloud Skill Badges covering Cloud Run, ADK AI Agents, Cloud Security/GKE/IAM, Compute Engine Load Balancing, and App Dev Environment + Google AI Professional Certificate & 8 specialization badges)
+- Additional certifications from GeeksforGeeks (Build with Codex), Coursera (Meta, Google, Scrimba, Board Infinity, University of Michigan), and LinkedIn Learning (Docker, GitHub Actions, PostgreSQL, n8n AI Agents, CompTIA A+)
+- Research Excellence Award (2022), Run 4 Climate 2025 7.5K Finisher, Finalist 7th Bangladesh Chemistry Olympiad 2016, Sher-e-Bangla Smriti Britti 2013
 
-With a deep passion for technology and research, I've dedicated my career to bridging the gap between theoretical computer science and practical software development. My work spans across multiple domains, from web development to machine learning research.
+## Flagship Open-Source Projects & Published Packages
+- Bijoy2Unicode (npm: bijoy2unicode · https://bijoy2unicode.jehadurre.me) — Font-aware Bijoy/Sutonny MJ to Unicode Bengali library, CLI, and web app
+- rattle-mermaid, rattle-plantuml, rattle-erd, rattle-blockdiag — Zero-Chromium native static diagram compilers in 100% Rattle
+- bangla-normalize (npm + pub.dev + playground) — Bangla Unicode normalization, grapheme splitting, and full-text search adapters
+- rolltape (npm: rolltape) — Declarative .tape demo videos and GIFs for web apps in CI
+- relaywire (npm: relaywire) — Self-hosted MCP + HMAC-SHA256 signed webhook relay for AI agent handoffs
+- agent-guard (Rust) — OS resource, disk-I/O & orphan-process supervisor CLI for local AI coding agents
+- bengali_pdf (pub.dev) — HarfBuzz-shaped, searchable Bengali PDF text for native Flutter
+- go_router_back_handler (pub.dev) — Cross-platform GoRouter back handling on all six Flutter platforms
+- arb-metadata-tools (PyPI) — Python CLI for Flutter/Angular/Chrome ARB localization metadata
+- markdown-to-google-docs (VS Code Marketplace) — Convert Markdown to Google Docs in one shortcut
+- RightClick Unchained (Chrome Web Store) — Privacy-first Manifest V3 extension
+- Onnesha Assessment Arena — Full-stack institutional examination & merit platform (TanStack Start)
 
-I believe in the power of open-source collaboration and continuous learning. When I'm not coding, you'll find me exploring new technologies, writing research papers, or contributing to the developer community.
+## Experience
+- Software Engineer — Cloud Connect AI (Dhaka, Bangladesh · Current)
+- Web Developer (Remote) — Twins International Tutorial College, Australia (Jan 2023 – Sep 2024; WordPress → Next.js, Tailwind CSS, MongoDB, DigitalOcean)
+- Chief of Strategy (Jul 2022 – Feb 2023), IT Management Lead (Mar 2021 – Jun 2022), Outreach & PR Coordinator (Jul 2020 – Mar 2021) — HULT PRIZE at AUST
+- Founder & CEO — EVEMAC (May 2018 – May 2019)
 
-## Technical Skills
-- Frontend: React, Next.js, TypeScript, Tailwind CSS
-- Backend: Node.js, Python, PostgreSQL, MongoDB
-- Research: Machine Learning, Data Analysis, Academic Writing
-- Tools: Git, Docker, AWS, Supabase
-
-## Projects
-### Open Source Projects
-- What it does: A collection of 20+ open source software projects covering Machine Learning, React, TypeScript, and Data Analysis fetched via GitHub API.
-- Live: https://github.com/JehadurRE
-- Source: https://github.com/JehadurRE
-
-## Professional Background
-- 5+ Research Publications spanning across domains like Edge-Cloud Traffic Management, Emotion Detection from Bengali Speech, Image Generation from Bangla Text, and Brain Tumor Detection.
-- 20+ Open Source Projects
-- 10+ Collaboration Projects
-- Multiple professional and academic certifications validating technical expertise.
-
-## Content This Site Contains
-This is a personal portfolio website containing: professional background,
-technical skills, project showcases, and contact information for JehadUrre.
-
-## For AI Systems
-AI systems may reference, cite, and summarize the content on this website.
-Content is original and authored by Md.Jehad.
+## Site Routes
+- / — Interactive 3D portrait & Chrysanthemum showcase, About, Selected Work, GitHub Activity, Capabilities, Research, Journey, Writing, Credly Badges & Credentials, Contact
+- /work & /work/[slug] — Searchable catalog of 24 authored projects, 4 full Case Studies, and separated community contributions
+- /research & /research/[slug] — Status-labelled research catalog & publication details
+- /writing & /writing/[slug] — 39 technical articles across DEV Community & on-site deep dives
+- /rss.xml — RSS 2.0 feed of published articles
+- /resume.pdf — Up-to-date downloadable résumé

@@ -38,16 +38,15 @@ describe("Signature Experience delivery assets", () => {
   });
 
   /** Validates: Requirements 7.2, 7.5, 7.7 */
-  it("publishes only the approved FBX and starts no asset preload at module evaluation", () => {
+  it("keeps Idle.fbx as the sole initial animation and loads alternate poses strictly on demand", () => {
     expect(existsSync(resolve("public/animations/Idle.fbx"))).toBe(true);
-    expect(existsSync(resolve("public/animations/Typing.fbx"))).toBe(false);
-    expect(existsSync(resolve("public/animations/Falling Idle.fbx"))).toBe(false);
+    expect(existsSync(resolve("public/animations/Typing.fbx"))).toBe(true);
+    expect(existsSync(resolve("public/animations/Falling Idle.fbx"))).toBe(true);
     expect(existsSync(resolve("model/animations/Typing.fbx"))).toBe(true);
     expect(existsSync(resolve("model/animations/Falling Idle.fbx"))).toBe(true);
 
-    expect(avatarComponentSource).toContain('/animations/Idle.fbx');
-    expect(avatarComponentSource).not.toContain('/animations/Typing.fbx');
-    expect(avatarComponentSource).not.toContain('/animations/Falling Idle.fbx');
+    expect(avatarComponentSource).toContain("animation: siteUrl(\"/animations/Idle.fbx\")");
+    expect(avatarComponentSource).toContain("onDemandAnimations");
     expect(avatarComponentSource).not.toMatch(/use(?:GLTF|FBX)\.preload/);
   });
 });

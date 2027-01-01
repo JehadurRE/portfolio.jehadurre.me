@@ -1,0 +1,56 @@
+name: Portfolio CI & Static Verification
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Validate, Test & Static Export
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.22.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Validate content repository
+        run: pnpm validate:content
+
+      - name: TypeScript typecheck
+        run: pnpm typecheck
+
+      - name: ESLint check
+        run: pnpm lint
+
+      - name: Run unit, property, component, and accessibility tests
+        run: pnpm test:unit && pnpm test:property && pnpm test:component && pnpm test:a11y
+
+      - name: Build static export for production domain
+        env:
+          NEXT_PUBLIC_BASE_PATH: /
+          NEXT_PUBLIC_SITE_URL: https://jehadurre.me
+        run: pnpm build
+
+      - name: Verify static output routes and secret boundaries
+        run: pnpm verify:output

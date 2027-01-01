@@ -9,105 +9,126 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 2459 >>
+<< /Length 4993 >>
 stream
 BT
-/F2 20 Tf
-1 0 0 1 50 748 Tm
-(Jehadur Rahman Emran) Tj
-/F1 12 Tf
-1 0 0 1 50 724 Tm
-(Software Engineer and Researcher) Tj
+/F2 18 Tf
+1 0 0 1 42 756 Tm
+(Md. Jehadur Rahman Emran \(JehadurRE\)) Tj
+/F1 11 Tf
+1 0 0 1 42 736 Tm
+(Software Engineer, Open-Source Maintainer & Researcher) Tj
+/F1 8.5 Tf
+1 0 0 1 42 720 Tm
+(Dhaka, Bangladesh \(On-site / Hybrid / Remote\) | emran.jehadur@gmail.com | jehadurre.me) Tj
+/F1 8.5 Tf
+1 0 0 1 42 707 Tm
+(github.com/JehadurRE | linkedin.com/in/jehadurre | credly.com/users/jehadurre | dev.to/jehadurre) Tj
+/F2 10.5 Tf
+1 0 0 1 42 684 Tm
+(SUMMARY) Tj
 /F1 9 Tf
-1 0 0 1 50 706 Tm
-(Dhaka, Bangladesh | emran.jehadur@gmail.com | github.com/JehadurRE) Tj
+1 0 0 1 42 670 Tm
+(Full-stack software engineer and researcher \(AUST B.Sc. CSE, ITEE-FE Passer\) building Bangla/Unicode tools,) Tj
 /F1 9 Tf
-1 0 0 1 50 692 Tm
-(linkedin.com/in/jehadurre | jehadurre.me) Tj
-/F2 11 Tf
-1 0 0 1 50 664 Tm
-(PROFILE) Tj
-/F1 10 Tf
-1 0 0 1 50 648 Tm
-(Software engineer and researcher focused on Bangla and Unicode tooling,) Tj
-/F1 10 Tf
-1 0 0 1 50 634 Tm
-(developer infrastructure, full-stack products, and applied machine learning.) Tj
-/F1 10 Tf
-1 0 0 1 50 620 Tm
-(Current public affiliation: Cloud Connect AI.) Tj
-/F2 11 Tf
-1 0 0 1 50 592 Tm
-(SELECTED WORK) Tj
-/F2 10 Tf
-1 0 0 1 50 576 Tm
-(Bijoy2Unicode) Tj
-/F1 9 Tf
-1 0 0 1 50 562 Tm
-(TypeScript library, CLI, and browser app for legacy Bijoy document conversion.) Tj
-/F1 9 Tf
-1 0 0 1 50 548 Tm
-(github.com/JehadurRE/Bijoy2Unicode | npmjs.com/package/bijoy2unicode) Tj
-/F2 10 Tf
-1 0 0 1 50 526 Tm
-(rattle-mermaid) Tj
-/F1 9 Tf
-1 0 0 1 50 512 Tm
-(Native Mermaid renderer for CLI, documentation, and CI workflows.) Tj
-/F1 9 Tf
-1 0 0 1 50 498 Tm
-(github.com/JehadurRE/rattle-mermaid) Tj
-/F2 10 Tf
-1 0 0 1 50 476 Tm
-(bangla-normalize) Tj
-/F1 9 Tf
-1 0 0 1 50 462 Tm
-(TypeScript and Dart libraries for Bangla normalization, search, and graphemes.) Tj
-/F1 9 Tf
-1 0 0 1 50 448 Tm
-(github.com/JehadurRE/bangla-normalize) Tj
-/F2 10 Tf
-1 0 0 1 50 426 Tm
-(Onnesha Assessment Arena) Tj
-/F1 9 Tf
-1 0 0 1 50 412 Tm
-(Work-in-progress full-stack institutional examination and merit platform.) Tj
-/F1 9 Tf
-1 0 0 1 50 398 Tm
-(github.com/JehadurRE/OnneshaAssist) Tj
-/F2 11 Tf
-1 0 0 1 50 370 Tm
-(RESEARCH) Tj
-/F1 9 Tf
-1 0 0 1 50 354 Tm
-(Edge-Fog-Cloud Based Hierarchical Communication Network for Traffic) Tj
-/F1 9 Tf
-1 0 0 1 50 340 Tm
-(Management System. Book chapter, CRC Press, published 2026.) Tj
-/F1 9 Tf
-1 0 0 1 50 326 Tm
-(doi.org/10.1201/9781003485803-11) Tj
-/F2 11 Tf
-1 0 0 1 50 298 Tm
-(PUBLIC PROFILES) Tj
-/F1 9 Tf
-1 0 0 1 50 282 Tm
-(Google Scholar: scholar.google.com/citations?user=xfSa-0oAAAAJ) Tj
-/F1 9 Tf
-1 0 0 1 50 268 Tm
-(ResearchGate: researchgate.net/profile/Md-Jehad) Tj
-/F1 9 Tf
-1 0 0 1 50 254 Tm
-(Writing: dev.to/jehadurre) Tj
-/F2 11 Tf
-1 0 0 1 50 226 Tm
-(AVAILABILITY) Tj
-/F1 9 Tf
-1 0 0 1 50 210 Tm
-(Open to collaboration on developer tooling, AI infrastructure, and language) Tj
-/F1 9 Tf
-1 0 0 1 50 196 Tm
-(technology. Remote-work and employment availability are not publicly stated.) Tj
+1 0 0 1 42 658 Tm
+(zero-dependency developer CLIs, cross-platform Flutter & TypeScript packages, AI agent relays, and applied ML.) Tj
+/F2 10.5 Tf
+1 0 0 1 42 635 Tm
+(EXPERIENCE) Tj
+/F2 9.5 Tf
+1 0 0 1 42 621 Tm
+(Software Engineer - Cloud Connect AI \(Dhaka, Bangladesh | Current\)) Tj
+/F1 8.8 Tf
+1 0 0 1 42 609 Tm
+(- Building full-stack applications, AI-agent infrastructure, developer tooling, and cloud-backed web products.) Tj
+/F2 9.5 Tf
+1 0 0 1 42 593 Tm
+(Web Developer \(Remote\) - Twins International Tutorial College, Australia \(Jan 2023 - Sep 2024\)) Tj
+/F1 8.8 Tf
+1 0 0 1 42 581 Tm
+(- Built the institutional site from scratch in WordPress and migrated it to Next.js, Tailwind CSS, and MongoDB.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 569 Tm
+(- Operated production deployments and updates via DigitalOcean and CyberPanel \(titc.com.au\).) Tj
+/F2 9.5 Tf
+1 0 0 1 42 553 Tm
+(Chief of Strategy & IT Management Lead - HULT PRIZE at AUST \(Jul 2020 - Feb 2023\)) Tj
+/F1 8.8 Tf
+1 0 0 1 42 541 Tm
+(- Directed cross-department event strategy, logistics, website maintenance, and real-time IT operations.) Tj
+/F2 10.5 Tf
+1 0 0 1 42 518 Tm
+(EDUCATION) Tj
+/F2 9.2 Tf
+1 0 0 1 42 504 Tm
+(B.Sc. \(Eng.\) in Computer Science and Engineering - Ahsanullah University of Science and Technology \(2019 - 2023\)) Tj
+/F1 8.8 Tf
+1 0 0 1 42 491 Tm
+(H.S.C., Science \(GPA 4.83\) - St. Joseph Higher Secondary School \(2016 - 2018\) | Gen. Sec., Josephite IT Club) Tj
+/F1 8.8 Tf
+1 0 0 1 42 479 Tm
+(S.S.C., Science \(GPA 5.00\) - Bhola Govt. High School \(2008 - 2016\)) Tj
+/F2 10.5 Tf
+1 0 0 1 42 456 Tm
+(SELECTED OPEN-SOURCE PROJECTS & PUBLISHED PACKAGES) Tj
+/F1 8.8 Tf
+1 0 0 1 42 442 Tm
+(Bijoy2Unicode \(npm: bijoy2unicode | bijoy2unicode.jehadurre.me\) - Font-aware Bijoy/Sutonny MJ to Unicode library & CLI.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 429 Tm
+(rattle-mermaid / rattle-plantuml / rattle-erd / rattle-blockdiag - Zero-Chromium static diagram compilers in 100% Rattle.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 416 Tm
+(bangla-normalize \(npm + pub.dev\) & bengali_pdf \(pub.dev\) - Bangla Unicode normalization, search adapters & HarfBuzz PDF.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 403 Tm
+(rolltape \(npm\), relaywire \(npm\), agent-guard \(Rust\), go_router_back_handler \(pub.dev\), arb-metadata-tools \(PyPI\).) Tj
+/F1 8.8 Tf
+1 0 0 1 42 390 Tm
+(Onnesha Assessment Arena \(TanStack Start, React, SQLite\) - PIN-gated examination, merit gazette, and certificate platform.) Tj
+/F2 10.5 Tf
+1 0 0 1 42 367 Tm
+(RESEARCH & PUBLICATION) Tj
+/F2 9 Tf
+1 0 0 1 42 353 Tm
+(Edge-Fog-Cloud Based Hierarchical Communication Network for Traffic Management System - CRC Press, 2026.) Tj
+/F1 8.5 Tf
+1 0 0 1 42 341 Tm
+(Visual Sensing and Ubiquitous Computing | DOI: doi.org/10.1201/9781003485803-11 | scholar.google.com/citations?user=xfSa-0oAAAAJ) Tj
+/F1 8.8 Tf
+1 0 0 1 42 328 Tm
+(Ongoing research: Bengali speech emotion detection, Bangla text-to-image synthesis, and MRI brain tumor classification.) Tj
+/F2 10.5 Tf
+1 0 0 1 42 305 Tm
+(CERTIFICATIONS, CREDLY BADGES & HONORS) Tj
+/F1 8.8 Tf
+1 0 0 1 42 291 Tm
+(- ITEE Fundamental IT Engineer Examination \(FE\) Passer #FE2023APR00005 \(ITPEC / BCC / BD-ITEC; 1 of 19 in Apr 2023\).) Tj
+/F1 8.8 Tf
+1 0 0 1 42 278 Tm
+(- 5 Google Cloud Skill Badges \(Credly, Dec 2026\): Cloud Run, Agent Development Kit \(ADK\), Cloud Security, GKE/LB, App Dev.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 265 Tm
+(- Google AI Professional Certificate \(Credly & Coursera, Sep 2026\) + Build with Codex \(GeeksforGeeks, Dec 2026\).) Tj
+/F1 8.8 Tf
+1 0 0 1 42 252 Tm
+(- Meta, Google, Scrimba & LinkedIn Learning certs: React, Redux \(100%\), Version Control \(100%\), Docker, GitHub Actions, PostgreSQL, n8n.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 239 Tm
+(- Honors: Research Excellence Award \(2022\), Run 4 Climate 7.5K Finisher \(2025\), 7th Bangladesh Chemistry Olympiad Finalist \(2016\).) Tj
+/F2 10.5 Tf
+1 0 0 1 42 216 Tm
+(TECHNICAL SKILLS & LANGUAGES) Tj
+/F1 8.8 Tf
+1 0 0 1 42 202 Tm
+(Languages & Frameworks: TypeScript, JavaScript, Python, Dart/Flutter, Rust, Rattle, Kotlin, PHP/Laravel, C#/ASP.NET, React, Next.js, Node.js.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 189 Tm
+(Cloud & Data: Google Cloud \(Cloud Run, GKE, IAM, KMS\), Docker, GitHub Actions, PostgreSQL, MongoDB, SQLite FTS5, Supabase, MCP.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 176 Tm
+(Spoken Languages: Bengali \(Native\), English \(Professional - Duolingo English Test Score 129, Dec 2025\), Hindi \(Working\).) Tj
 ET
 endstream
 endobj
@@ -124,10 +145,10 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000002761 00000 n 
-0000002831 00000 n 
+0000005295 00000 n 
+0000005365 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2906
+5440
 %%EOF

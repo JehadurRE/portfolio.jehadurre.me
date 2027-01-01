@@ -2,42 +2,209 @@ import { writeFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const resumeLines = [
-  { text: "Jehadur Rahman Emran", font: "F2", size: 20, y: 748 },
-  { text: "Software Engineer and Researcher", font: "F1", size: 12, y: 724 },
-  { text: "Dhaka, Bangladesh | emran.jehadur@gmail.com | github.com/JehadurRE", font: "F1", size: 9, y: 706 },
-  { text: "linkedin.com/in/jehadurre | jehadurre.me", font: "F1", size: 9, y: 692 },
-  { text: "PROFILE", font: "F2", size: 11, y: 664 },
-  { text: "Software engineer and researcher focused on Bangla and Unicode tooling,", font: "F1", size: 10, y: 648 },
-  { text: "developer infrastructure, full-stack products, and applied machine learning.", font: "F1", size: 10, y: 634 },
-  { text: "Current public affiliation: Cloud Connect AI.", font: "F1", size: 10, y: 620 },
-  { text: "SELECTED WORK", font: "F2", size: 11, y: 592 },
-  { text: "Bijoy2Unicode", font: "F2", size: 10, y: 576 },
-  { text: "TypeScript library, CLI, and browser app for legacy Bijoy document conversion.", font: "F1", size: 9, y: 562 },
-  { text: "github.com/JehadurRE/Bijoy2Unicode | npmjs.com/package/bijoy2unicode", font: "F1", size: 9, y: 548 },
-  { text: "rattle-mermaid", font: "F2", size: 10, y: 526 },
-  { text: "Native Mermaid renderer for CLI, documentation, and CI workflows.", font: "F1", size: 9, y: 512 },
-  { text: "github.com/JehadurRE/rattle-mermaid", font: "F1", size: 9, y: 498 },
-  { text: "bangla-normalize", font: "F2", size: 10, y: 476 },
-  { text: "TypeScript and Dart libraries for Bangla normalization, search, and graphemes.", font: "F1", size: 9, y: 462 },
-  { text: "github.com/JehadurRE/bangla-normalize", font: "F1", size: 9, y: 448 },
-  { text: "Onnesha Assessment Arena", font: "F2", size: 10, y: 426 },
-  { text: "Work-in-progress full-stack institutional examination and merit platform.", font: "F1", size: 9, y: 412 },
-  { text: "github.com/JehadurRE/OnneshaAssist", font: "F1", size: 9, y: 398 },
-  { text: "RESEARCH", font: "F2", size: 11, y: 370 },
-  { text: "Edge-Fog-Cloud Based Hierarchical Communication Network for Traffic", font: "F1", size: 9, y: 354 },
-  { text: "Management System. Book chapter, CRC Press, published 2026.", font: "F1", size: 9, y: 340 },
-  { text: "doi.org/10.1201/9781003485803-11", font: "F1", size: 9, y: 326 },
-  { text: "PUBLIC PROFILES", font: "F2", size: 11, y: 298 },
-  { text: "Google Scholar: scholar.google.com/citations?user=xfSa-0oAAAAJ", font: "F1", size: 9, y: 282 },
-  { text: "ResearchGate: researchgate.net/profile/Md-Jehad", font: "F1", size: 9, y: 268 },
-  { text: "Writing: dev.to/jehadurre", font: "F1", size: 9, y: 254 },
-  { text: "AVAILABILITY", font: "F2", size: 11, y: 226 },
-  { text: "Open to collaboration on developer tooling, AI infrastructure, and language", font: "F1", size: 9, y: 210 },
-  { text: "technology. Remote-work and employment availability are not publicly stated.", font: "F1", size: 9, y: 196 },
+  { text: "Md. Jehadur Rahman Emran (JehadurRE)", font: "F2", size: 18, y: 756 },
+  {
+    text: "Software Engineer, Open-Source Maintainer & Researcher",
+    font: "F1",
+    size: 11,
+    y: 736,
+  },
+  {
+    text: "Dhaka, Bangladesh (On-site / Hybrid / Remote) | emran.jehadur@gmail.com | jehadurre.me",
+    font: "F1",
+    size: 8.5,
+    y: 720,
+  },
+  {
+    text: "github.com/JehadurRE | linkedin.com/in/jehadurre | credly.com/users/jehadurre | dev.to/jehadurre",
+    font: "F1",
+    size: 8.5,
+    y: 707,
+  },
+  { text: "SUMMARY", font: "F2", size: 10.5, y: 684 },
+  {
+    text: "Full-stack software engineer and researcher (AUST B.Sc. CSE, ITEE-FE Passer) building Bangla/Unicode tools,",
+    font: "F1",
+    size: 9,
+    y: 670,
+  },
+  {
+    text: "zero-dependency developer CLIs, cross-platform Flutter & TypeScript packages, AI agent relays, and applied ML.",
+    font: "F1",
+    size: 9,
+    y: 658,
+  },
+  { text: "EXPERIENCE", font: "F2", size: 10.5, y: 635 },
+  {
+    text: "Software Engineer — Cloud Connect AI (Dhaka, Bangladesh | Current)",
+    font: "F2",
+    size: 9.5,
+    y: 621,
+  },
+  {
+    text: "- Building full-stack applications, AI-agent infrastructure, developer tooling, and cloud-backed web products.",
+    font: "F1",
+    size: 8.8,
+    y: 609,
+  },
+  {
+    text: "Web Developer (Remote) — Twins International Tutorial College, Australia (Jan 2023 - Sep 2024)",
+    font: "F2",
+    size: 9.5,
+    y: 593,
+  },
+  {
+    text: "- Built the institutional site from scratch in WordPress and migrated it to Next.js, Tailwind CSS, and MongoDB.",
+    font: "F1",
+    size: 8.8,
+    y: 581,
+  },
+  {
+    text: "- Operated production deployments and updates via DigitalOcean and CyberPanel (titc.com.au).",
+    font: "F1",
+    size: 8.8,
+    y: 569,
+  },
+  {
+    text: "Chief of Strategy & IT Management Lead — HULT PRIZE at AUST (Jul 2020 - Feb 2023)",
+    font: "F2",
+    size: 9.5,
+    y: 553,
+  },
+  {
+    text: "- Directed cross-department event strategy, logistics, website maintenance, and real-time IT operations.",
+    font: "F1",
+    size: 8.8,
+    y: 541,
+  },
+  { text: "EDUCATION", font: "F2", size: 10.5, y: 518 },
+  {
+    text: "B.Sc. (Eng.) in Computer Science and Engineering — Ahsanullah University of Science and Technology (2019 - 2023)",
+    font: "F2",
+    size: 9.2,
+    y: 504,
+  },
+  {
+    text: "H.S.C., Science (GPA 4.83) — St. Joseph Higher Secondary School (2016 - 2018) | Gen. Sec., Josephite IT Club",
+    font: "F1",
+    size: 8.8,
+    y: 491,
+  },
+  {
+    text: "S.S.C., Science (GPA 5.00) — Bhola Govt. High School (2008 - 2016)",
+    font: "F1",
+    size: 8.8,
+    y: 479,
+  },
+  { text: "SELECTED OPEN-SOURCE PROJECTS & PUBLISHED PACKAGES", font: "F2", size: 10.5, y: 456 },
+  {
+    text: "Bijoy2Unicode (npm: bijoy2unicode | bijoy2unicode.jehadurre.me) — Font-aware Bijoy/Sutonny MJ to Unicode library & CLI.",
+    font: "F1",
+    size: 8.8,
+    y: 442,
+  },
+  {
+    text: "rattle-mermaid / rattle-plantuml / rattle-erd / rattle-blockdiag — Zero-Chromium static diagram compilers in 100% Rattle.",
+    font: "F1",
+    size: 8.8,
+    y: 429,
+  },
+  {
+    text: "bangla-normalize (npm + pub.dev) & bengali_pdf (pub.dev) — Bangla Unicode normalization, search adapters & HarfBuzz PDF.",
+    font: "F1",
+    size: 8.8,
+    y: 416,
+  },
+  {
+    text: "rolltape (npm), relaywire (npm), agent-guard (Rust), go_router_back_handler (pub.dev), arb-metadata-tools (PyPI).",
+    font: "F1",
+    size: 8.8,
+    y: 403,
+  },
+  {
+    text: "Onnesha Assessment Arena (TanStack Start, React, SQLite) — PIN-gated examination, merit gazette, and certificate platform.",
+    font: "F1",
+    size: 8.8,
+    y: 390,
+  },
+  { text: "RESEARCH & PUBLICATION", font: "F2", size: 10.5, y: 367 },
+  {
+    text: "Edge-Fog-Cloud Based Hierarchical Communication Network for Traffic Management System — CRC Press, 2026.",
+    font: "F2",
+    size: 9,
+    y: 353,
+  },
+  {
+    text: "Visual Sensing and Ubiquitous Computing | DOI: doi.org/10.1201/9781003485803-11 | scholar.google.com/citations?user=xfSa-0oAAAAJ",
+    font: "F1",
+    size: 8.5,
+    y: 341,
+  },
+  {
+    text: "Ongoing research: Bengali speech emotion detection, Bangla text-to-image synthesis, and MRI brain tumor classification.",
+    font: "F1",
+    size: 8.8,
+    y: 328,
+  },
+  { text: "CERTIFICATIONS, CREDLY BADGES & HONORS", font: "F2", size: 10.5, y: 305 },
+  {
+    text: "- ITEE Fundamental IT Engineer Examination (FE) Passer #FE2023APR00005 (ITPEC / BCC / BD-ITEC; 1 of 19 in Apr 2023).",
+    font: "F1",
+    size: 8.8,
+    y: 291,
+  },
+  {
+    text: "- 5 Google Cloud Skill Badges (Credly, Dec 2026): Cloud Run, Agent Development Kit (ADK), Cloud Security, GKE/LB, App Dev.",
+    font: "F1",
+    size: 8.8,
+    y: 278,
+  },
+  {
+    text: "- Google AI Professional Certificate (Credly & Coursera, Sep 2026) + Build with Codex (GeeksforGeeks, Dec 2026).",
+    font: "F1",
+    size: 8.8,
+    y: 265,
+  },
+  {
+    text: "- Meta, Google, Scrimba & LinkedIn Learning certs: React, Redux (100%), Version Control (100%), Docker, GitHub Actions, PostgreSQL, n8n.",
+    font: "F1",
+    size: 8.8,
+    y: 252,
+  },
+  {
+    text: "- Honors: Research Excellence Award (2022), Run 4 Climate 7.5K Finisher (2025), 7th Bangladesh Chemistry Olympiad Finalist (2016).",
+    font: "F1",
+    size: 8.8,
+    y: 239,
+  },
+  { text: "TECHNICAL SKILLS & LANGUAGES", font: "F2", size: 10.5, y: 216 },
+  {
+    text: "Languages & Frameworks: TypeScript, JavaScript, Python, Dart/Flutter, Rust, Rattle, Kotlin, PHP/Laravel, C#/ASP.NET, React, Next.js, Node.js.",
+    font: "F1",
+    size: 8.8,
+    y: 202,
+  },
+  {
+    text: "Cloud & Data: Google Cloud (Cloud Run, GKE, IAM, KMS), Docker, GitHub Actions, PostgreSQL, MongoDB, SQLite FTS5, Supabase, MCP.",
+    font: "F1",
+    size: 8.8,
+    y: 189,
+  },
+  {
+    text: "Spoken Languages: Bengali (Native), English (Professional — Duolingo English Test Score 129, Dec 2025), Hindi (Working).",
+    font: "F1",
+    size: 8.8,
+    y: 176,
+  },
 ] as const;
 
 function escapePdfText(value: string): string {
-  return value.replaceAll("\\", "\\\\").replaceAll("(", "\\(").replaceAll(")", "\\)");
+  return value
+    .replaceAll("\u2014", "-")
+    .replaceAll("\u2013", "-")
+    .replaceAll("\\", "\\\\")
+    .replaceAll("(", "\\(")
+    .replaceAll(")", "\\)");
 }
 
 export function createResumePdf(): Buffer {
@@ -45,7 +212,7 @@ export function createResumePdf(): Buffer {
     "BT",
     ...resumeLines.flatMap((line) => [
       `/${line.font} ${line.size} Tf`,
-      `1 0 0 1 50 ${line.y} Tm`,
+      `1 0 0 1 42 ${line.y} Tm`,
       `(${escapePdfText(line.text)}) Tj`,
     ]),
     "ET",

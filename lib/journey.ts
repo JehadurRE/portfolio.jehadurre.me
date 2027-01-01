@@ -3,17 +3,19 @@ import type { JourneyEntry } from "@/content";
 export const journeyKindOrder = [
   "experience",
   "education",
-  "credential",
   "achievement",
   "open-source",
+  "volunteering",
+  "credential",
 ] as const satisfies readonly JourneyEntry["kind"][];
 
 export const journeyKindLabels = {
   experience: "Experience",
   education: "Education",
-  credential: "Certification",
   achievement: "Achievement",
   "open-source": "Open-source milestone",
+  volunteering: "Volunteering",
+  credential: "Certification",
 } as const satisfies Record<JourneyEntry["kind"], string>;
 
 /**

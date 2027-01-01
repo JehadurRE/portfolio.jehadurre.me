@@ -12,11 +12,12 @@ import {
   type ReactNode,
 } from "react";
 import { Canvas, type RootState } from "@react-three/fiber";
+import type { AvatarPose } from "@/app/model/JehadurRE";
 import { AlternativeRendering, SIGNATURE_VIEWBOX } from "./AlternativeRendering";
 import styles from "./SignatureExperience.module.css";
 import type { SignatureQuality } from "./chrysanthemum-layout";
 import { useMotionController } from "./motion-controller";
-import { SignatureScene } from "./SignatureScene";
+import { SignatureScene, type CameraPreset } from "./SignatureScene";
 
 export interface SignatureExperienceProps {
   reducedMotion: boolean;
@@ -58,6 +59,18 @@ function getWebGLAvailability(): boolean | null {
   );
 }
 
+const cameraPresetOptions: readonly { id: CameraPreset; label: string }[] = [
+  { id: "stage", label: "Stage" },
+  { id: "portrait", label: "Portrait" },
+  { id: "bloom", label: "Bloom" },
+];
+
+const poseOptions: readonly { id: AvatarPose; label: string }[] = [
+  { id: "idle", label: "Idle" },
+  { id: "typing", label: "Typing" },
+  { id: "floating", label: "Float" },
+];
+
 export function SignatureExperience({
   onReady,
   quality,
@@ -66,6 +79,12 @@ export function SignatureExperience({
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState(false);
   const [frameElement, setFrameElement] = useState<HTMLDivElement | null>(null);
+  const [cameraPreset, setCameraPreset] = useState<CameraPreset>("stage");
+  const [pose, setPose] = useState<AvatarPose>("idle");
+  const [autoRotate, setAutoRotate] = useState(false);
+  const [manualMorph, setManualMorph] = useState<number | null>(null);
+  const [resetToken, setResetToken] = useState(0);
+
   const webGLAvailable = useSyncExternalStore(
     subscribeToWebGLAvailability,
     getWebGLAvailability,
@@ -74,6 +93,10 @@ export function SignatureExperience({
   const motion = useMotionController(frameElement, quality, requestedReducedMotion);
   const didNotifyReady = useRef(false);
   const removeContextLossListener = useRef<(() => void) | null>(null);
+
+  const effectiveNetworkProgress =
+    manualMorph !== null ? manualMorph : motion.networkProgress;
+
   const canvasOptions = useMemo(
     () => ({
       alpha: true,
@@ -111,6 +134,13 @@ export function SignatureExperience({
     [handleFailure],
   );
 
+  const handleResetView = useCallback(() => {
+    setCameraPreset("stage");
+    setAutoRotate(false);
+    setManualMorph(null);
+    setResetToken((token) => token + 1);
+  }, []);
+
   useEffect(
     () => () => {
       removeContextLossListener.current?.();
@@ -136,16 +166,19 @@ export function SignatureExperience({
 
   return (
     <div
-      aria-hidden="true"
+      aria-label="Interactive 3D portrait and chrysanthemum studio stage"
       className={styles.frame}
       data-animating={motion.isAnimating ? "true" : "false"}
-      data-network-progress={motion.networkProgress.toFixed(3)}
+      data-network-progress={effectiveNetworkProgress.toFixed(3)}
       data-parallax-x={motion.parallax[0].toFixed(3)}
       data-parallax-y={motion.parallax[1].toFixed(3)}
+      data-pose={pose}
+      data-preset={cameraPreset}
       data-quality={quality}
       data-ready={ready ? "true" : "false"}
       data-testid="signature-experience"
       ref={setFrameElement}
+      role="region"
       style={{
         aspectRatio: `${SIGNATURE_VIEWBOX.width} / ${SIGNATURE_VIEWBOX.height}`,
       }}
@@ -154,25 +187,105 @@ export function SignatureExperience({
       <CanvasBoundary onFailure={handleFailure}>
         <Canvas
           aria-hidden="true"
-          camera={{ fov: 31, position: [0, 0.1, 7.6] }}
+          camera={{ fov: 32, position: [0.15, 0.15, 7.65] }}
           className={styles.canvas}
           dpr={motion.dpr}
-          flat
           frameloop={motion.isAnimating ? "always" : "never"}
           gl={canvasOptions}
           onCreated={handleCreated}
+          shadows
         >
           <Suspense fallback={null}>
             <SignatureScene
-              networkProgress={motion.networkProgress}
+              autoRotate={autoRotate}
+              cameraPreset={cameraPreset}
+              networkProgress={effectiveNetworkProgress}
               onReady={handleReady}
               parallax={motion.parallax}
+              pose={pose}
               quality={quality}
               reducedMotion={motion.reducedMotion}
+              resetToken={resetToken}
             />
           </Suspense>
         </Canvas>
       </CanvasBoundary>
+
+      <div className={styles.stageBadge} aria-hidden="true">
+        <span className={styles.stageDot} />
+        <span>Drag to orbit · Scroll to zoom</span>
+      </div>
+
+      <div
+        aria-label="3D stage controls"
+        className={styles.controlDock}
+        role="toolbar"
+      >
+        <div className={styles.controlGroup} aria-label="Camera angle">
+          {cameraPresetOptions.map((option) => (
+            <button
+              aria-pressed={cameraPreset === option.id}
+              className={styles.controlButton}
+              data-active={cameraPreset === option.id}
+              key={option.id}
+              onClick={() => {
+                setCameraPreset(option.id);
+                setResetToken((token) => token + 1);
+              }}
+              type="button"
+            >
+              {option.label}
+            </button>
+          ))}
+        </div>
+
+        <div className={styles.controlGroup} aria-label="Avatar animation">
+          {poseOptions.map((option) => (
+            <button
+              aria-pressed={pose === option.id}
+              className={styles.controlButton}
+              data-active={pose === option.id}
+              key={option.id}
+              onClick={() => setPose(option.id)}
+              type="button"
+            >
+              {option.label}
+            </button>
+          ))}
+        </div>
+
+        <div className={styles.controlGroup} aria-label="Scene toggles">
+          <button
+            aria-pressed={effectiveNetworkProgress >= 0.5}
+            className={styles.controlButton}
+            data-active={effectiveNetworkProgress >= 0.5}
+            onClick={() =>
+              setManualMorph((current) =>
+                current !== null && current >= 0.5 ? 0 : 1,
+              )
+            }
+            type="button"
+          >
+            {effectiveNetworkProgress >= 0.5 ? "Bloom" : "Network"}
+          </button>
+          <button
+            aria-pressed={autoRotate}
+            className={styles.controlButton}
+            data-active={autoRotate}
+            onClick={() => setAutoRotate((current) => !current)}
+            type="button"
+          >
+            Spin
+          </button>
+          <button
+            className={styles.controlButton}
+            onClick={handleResetView}
+            type="button"
+          >
+            Reset
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

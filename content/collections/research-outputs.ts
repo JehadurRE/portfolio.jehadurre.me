@@ -1,5 +1,32 @@
 import type { ResearchOutputInput } from "../schemas";
 
+export const researchAreas = [
+  {
+    slug: "machine-learning-nlp",
+    title: "Machine Learning & Bangla NLP",
+    description:
+      "Bengali speech emotion detection, low-resource script normalization, contextual spelling correction, and text-to-image synthesis.",
+  },
+  {
+    slug: "edge-fog-cloud-systems",
+    title: "Edge-Fog-Cloud Systems",
+    description:
+      "Low-latency hierarchical communication architectures for real-time traffic management, authentication, and distributed telemetry.",
+  },
+  {
+    slug: "developer-web-engineering",
+    title: "Systems & Web Engineering",
+    description:
+      "Zero-dependency native diagram compilers, HarfBuzz text shaping, deterministic Unicode transforms, and agentic developer infrastructure.",
+  },
+  {
+    slug: "medical-ai-edtech",
+    title: "Medical AI & Educational Tech",
+    description:
+      "Automated MRI brain tumor classification alongside institutional online assessment and verifiable credential workflows.",
+  },
+] as const;
+
 export const researchOutputs = [
   {
     slug: "edge-fog-cloud-traffic-management",
@@ -18,11 +45,16 @@ export const researchOutputs = [
     status: "published",
     publicationDate: "2026-03-27",
     summary:
-      "A hierarchical edge, fog, and cloud communication design for real-time traffic-management decisions, including authentication, processing placement, latency, and safety notifications.",
+      "A hierarchical edge, fog, and cloud communication design for real-time traffic-management decisions, including authentication, processing placement, reduced latency, overtaking judgments, speed adjustments, and accident notifications.",
     evidence: [
       {
-        label: "Publisher record and DOI",
+        label: "Publisher record and DOI (Taylor & Francis)",
         url: "https://doi.org/10.1201/9781003485803-11",
+        kind: "publication",
+      },
+      {
+        label: "ResearchGate publication record",
+        url: "https://www.researchgate.net/publication/390932306_Edge-Fog-Cloud_Based_Hierarchical_Communication_Network_for_Traffic_Management_System",
         kind: "publication",
       },
       {
@@ -63,7 +95,7 @@ export const researchOutputs = [
     outputType: "Research work",
     status: "in-preparation",
     summary:
-      "Work in preparation on generating detailed images from Bangla text descriptions. No publication venue is publicly verified.",
+      "Work in preparation on generating detailed images from Bangla text descriptions using generative models. No publication venue is publicly verified.",
     evidence: [
       {
         label: "Public project document",
@@ -87,7 +119,7 @@ export const researchOutputs = [
     outputType: "Research work",
     status: "in-preparation",
     summary:
-      "Work in preparation on machine-learning methods for detecting and classifying brain tumors in MRI images. No publication venue is publicly verified.",
+      "Work in preparation on machine-learning methods for automatically detecting and classifying brain tumors from MRI scans. No publication venue is publicly verified.",
     evidence: [
       {
         label: "Public research presentation",

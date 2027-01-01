@@ -1,17 +1,16 @@
 import Link from "next/link";
 import { contentRepository, type Credential } from "@/content";
 import { resolveCapabilityDomains } from "@/content/capabilities";
-import {
-  formatPortfolioDate,
-  journeyKindLabels,
-  journeyKindOrder,
-  sortJourneyEntries,
-} from "@/lib/journey";
+import { researchAreas } from "@/content/collections/research-outputs";
+import { formatPortfolioDate } from "@/lib/journey";
 import { resolveContactProviderConfig } from "@/lib/contact-provider";
 import { siteUrl } from "@/lib/site-url";
 import { sortWritingEntries, writingStatusLabels } from "@/lib/writing";
 import { ContactProviderPanel } from "./contact/ContactProviderPanel";
+import { CredlyBadgeGallery } from "./CredlyBadgeGallery";
+import { JourneyTimeline } from "./JourneyTimeline";
 import { SelectedWorkSection } from "./SelectedWork";
+import { SkillStackExplorer } from "./SkillStackExplorer";
 import { SignatureExperienceLoader } from "./signature/SignatureExperienceLoader";
 import styles from "./HomeNarrative.module.css";
 
@@ -38,7 +37,11 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
   const isExternal = href.startsWith("https://");
 
   return (
-    <a href={href} rel={isExternal ? "noreferrer" : undefined}>
+    <a
+      href={href}
+      rel={isExternal ? "noreferrer noopener" : undefined}
+      target={isExternal ? "_blank" : undefined}
+    >
       {children}
       {isExternal ? <span className={styles.externalNote}> (external)</span> : null}
     </a>
@@ -65,35 +68,94 @@ export function IntroductionSection() {
 
   return (
     <section
-      className={`${styles.hero} page-container`}
+      className={`${styles.heroSection} page-container`}
       id="introduction"
       data-narrative-section={sectionOrder[0]}
       aria-labelledby="introduction-title"
     >
-      <div className={styles.heroCopy}>
-        <p className={styles.identityLine}>Jehadur Rahman Emran</p>
-        <h1 id="introduction-title">Software for language, tools, and useful systems.</h1>
-        <p className={styles.heroSummary}>{profile.headline}</p>
-        <p className={styles.availability}>
-          <span className={styles.availabilityMarker} aria-hidden="true" />
-          <strong>{profile.availability}</strong>
-        </p>
-        <nav className={styles.primaryActions} aria-label="Primary actions">
-          <a className={styles.primaryAction} href="#selected-work">
-            View selected work
-          </a>
-          <a className={styles.secondaryAction} href={siteUrl(profile.resumePath)}>
-            Download résumé
-          </a>
-          <a className={styles.textAction} href="#contact">
-            Start a conversation
-          </a>
-        </nav>
+      <div className={styles.hero}>
+        <div className={styles.heroCopy}>
+          <div className={styles.identityHeader}>
+            <span className={styles.identityLine}>{profile.name}</span>
+            {profile.company ? (
+              <span className={styles.affiliationPill}>
+                {profile.company} · {profile.location}
+              </span>
+            ) : null}
+          </div>
+
+          <h1 id="introduction-title">Software for language, tools, and useful systems.</h1>
+          <p className={styles.heroSummary}>{profile.headline}</p>
+
+          <p className={styles.availability}>
+            <span className={styles.availabilityMarker} aria-hidden="true" />
+            <strong>{profile.availability}</strong>
+          </p>
+
+          <nav className={styles.primaryActions} aria-label="Primary actions">
+            <a className={styles.primaryAction} href="#selected-work">
+              View selected work
+            </a>
+            <a className={styles.secondaryAction} href={siteUrl(profile.resumePath)}>
+              Download résumé
+            </a>
+            <a className={styles.textAction} href="#contact">
+              Start a conversation
+            </a>
+          </nav>
+
+          {profile.highlights && profile.highlights.length > 0 ? (
+            <ul className={styles.highlightChips} aria-label="Verified profile highlights">
+              {profile.highlights.slice(0, 4).map((highlight) => (
+                <li key={highlight}>{highlight}</li>
+              ))}
+            </ul>
+          ) : null}
+        </div>
+
+        <div className={styles.signatureRendering}>
+          <SignatureExperienceLoader quality="high" reducedMotion={false} />
+        </div>
       </div>
 
-      <div className={styles.signatureRendering}>
-        <SignatureExperienceLoader quality="medium" reducedMotion={false} />
-      </div>
+      {profile.about && profile.about.length > 0 ? (
+        <div className={styles.aboutBento} aria-label="About and profile summary">
+          <div className={styles.aboutBio}>
+            <h2>Engineering craft grounded in research</h2>
+            {profile.about.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+
+          <div className={styles.aboutMeta}>
+            {profile.services && profile.services.length > 0 ? (
+              <div className={styles.aboutCard}>
+                <h3>What I build & advise on</h3>
+                <ul>
+                  {profile.services.map((service) => (
+                    <li key={service}>{service}</li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+
+            {profile.languages && profile.languages.length > 0 ? (
+              <div className={styles.aboutCard}>
+                <h3>Languages & recognition</h3>
+                <ul>
+                  {profile.languages.map((lang) => (
+                    <li key={lang.name}>
+                      <strong>{lang.name}</strong> — {lang.proficiency}
+                      {lang.detail ? ` (${lang.detail})` : ""}
+                    </li>
+                  ))}
+                  <li>Ranked in the top 10% of users on Lovable</li>
+                </ul>
+              </div>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
     </section>
   );
 }
@@ -109,7 +171,7 @@ export function CapabilitiesSection() {
       <div className="page-container">
         <SectionHeading
           title="Capabilities, traced to evidence"
-          description="Each domain points to the public projects, research, and writing that demonstrate it. No proficiency ratings or unsupported durations are used."
+          description="Each domain links directly to public projects, verified Credly credentials, research outputs, and published implementation notes."
         />
         <div className={styles.capabilityMatrix}>
           {capabilityDomains.map((capability) => {
@@ -140,12 +202,21 @@ export function CapabilitiesSection() {
             );
           })}
         </div>
+
+        <SkillStackExplorer />
       </div>
     </section>
   );
 }
 
 export function ResearchSection() {
+  const scholar = contentRepository.socialLinks.find(
+    ({ platform }) => platform === "google-scholar",
+  );
+  const researchGate = contentRepository.socialLinks.find(
+    ({ platform }) => platform === "researchgate",
+  );
+
   return (
     <section
       className={`${styles.section} ${styles.researchSection}`}
@@ -155,17 +226,38 @@ export function ResearchSection() {
     >
       <div className="page-container">
         <SectionHeading
-          title="Research"
-          description="Published, ongoing, and in-preparation work is labelled by its verified status."
+          title="Research & publications"
+          description="Peer-reviewed CRC Press publication and ongoing computer science research across edge systems, Bengali speech, text-to-image synthesis, and medical AI."
         />
+
+        <div className={styles.researchAreas} aria-label="Research focus areas">
+          {researchAreas.map((area) => (
+            <div className={styles.researchAreaCard} key={area.slug}>
+              <h3>{area.title}</h3>
+              <p>{area.description}</p>
+            </div>
+          ))}
+        </div>
+
         <div className={styles.researchList}>
           {contentRepository.researchOutputs.map((output) => (
-            <article className={styles.researchItem} key={output.slug}>
+            <article
+              className={styles.researchItem}
+              data-status={output.status}
+              key={output.slug}
+            >
               <p className={styles.recordMeta}>
-                <span>{output.status.replaceAll("-", " ")}</span>
-                <span>{output.year}</span>
+                <span className={styles.statusPill} data-status={output.status}>
+                  {output.status.replaceAll("-", " ")}
+                </span>
+                <span>{output.outputType} · {output.year}</span>
               </p>
-              <h3>{output.title}</h3>
+              <h3>
+                <Link href={`/research/${output.slug}`}>{output.title}</Link>
+              </h3>
+              {output.venue ? (
+                <p className={styles.researchVenue}>{output.venue}</p>
+              ) : null}
               <p>{output.summary}</p>
               <p className={styles.researchByline}>{output.authors.join(", ")}</p>
               <div className={styles.inlineLinks}>
@@ -178,20 +270,38 @@ export function ResearchSection() {
             </article>
           ))}
         </div>
+
+        <div className={styles.researchActions}>
+          <Link className={styles.secondaryAction} href="/research">
+            Open full research catalog
+          </Link>
+          {scholar ? (
+            <a
+              className={styles.secondaryAction}
+              href={scholar.url}
+              rel="noreferrer noopener"
+              target="_blank"
+            >
+              Google Scholar (external)
+            </a>
+          ) : null}
+          {researchGate ? (
+            <a
+              className={styles.secondaryAction}
+              href={researchGate.url}
+              rel="noreferrer noopener"
+              target="_blank"
+            >
+              ResearchGate (external)
+            </a>
+          ) : null}
+        </div>
       </div>
     </section>
   );
 }
 
 export function JourneySection() {
-  const journey = sortJourneyEntries(contentRepository.journeyEntries);
-  const countsByKind = new Map(
-    journeyKindOrder.map((kind) => [
-      kind,
-      journey.filter((entry) => entry.kind === kind).length,
-    ]),
-  );
-
   return (
     <section
       className={styles.section}
@@ -202,68 +312,9 @@ export function JourneySection() {
       <div className="page-container">
         <SectionHeading
           title="Professional journey"
-          description="Publicly dated experience, education, certifications, achievements, and open-source milestones, ordered newest first. Categories without a verified dated record remain explicit."
+          description="Verified experience, education, leadership, volunteering, national honors, open-source releases, and credentials in chronological order. Select any category to filter."
         />
-
-        <ul className={styles.journeyCoverage} aria-label="Journey record coverage">
-          {journeyKindOrder.map((kind) => {
-            const count = countsByKind.get(kind) ?? 0;
-
-            return (
-              <li data-empty={count === 0} key={kind}>
-                <span>{journeyKindLabels[kind]}</span>
-                <strong>
-                  {count > 0
-                    ? `${count} dated ${count === 1 ? "record" : "records"}`
-                    : "No verified dated record listed"}
-                </strong>
-              </li>
-            );
-          })}
-        </ul>
-
-        {journey.length > 0 ? (
-          <ol className={styles.timeline} aria-label="Chronological journey">
-            {journey.map((entry) => (
-              <li key={entry.slug}>
-                <p className={styles.journeyDate}>
-                  <time dateTime={entry.startDate}>
-                    {formatPortfolioDate(entry.startDate)}
-                  </time>
-                  {entry.endDate ? (
-                    <>
-                      <span aria-hidden="true"> to </span>
-                      <time dateTime={entry.endDate}>
-                        {formatPortfolioDate(entry.endDate)}
-                      </time>
-                    </>
-                  ) : null}
-                </p>
-                <div>
-                  <p className={styles.recordMeta}>
-                    <span>{journeyKindLabels[entry.kind]}</span>
-                    {entry.organization ? <span>{entry.organization}</span> : null}
-                  </p>
-                  <h3>{entry.title}</h3>
-                  <p>{entry.summary}</p>
-                  {entry.evidence?.map((evidence) => (
-                    <ExternalLink href={evidence.url} key={evidence.url}>
-                      {evidence.label}
-                    </ExternalLink>
-                  ))}
-                </div>
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <div className={styles.journeyEmpty}>
-            <h3>No verified dated journey records are listed yet</h3>
-            <p>
-              Professional events will appear here only after a public date and source can be
-              verified.
-            </p>
-          </div>
-        )}
+        <JourneyTimeline entries={contentRepository.journeyEntries} />
       </div>
     </section>
   );
@@ -274,68 +325,19 @@ export function CredentialCatalog({
 }: {
   credentials: readonly Credential[];
 }) {
-  return (
-    <aside
-      className={styles.credentials}
-      id="credentials"
-      aria-labelledby="credentials-title"
-    >
-      <div className={styles.continuityMark} aria-hidden="true">
-        <span />
-        <span />
-        <span />
-      </div>
-      <h2 id="credentials-title">Credentials</h2>
-      {credentials.length > 0 ? (
-        <ul>
-          {credentials.map((credential) => (
-            <li key={credential.slug}>
-              <h3>{credential.title}</h3>
-              <dl className={styles.credentialFacts}>
-                <div>
-                  <dt>Issuer</dt>
-                  <dd>{credential.issuer}</dd>
-                </div>
-                <div>
-                  <dt>{credential.dateLabel ?? "Issued"}</dt>
-                  <dd>
-                    <time dateTime={credential.issueDate}>
-                      {formatPortfolioDate(credential.issueDate)}
-                    </time>
-                  </dd>
-                </div>
-                {credential.credentialId ? (
-                  <div>
-                    <dt>Credential identifier</dt>
-                    <dd>{credential.credentialId}</dd>
-                  </div>
-                ) : null}
-              </dl>
-              {credential.verification ? (
-                <ExternalLink href={credential.verification.url}>
-                  {credential.verification.label}
-                </ExternalLink>
-              ) : (
-                <p className={styles.verificationUnavailable}>
-                  Public verification link unavailable
-                </p>
-              )}
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p>
-          No verified public credentials are listed. A credential will appear only after
-          its issuer, issue date, and public verification details can be confirmed.
-        </p>
-      )}
-    </aside>
-  );
+  return <CredlyBadgeGallery credentials={credentials} />;
 }
 
 export function WritingAndCredentialsSection() {
   const credentials = contentRepository.credentials;
   const writingEntries = sortWritingEntries(contentRepository.writing);
+  const localEssays = writingEntries.filter((entry) =>
+    entry.status === "published" && Boolean(entry.localMarkdownFile),
+  );
+  const externalEssays = writingEntries
+    .filter((entry) => !(entry.status === "published" && Boolean(entry.localMarkdownFile)))
+    .slice(0, 6);
+  const featuredWriting = [...externalEssays.slice(0, 5), ...localEssays];
 
   return (
     <section
@@ -344,33 +346,55 @@ export function WritingAndCredentialsSection() {
       data-narrative-section={sectionOrder[5]}
       aria-labelledby="writing-title"
     >
-      <div className={`${styles.writingGrid} page-container`}>
+      <div className={`${styles.writingStack} page-container`}>
         <div>
           <SectionHeading
-            title="Writing"
-            description="Verified summaries of implementation notes from the software, language, and infrastructure work. Complete bodies remain at their original sources."
+            title="Writing & engineering notes"
+            description={`${writingEntries.length} published articles across DEV Community and full on-site technical deep dives on Bangla Unicode, native Rattle compilers, Flutter, React, and AI agent infrastructure.`}
           />
-          {writingEntries.length > 0 ? (
-            <div className={styles.writingList}>
-              {writingEntries.map((entry) => (
-                <article key={entry.slug}>
-                  <p className={styles.recordMeta}>
-                    <span>{writingStatusLabels[entry.status]}</span>
-                    {entry.status === "published" ? (
-                      <time dateTime={entry.publicationDate}>
-                        {formatPortfolioDate(entry.publicationDate)}
-                      </time>
-                    ) : null}
-                  </p>
-                  <h3>{entry.title}</h3>
-                  <p>{entry.summary}</p>
-                  <Link href={`/writing/${entry.slug}`}>Read writing record</Link>
-                </article>
-              ))}
-              <Link className={styles.indexLink} href="/writing">
-                View the complete writing index
-              </Link>
-            </div>
+          {featuredWriting.length > 0 ? (
+            <>
+              <div className={styles.writingCards}>
+                {featuredWriting.map((entry) => (
+                  <article className={styles.writingCard} key={entry.slug}>
+                    <p className={styles.recordMeta}>
+                      <span>
+                        {entry.status === "published" && entry.sourceLabel
+                          ? entry.sourceLabel
+                          : writingStatusLabels[entry.status]}
+                      </span>
+                      {entry.status === "published" ? (
+                        <time dateTime={entry.publicationDate}>
+                          {formatPortfolioDate(entry.publicationDate)}
+                        </time>
+                      ) : null}
+                    </p>
+                    <h3>{entry.title}</h3>
+                    <p>{entry.summary}</p>
+                    <div className={styles.writingFooter}>
+                      <Link href={`/writing/${entry.slug}`}>
+                        {entry.status === "published" && entry.localMarkdownFile
+                          ? "Read full article"
+                          : "Read writing record"}
+                      </Link>
+                      {entry.readingTimeMinutes ? (
+                        <span className={styles.readTime}>
+                          {entry.readingTimeMinutes} min read
+                        </span>
+                      ) : null}
+                    </div>
+                  </article>
+                ))}
+              </div>
+              <div className={styles.writingActions}>
+                <Link className={styles.primaryAction} href="/writing">
+                  View all {writingEntries.length} writing records
+                </Link>
+                <a className={styles.secondaryAction} href={siteUrl("/rss.xml")}>
+                  RSS Feed
+                </a>
+              </div>
+            </>
           ) : (
             <div className={styles.writingEmpty}>
               <h3>No verified writing is listed yet</h3>
@@ -382,7 +406,9 @@ export function WritingAndCredentialsSection() {
           )}
         </div>
 
-        <CredentialCatalog credentials={credentials} />
+        <div className={styles.credentialsBand}>
+          <CredentialCatalog credentials={credentials} />
+        </div>
       </div>
     </section>
   );
@@ -395,12 +421,20 @@ export function ContactSection() {
     publicEndpoint: process.env.CONTACT_PROVIDER_PUBLIC_ENDPOINT,
   });
   const email = contentRepository.socialLinks.find(({ platform }) => platform === "email");
-  const externalProfiles = ["github", "linkedin", "google-scholar", "researchgate"].flatMap(
-    (platform) => {
-      const link = contentRepository.socialLinks.find((candidate) => candidate.platform === platform);
-      return link ? [link] : [];
-    },
-  );
+  const primaryProfileSlugs = [
+    "github",
+    "linkedin",
+    "credly",
+    "google-scholar",
+    "researchgate",
+    "dev-community",
+    "x-twitter",
+    "pub-dev",
+  ];
+  const externalProfiles = primaryProfileSlugs.flatMap((slug) => {
+    const link = contentRepository.socialLinks.find((candidate) => candidate.slug === slug);
+    return link ? [link] : [];
+  });
 
   return (
     <section
@@ -419,13 +453,6 @@ export function ContactSection() {
               <span className={styles.actionNote}>Opens your email app</span>
             </a>
           ) : null}
-        </div>
-
-        <div className={styles.contactDetails}>
-          <ContactProviderPanel
-            config={contactProviderConfig}
-            email={profile.email}
-          />
 
           <dl className={styles.contactFacts}>
             <div>
@@ -441,6 +468,13 @@ export function ContactSection() {
               <dd>{profile.opportunityStatus}</dd>
             </div>
           </dl>
+        </div>
+
+        <div className={styles.contactDetails}>
+          <ContactProviderPanel
+            config={contactProviderConfig}
+            email={profile.email}
+          />
 
           <nav aria-label="Direct contact and profile links">
             <ul className={styles.contactLinks}>

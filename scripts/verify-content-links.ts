@@ -35,6 +35,14 @@ const protectedHosts = new Set([
   "www.npmjs.com",
   "www.researchgate.net",
   "scholar.google.com",
+  "www.credly.com",
+  "x.com",
+  "marketplace.visualstudio.com",
+  "chromewebstore.google.com",
+  "hashnode.com",
+  "bsky.app",
+  "titc.com.au",
+  "media.geeksforgeeks.org",
 ]);
 const protectedStatuses = new Set([401, 403, 429, 999]);
 // Published knowingly: this official result list is only served with an expired

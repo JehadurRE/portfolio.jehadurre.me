@@ -9,9 +9,11 @@
   },
   "scripts": {
     "dev": "pnpm validate:content && next dev",
+    "sync:data": "tsx scripts/sync-portfolio-data.ts",
     "resume:build": "tsx scripts/generate-resume.ts",
     "validate:content": "tsx scripts/validate-content.ts",
     "verify:links": "tsx scripts/verify-content-links.ts",
+    "verify:output": "tsx scripts/verify-static-output.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings=0",
     "test": "vitest run --passWithNoTests",
@@ -21,7 +23,7 @@
     "test:a11y": "vitest run tests/accessibility --passWithNoTests",
     "test:e2e": "playwright test --pass-with-no-tests",
     "build": "pnpm validate:content && next build",
-    "verify": "pnpm verify:links && pnpm typecheck && pnpm lint && pnpm test:unit && pnpm test:property && pnpm test:component && pnpm test:a11y && pnpm build"
+    "verify": "pnpm verify:links && pnpm typecheck && pnpm lint && pnpm test:unit && pnpm test:property && pnpm test:component && pnpm test:a11y && pnpm build && pnpm verify:output"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

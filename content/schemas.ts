@@ -120,6 +120,14 @@ export const evidenceLinkSchema = z
   })
   .strict();
 
+const spokenLanguageSchema = z
+  .object({
+    name: nonEmptyText,
+    proficiency: nonEmptyText,
+    detail: nonEmptyText.optional(),
+  })
+  .strict();
+
 export const profileFactsSchema = z
   .object({
     slug: z.literal("profile"),
@@ -127,6 +135,8 @@ export const profileFactsSchema = z
     handle: nonEmptyText,
     headline: nonEmptyText,
     summary: nonEmptyText,
+    about: z.array(nonEmptyText).min(1).optional(),
+    avatarUrl: httpsUrlSchema.optional(),
     contactStatement: nonEmptyText,
     company: nonEmptyText.optional(),
     location: nonEmptyText,
@@ -136,6 +146,9 @@ export const profileFactsSchema = z
     email: z.email(),
     resumePath: internalPathSchema,
     specialties: textList,
+    languages: z.array(spokenLanguageSchema).optional(),
+    highlights: z.array(nonEmptyText).optional(),
+    services: z.array(nonEmptyText).optional(),
   })
   .strict();
 
@@ -173,6 +186,9 @@ const projectFields = {
   technologies: textList,
   topics: textList,
   featured: z.boolean(),
+  stars: z.number().int().nonnegative().optional(),
+  language: nonEmptyText.optional(),
+  updatedAt: isoDateSchema.optional(),
   evidence: z.array(evidenceLinkSchema).min(1, "At least one Evidence Link is required"),
 };
 
@@ -308,12 +324,18 @@ export const journeyEntrySchema = z
       "credential",
       "achievement",
       "open-source",
+      "volunteering",
     ]),
     title: nonEmptyText,
     organization: nonEmptyText.optional(),
+    location: nonEmptyText.optional(),
+    roleType: nonEmptyText.optional(),
     startDate: isoDateSchema,
     endDate: isoDateSchema.optional(),
+    ongoing: z.boolean().optional(),
     summary: nonEmptyText,
+    highlights: z.array(nonEmptyText).optional(),
+    skills: z.array(nonEmptyText).optional(),
     evidence: z.array(evidenceLinkSchema).min(1).optional(),
   })
   .strict()
@@ -336,6 +358,16 @@ export const credentialSchema = z
     // Set when the source confirms an exam date rather than an issue date.
     dateLabel: z.literal("Exam date").optional(),
     credentialId: nonEmptyText.optional(),
+    category: z
+      .enum(["cloud", "ai", "technical", "professional", "academic"])
+      .optional(),
+    source: z
+      .enum(["credly", "coursera", "linkedin", "national-exam", "other"])
+      .optional(),
+    imageUrl: httpsUrlSchema.optional(),
+    description: nonEmptyText.optional(),
+    grade: nonEmptyText.optional(),
+    skills: z.array(nonEmptyText).optional(),
     verification: evidenceLinkSchema.optional(),
   })
   .strict();
@@ -349,6 +381,9 @@ export const writingSchema = z.discriminatedUnion("status", [
       topics: textList,
       status: z.literal("published"),
       publicationDate: isoDateSchema,
+      readingTimeMinutes: z.number().int().positive().optional(),
+      sourceLabel: nonEmptyText.optional(),
+      localMarkdownFile: nonEmptyText.optional(),
       evidence: z.array(evidenceLinkSchema).min(1, "At least one Evidence Link is required"),
     })
     .strict(),
@@ -359,6 +394,7 @@ export const writingSchema = z.discriminatedUnion("status", [
       summary: nonEmptyText,
       topics: textList,
       status: z.literal("in-preparation"),
+      readingTimeMinutes: z.number().int().positive().optional(),
       evidence: z.array(evidenceLinkSchema).optional(),
     })
     .strict(),

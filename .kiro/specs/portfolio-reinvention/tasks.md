@@ -44,7 +44,7 @@ This plan implements the approved recruiter-first portfolio as a static, accessi
   - Mutate required fields, URL schemes, statuses, and slugs, then assert validation rejects the offending records with actionable errors.
   - _Requirements: 3.2, 3.4, 4.1, 4.2, 4.4, 10.1, 10.3, 10.4_
 
-- [ ]* 1.7 Add an opt-in GitHub snapshot updater
+- [x] 1.7 Add an opt-in GitHub snapshot updater
   - Add a non-runtime script that refreshes approved public repository facts into a reviewable snapshot without overwriting curated descriptions, authorship, ordering, or fallback content.
   - Ensure missing credentials, rate limits, or network failures leave the checked-in Content Repository unchanged.
   - _Requirements: 3.7, 7.5, 7.6_
@@ -132,12 +132,12 @@ This plan implements the approved recruiter-first portfolio as a static, accessi
   - Reserve media dimensions, supply meaningful text alternatives, and link outcomes to their supporting evidence.
   - _Requirements: 1.5, 3.4, 6.5, 7.3, 7.7_
 
-- [ ] 4.5 Write the property test for Property 3: Discovery equivalence
+- [x] 4.5 Write the property test for Property 3: Discovery equivalence
   - Generate Project collections, normalized queries, and filter combinations with `fast-check` for at least 100 cases.
   - Compare production search-and-filter output with a simple reference predicate and assert that result counts always match output length.
   - _Requirements: 5.2, 5.3_
 
-- [ ] 4.6 Test work discovery and Project routes
+- [x] 4.6 Test work discovery and Project routes
   - Cover query and filter changes, URL restoration, empty results, reset behavior, authored-versus-contribution labels, no-JavaScript catalog content, and optional-data failure.
   - Add keyboard and automated accessibility tests for catalog controls and Project navigation.
   - _Requirements: 1.4, 3.5, 3.7, 5.3, 5.4, 5.5, 5.7, 6.1, 6.3, 11.3_
@@ -160,12 +160,12 @@ This plan implements the approved recruiter-first portfolio as a static, accessi
   - Render credential issuer, date, identifier when available, and verification link.
   - _Requirements: 4.4, 4.5, 5.7, 9.1, 9.3_
 
-- [ ] 5.4 Write the property test for Property 4: Journey ordering
+- [x] 5.4 Write the property test for Property 4: Journey ordering
   - Generate journey entries and tied dates with `fast-check` for at least 100 cases.
   - Compare displayed ordering with the documented reference sort while asserting no entry is lost or duplicated.
   - _Requirements: 4.5_
 
-- [ ] 5.5 Test research, journey, writing, and credential behavior
+- [x] 5.5 Test research, journey, writing, and credential behavior
   - Cover missing venues, ongoing statuses, evidence links, stable chronology, credential optional fields, route metadata, and keyboard navigation.
   - Run automated accessibility checks on research and writing indexes and representative detail routes.
   - _Requirements: 4.1, 4.2, 4.4, 4.5, 4.6, 6.1, 9.4, 9.5, 11.3_
@@ -200,7 +200,7 @@ This plan implements the approved recruiter-first portfolio as a static, accessi
   - Assert serialized output contains only allow-listed keys and never includes generated contact-form contents.
   - _Requirements: 10.6_
 
-- [ ] 6.6 Test global search, contact, and analytics fallbacks
+- [x] 6.6 Test global search, contact, and analytics fallbacks
   - Cover keyboard-only Search Palette use, result activation, initialization failure, configured and unconfigured contact states, success, failure, value retention, timeout, no-op analytics, and adapter failure.
   - Run automated accessibility checks for dialog, form, live-region, error, and external-link semantics.
   - _Requirements: 5.5, 5.6, 6.1, 6.3, 7.5, 8.3, 8.4, 8.5, 8.6, 8.7, 10.7, 11.3_
@@ -219,13 +219,13 @@ This plan implements the approved recruiter-first portfolio as a static, accessi
   - Serve the generated output locally under the production path and verify direct navigation to detail routes.
   - _Requirements: 3.5, 5.5, 7.6, 9.1, 11.2_
 
-- [ ] 7.3 Consolidate deployment automation and required checks
+- [x] 7.3 Consolidate deployment automation and required checks
   - Audit the GitHub Pages and Deno workflows, retain one authoritative production deployment unless both targets are explicitly required, and remove contradictory steps safely.
   - Run install, type checking, linting, unit tests, property tests, component accessibility tests, production build, static-output checks, and internal-link verification before deployment.
   - Preserve GitHub Pages permissions, concurrency, and artifact upload behavior needed by the selected target.
   - _Requirements: 7.6, 11.1, 11.2, 11.5_
 
-- [ ] 7.4 Add generated-output security and link checks
+- [x] 7.4 Add generated-output security and link checks
   - Scan the Static Export for known secret patterns, private tokens, accidental form data, malformed internal links, missing generated routes, and required résumé/contact assets.
   - Fail with actionable output when any required artifact or link is invalid.
   - _Requirements: 10.5, 11.2, 11.5_
@@ -236,30 +236,30 @@ This plan implements the approved recruiter-first portfolio as a static, accessi
 
 ## 8. End-to-End Quality and Performance
 
-- [ ] 8.1 Implement primary Recruiter end-to-end journeys
+- [x] 8.1 Implement primary Recruiter end-to-end journeys
   - Cover desktop home-to-Case-Study-to-evidence-to-résumé-to-contact behavior.
   - Cover mobile navigation, Project filtering, research exploration, and contact access at a 320 CSS pixel viewport and a representative larger phone.
   - Cover keyboard-only Search Palette navigation and focus restoration.
   - _Requirements: 1.2, 3.5, 5.5, 5.6, 6.2, 6.3, 6.6, 8.1, 11.4_
 
-- [ ] 8.2 Implement resilience and no-JavaScript journeys
+- [x] 8.2 Implement resilience and no-JavaScript journeys
   - Block optional external requests, disable WebGL, emulate Reduced Motion, and verify local content, Alternative Rendering, direct links, and static navigation remain complete.
   - Disable JavaScript and verify primary narrative, Projects, research, résumé, and contact paths remain available.
   - _Requirements: 2.5, 2.6, 3.7, 6.7, 6.8, 7.5, 7.6, 10.7, 11.4_
 
-- [ ] 8.3 Complete responsive, accessibility, and visual review
+- [x] 8.3 Complete responsive, accessibility, and visual review
   - Review light, dark, mobile, tablet, desktop, 200 percent zoom, high-contrast, Reduced Motion, keyboard-only, and screen-reader states.
   - Fix unintended overflow, contrast failures, focus defects, heading defects, ambiguous status, media alternatives, and touch-target issues.
   - Capture stable visual baselines for the approved states.
   - _Requirements: 2.1, 6.1, 6.2, 6.3, 6.5, 6.6, 6.7_
 
-- [ ] 8.4 Measure and optimize production performance
+- [x] 8.4 Measure and optimize production performance
   - Audit desktop and mobile Static Export builds, initial transferred bytes, JavaScript execution, font loading, image sizing, avatar loading, animation loops, and layout stability.
   - Optimize until representative measurements meet the Core Web Vitals targets or document a concrete, evidence-backed blocker before release.
   - Verify the Signature Experience performs no animation work after leaving the viewport or when the document is hidden.
   - _Requirements: 2.7, 7.1, 7.2, 7.3, 7.4, 7.7_
 
-- [ ] 8.5 Final checkpoint: run the production release gate
+- [x] 8.5 Final checkpoint: run the production release gate
   - Run type checking, linting, all property tests, unit tests, component tests, accessibility checks, end-to-end tests, production build, static serving, internal-link verification, secret scanning, metadata validation, and performance audits.
   - Confirm every requirement has passing automated coverage or a completed documented manual check before deployment is allowed.
   - _Requirements: 11.1, 11.2, 11.3, 11.4, 11.5_

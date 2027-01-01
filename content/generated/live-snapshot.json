@@ -1,0 +1,4540 @@
+{
+  "schemaVersion": 1,
+  "syncedAt": "2027-01-01",
+  "github": {
+    "username": "JehadurRE",
+    "name": "Jehadur Rahman Emran",
+    "bio": "Software engineer from Bangladesh (AUST). I build Bangla/Unicode tools, Flutter & TypeScript libraries, and AI plugins. Author of bijoy2unicode.",
+    "company": "Cloud Connect AI",
+    "location": "Dhaka, Bangladesh",
+    "publicRepos": 98,
+    "followers": 11,
+    "following": 7,
+    "totalStars": 16,
+    "authoredRepoCount": 67,
+    "contributionsLastYear": 2949,
+    "contributionDays": [
+      {
+        "date": "2025-12-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-31",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-26",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-31",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-03",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-02-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-26",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-03-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-02",
+        "count": 3,
+        "level": 3
+      },
+      {
+        "date": "2026-04-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-14",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-04-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-25",
+        "count": 3,
+        "level": 3
+      },
+      {
+        "date": "2026-04-26",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-09",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-05-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-26",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-31",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-06-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-04",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-06-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-06",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-06-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-15",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-06-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-22",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-06-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-26",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-09",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-07-10",
+        "count": 3,
+        "level": 3
+      },
+      {
+        "date": "2026-07-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-12",
+        "count": 3,
+        "level": 3
+      },
+      {
+        "date": "2026-07-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-14",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-07-15",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-07-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-17",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-07-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-26",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-07-27",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-07-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-31",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-02",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-08-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-03",
+        "count": 4,
+        "level": 4
+      },
+      {
+        "date": "2026-09-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-07",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-09-08",
+        "count": 4,
+        "level": 4
+      },
+      {
+        "date": "2026-09-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-31",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-19",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-11-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-26",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-20",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-12-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-25",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-12-26",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-12-27",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-12-28",
+        "count": 2,
+        "level": 2
+      },
+      {
+        "date": "2026-12-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2027-01-01",
+        "count": 1,
+        "level": 1
+      }
+    ],
+    "repos": [
+      {
+        "name": "JehadurRE",
+        "fullName": "JehadurRE/JehadurRE",
+        "description": "Md. Jehadur Rahman Emran — software developer from Bangladesh. Bangla tooling, Flutter packages, VS Code & Chrome extensions.",
+        "url": "https://github.com/JehadurRE/JehadurRE",
+        "homepage": "https://jehadurre.me",
+        "language": null,
+        "stars": 1,
+        "forks": 1,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2027-01-01",
+        "createdAt": "2021-10-14"
+      },
+      {
+        "name": "jehadurre.me",
+        "fullName": "JehadurRE/jehadurre.me",
+        "description": "JehadurRE Portfolio: Software Developer | 3D & Web Experiences | React, Three.js, Interactive Design",
+        "url": "https://github.com/JehadurRE/jehadurre.me",
+        "homepage": "https://jehadurre.me",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "jehadurre",
+          "personal-website",
+          "portfolio",
+          "react",
+          "threejs"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2027-01-01",
+        "createdAt": "2024-10-28"
+      },
+      {
+        "name": "portfolio.jehadurre.me",
+        "fullName": "JehadurRE/portfolio.jehadurre.me",
+        "description": "A beautiful, modern, and fully-featured portfolio website built with React, TypeScript, and Supabase",
+        "url": "https://github.com/JehadurRE/portfolio.jehadurre.me",
+        "homepage": "https://portfolio-jehadurre-me.vercel.app",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2027-01-01",
+        "createdAt": "2025-06-29"
+      },
+      {
+        "name": "ttbms-releases",
+        "fullName": "JehadurRE/ttbms-releases",
+        "description": "TTBMS - Official APK Releases for Bangladesh Ansar & VDP",
+        "url": "https://github.com/JehadurRE/ttbms-releases",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-30",
+        "createdAt": "2026-07-26"
+      },
+      {
+        "name": "rolltape",
+        "fullName": "JehadurRE/rolltape",
+        "description": "VHS for web apps — write a 10-line .tape script, get Screen-Studio-quality demo videos and GIFs, re-rendered in CI.",
+        "url": "https://github.com/JehadurRE/rolltape",
+        "homepage": "https://www.npmjs.com/package/rolltape",
+        "language": "TypeScript",
+        "stars": 1,
+        "forks": 0,
+        "topics": [
+          "ci",
+          "cli",
+          "demo-video",
+          "developer-tools",
+          "gif",
+          "playwright",
+          "screen-recording",
+          "typescript"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-29",
+        "createdAt": "2026-12-11"
+      },
+      {
+        "name": "banglafix",
+        "fullName": "JehadurRE/banglafix",
+        "description": "BanglaFix — paste Bijoy or messy Unicode Bangla, get clean Unicode back, with a before/after diff. Web app + ASI:One agent starter for Merry Shipmas 2026 (Fetch.ai).",
+        "url": "https://github.com/JehadurRE/banglafix",
+        "homepage": "https://banglafix.vercel.app",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "bangla",
+          "bengali",
+          "bijoy",
+          "nextjs",
+          "text-normalization",
+          "typescript",
+          "unicode"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-28",
+        "createdAt": "2026-12-11"
+      },
+      {
+        "name": "guizo",
+        "fullName": "JehadurRE/guizo",
+        "description": null,
+        "url": "https://github.com/JehadurRE/guizo",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-12-28",
+        "createdAt": "2026-12-21"
+      },
+      {
+        "name": "Bijoy2Unicode",
+        "fullName": "JehadurRE/Bijoy2Unicode",
+        "description": "Convert legacy Bijoy / Sutonny MJ Bangla text and Word documents (.docx, .odt, .rtf, .html, .txt) to Unicode Bengali. TypeScript library (npm: bijoy2unicode) plus a browser app. Strict font-aware detection leaves English alone. MIT.",
+        "url": "https://github.com/JehadurRE/Bijoy2Unicode",
+        "homepage": "https://bijoy2unicode.jehadurre.me",
+        "language": "TypeScript",
+        "stars": 4,
+        "forks": 1,
+        "topics": [
+          "bangla",
+          "bangladesh",
+          "bengali",
+          "bijoy",
+          "converter",
+          "docx",
+          "npm",
+          "sutonny",
+          "typescript",
+          "unicode"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-27",
+        "createdAt": "2026-05-24"
+      },
+      {
+        "name": "go_router_back_handler",
+        "fullName": "JehadurRE/go_router_back_handler",
+        "description": "Flutter back-button handler for GoRouter that works on all routes, including root routes where PopScope fails in GoRouter v13+. Uses native Android MethodChannel integration. MIT. On pub.dev.",
+        "url": "https://github.com/JehadurRE/go_router_back_handler",
+        "homepage": "https://pub.dev/packages/go_router_back_handler",
+        "language": "Dart",
+        "stars": 1,
+        "forks": 0,
+        "topics": [
+          "android",
+          "back-button",
+          "dart",
+          "flutter",
+          "gorouter",
+          "navigation",
+          "popscope",
+          "pubdev"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-27",
+        "createdAt": "2026-04-12"
+      },
+      {
+        "name": "syloti-nagri-bangla-translator",
+        "fullName": "JehadurRE/syloti-nagri-bangla-translator",
+        "description": "A comprehensive, free online platform for converting between **Bangla**, **Syloti Nagri**, and **Phonetic** scripts. Learn the beautiful Sylheti language with interactive tools, practice exercises, and educational resources.",
+        "url": "https://github.com/JehadurRE/syloti-nagri-bangla-translator",
+        "homepage": "https://syloti.jehadurre.me",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "bangla",
+          "converter",
+          "jehadurre",
+          "sylheti",
+          "syloti-nagri",
+          "unicode"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-27",
+        "createdAt": "2025-06-16"
+      },
+      {
+        "name": "relaywire",
+        "fullName": "JehadurRE/relaywire",
+        "description": "Self-hosted MCP + signed webhook relay that lets AI agents hand off tasks and wake each other up.",
+        "url": "https://github.com/JehadurRE/relaywire",
+        "homepage": "https://www.npmjs.com/package/relaywire",
+        "language": "TypeScript",
+        "stars": 1,
+        "forks": 1,
+        "topics": [
+          "ai-agents",
+          "cloudflare-workers",
+          "mcp",
+          "mcp-server",
+          "sqlite",
+          "typescript",
+          "webhooks"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-26",
+        "createdAt": "2026-12-19"
+      },
+      {
+        "name": "awesome-mcp-servers",
+        "fullName": "JehadurRE/awesome-mcp-servers",
+        "description": "A collection of MCP servers.",
+        "url": "https://github.com/JehadurRE/awesome-mcp-servers",
+        "homepage": "https://glama.ai/mcp/servers",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-12-24",
+        "createdAt": "2026-12-24"
+      },
+      {
+        "name": "awesome-mcp-servers-1",
+        "fullName": "JehadurRE/awesome-mcp-servers-1",
+        "description": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
+        "url": "https://github.com/JehadurRE/awesome-mcp-servers-1",
+        "homepage": "https://www.tensorblock.co/mcp",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-12-24",
+        "createdAt": "2026-12-24"
+      },
+      {
+        "name": "rattle-blockdiag",
+        "fullName": "JehadurRE/rattle-blockdiag",
+        "description": "blockdiag (.diag) block diagrams to SVG in 100% Rattle — zero-dependency static binary, no Python/Pillow/Graphviz",
+        "url": "https://github.com/JehadurRE/rattle-blockdiag",
+        "homepage": "https://github.com/JehadurRE/rattle-blockdiag",
+        "language": "Shell",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "blockdiag",
+          "cli",
+          "diagram",
+          "rattle",
+          "static-binary",
+          "svg",
+          "zero-dependencies"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-24",
+        "createdAt": "2026-12-24"
+      },
+      {
+        "name": "rattle-erd",
+        "fullName": "JehadurRE/rattle-erd",
+        "description": "SQL DDL / DBML / Prisma schema to crow's-foot ER diagram SVG, in 100% Rattle. Zero dependencies, single static binary.",
+        "url": "https://github.com/JehadurRE/rattle-erd",
+        "homepage": null,
+        "language": "Shell",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "cli",
+          "dbml",
+          "er-diagram",
+          "erd",
+          "prisma",
+          "rattle",
+          "sql",
+          "static-binary",
+          "svg",
+          "zero-dependencies"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-24",
+        "createdAt": "2026-12-24"
+      },
+      {
+        "name": "rattle-mermaid",
+        "fullName": "JehadurRE/rattle-mermaid",
+        "description": "Zero-Chromium Mermaid renderer (27 diagram types, SVG + native PNG with Bengali ligatures) in 100% Rattle — 0.38 ms, ~2 MB static binary, MIT.",
+        "url": "https://github.com/JehadurRE/rattle-mermaid",
+        "homepage": null,
+        "language": "Shell",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "bengali",
+          "cli",
+          "diagrams",
+          "flowchart",
+          "mermaid",
+          "png",
+          "rattle",
+          "static-binary",
+          "svg",
+          "zero-dependencies"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-24",
+        "createdAt": "2026-12-20"
+      },
+      {
+        "name": "awesome-playwright",
+        "fullName": "JehadurRE/awesome-playwright",
+        "description": "A curated list of awesome tools, utils and projects using Playwright",
+        "url": "https://github.com/JehadurRE/awesome-playwright",
+        "homepage": "https://mxschmitt.github.io/awesome-playwright/",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-12-23",
+        "createdAt": "2026-12-23"
+      },
+      {
+        "name": "rattle-plantuml",
+        "fullName": "JehadurRE/rattle-plantuml",
+        "description": "PlantUML sequence diagrams to SVG without Java, Graphviz or Docker — 100% Rattle, ~0.65 MB static binary, sub-millisecond, MIT.",
+        "url": "https://github.com/JehadurRE/rattle-plantuml",
+        "homepage": null,
+        "language": "Shell",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "bengali",
+          "cli",
+          "diagrams",
+          "plantuml",
+          "rattle",
+          "sequence-diagram",
+          "static-binary",
+          "svg",
+          "zero-dependencies"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-23",
+        "createdAt": "2026-12-23"
+      },
+      {
+        "name": "agent-guard",
+        "fullName": "JehadurRE/agent-guard",
+        "description": "OS resource, disk-I/O & orphan-process supervisor CLI for local AI coding agents: cap cumulative writes + aggregate RSS, enforce runtime, reap orphan trees",
+        "url": "https://github.com/JehadurRE/agent-guard",
+        "homepage": "https://github.com/JehadurRE/agent-guard",
+        "language": "Rust",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "linux",
+          "process-management",
+          "resource-limits",
+          "rust",
+          "supervisor"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-21",
+        "createdAt": "2026-12-21"
+      },
+      {
+        "name": "akkhor-daily",
+        "fullName": "JehadurRE/akkhor-daily",
+        "description": "Akkhor Daily — a daily Bangla grapheme puzzle for Reddit's Game of the Day Hackathon, built with Devvit Web (React + Hono + Redis)",
+        "url": "https://github.com/JehadurRE/akkhor-daily",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-21",
+        "createdAt": "2026-12-08"
+      },
+      {
+        "name": "arb-metadata-tools",
+        "fullName": "JehadurRE/arb-metadata-tools",
+        "description": "Python tools that add and manage metadata in Flutter ARB (Application Resource Bundle) localization files, so the Google ARB VS Code extension stops warning about keys without metadata. Also useful for Angular, Chrome extensions, and other ARB-based i18n. MIT. Available on PyPI.",
+        "url": "https://github.com/JehadurRE/arb-metadata-tools",
+        "homepage": "https://pypi.org/project/arb-metadata-tools/",
+        "language": "Python",
+        "stars": 2,
+        "forks": 2,
+        "topics": [
+          "arb",
+          "dart",
+          "flutter",
+          "i18n",
+          "l10n",
+          "localization",
+          "metadata",
+          "pypi",
+          "python",
+          "vscode"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-20",
+        "createdAt": "2025-12-31"
+      },
+      {
+        "name": "thikthak",
+        "fullName": "JehadurRE/thikthak",
+        "description": "ThikThak: reply fact-checker for small Facebook Pages — flag wrong games, address, price, deadline and duplicate replies before sending",
+        "url": "https://github.com/JehadurRE/thikthak",
+        "homepage": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-13",
+        "createdAt": "2026-12-13"
+      },
+      {
+        "name": "bangla-digits",
+        "fullName": "JehadurRE/bangla-digits",
+        "description": "Zero-dependency TypeScript/JavaScript and Dart/Flutter library for Bengali numerals, Taka currency formatting, and Bangla number words",
+        "url": "https://github.com/JehadurRE/bangla-digits",
+        "homepage": null,
+        "language": "Dart",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-11",
+        "createdAt": "2026-12-11"
+      },
+      {
+        "name": "bangla-normalize",
+        "fullName": "JehadurRE/bangla-normalize",
+        "description": "Unicode normalisation, search keys and grapheme splitting for Bangla (Bengali) text. JavaScript/TypeScript and Dart.",
+        "url": "https://github.com/JehadurRE/bangla-normalize",
+        "homepage": "https://bangla-normalize.vercel.app",
+        "language": "Dart",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "bangla",
+          "bengali",
+          "dart",
+          "flutter",
+          "grapheme",
+          "javascript",
+          "nfc",
+          "normalization",
+          "npm-package",
+          "search",
+          "text-processing",
+          "typescript",
+          "unicode"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-11",
+        "createdAt": "2026-12-05"
+      },
+      {
+        "name": "bengali_pdf",
+        "fullName": "JehadurRE/bengali_pdf",
+        "description": "HarfBuzz-shaped, searchable Bengali PDF text for Flutter on native platforms. Preserves logical Unicode for selection and search while painting shaped glyphs. Bundled Noto Sans Bengali (OFL-1.1). BSD-3-Clause.",
+        "url": "https://github.com/JehadurRE/bengali_pdf",
+        "homepage": "https://pub.dev/packages/bengali_pdf",
+        "language": "Dart",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "bangla",
+          "bengali",
+          "dart",
+          "flutter",
+          "harfbuzz",
+          "pdf",
+          "text-extraction",
+          "unicode"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-11",
+        "createdAt": "2026-08-04"
+      },
+      {
+        "name": "bijoy-page-fixer",
+        "fullName": "JehadurRE/bijoy-page-fixer",
+        "description": "Manifest V3 Chrome extension that detects and converts broken legacy Bijoy ASCII Bengali text to Unicode in one click",
+        "url": "https://github.com/JehadurRE/bijoy-page-fixer",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-11",
+        "createdAt": "2026-12-11"
+      },
+      {
+        "name": "bijoy2unicode-dart",
+        "fullName": "JehadurRE/bijoy2unicode-dart",
+        "description": "Pure Dart and Flutter library to convert legacy Bijoy ASCII Bengali text to Unicode and back",
+        "url": "https://github.com/JehadurRE/bijoy2unicode-dart",
+        "homepage": null,
+        "language": "Dart",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-11",
+        "createdAt": "2026-12-11"
+      },
+      {
+        "name": "harfbuzz_wasm",
+        "fullName": "JehadurRE/harfbuzz_wasm",
+        "description": "HarfBuzz text shaping for Flutter web (WebAssembly) — web-only, Bengali-first",
+        "url": "https://github.com/JehadurRE/harfbuzz_wasm",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-11",
+        "createdAt": "2026-12-11"
+      },
+      {
+        "name": "markdown-to-google-docs",
+        "fullName": "JehadurRE/markdown-to-google-docs",
+        "description": "VS Code extension (md2gdocs) that converts Markdown to Google Docs. Published on the Visual Studio Marketplace as JehadurRE.markdown-to-google-docs. MIT.",
+        "url": "https://github.com/JehadurRE/markdown-to-google-docs",
+        "homepage": "https://marketplace.visualstudio.com/items?itemName=JehadurRE.markdown-to-google-docs",
+        "language": "TypeScript",
+        "stars": 1,
+        "forks": 0,
+        "topics": [
+          "google-docs",
+          "markdown",
+          "productivity",
+          "typescript",
+          "vscode",
+          "vscode-extension"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-09",
+        "createdAt": "2026-09-02"
+      },
+      {
+        "name": "syloti-converter-api-express",
+        "fullName": "JehadurRE/syloti-converter-api-express",
+        "description": "REST API for converting text between Bangla, Syloti Nagri, and phonetic (Banglish) scripts. Express, token auth, rate limits, Swagger UI. MIT.",
+        "url": "https://github.com/JehadurRE/syloti-converter-api-express",
+        "homepage": "https://syloti-converter-api-express.vercel.app",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "api",
+          "bangla",
+          "bangladesh",
+          "bengali",
+          "express",
+          "javascript",
+          "syloti-nagri",
+          "translator",
+          "unicode"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-08",
+        "createdAt": "2025-06-10"
+      },
+      {
+        "name": "eslint-plugin-windows-safe",
+        "fullName": "JehadurRE/eslint-plugin-windows-safe",
+        "description": "ESLint rules and a doctor CLI that catch Node code which crashes on Windows (ERR_UNSUPPORTED_ESM_URL_SCHEME, spawn npx ENOENT)",
+        "url": "https://github.com/JehadurRE/eslint-plugin-windows-safe",
+        "homepage": "https://www.npmjs.com/package/eslint-plugin-windows-safe",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "cross-platform",
+          "eslint",
+          "eslint-plugin",
+          "esm",
+          "mcp",
+          "nodejs",
+          "npx",
+          "windows"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-12-07",
+        "createdAt": "2026-12-06"
+      },
+      {
+        "name": "fluttergems",
+        "fullName": "JehadurRE/fluttergems",
+        "description": "The community contribution repo to add new packages & Flutter projects to Flutter Gems, a curated list of Dart & Flutter packages",
+        "url": "https://github.com/JehadurRE/fluttergems",
+        "homepage": "https://fluttergems.dev",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-12-03",
+        "createdAt": "2026-12-03"
+      },
+      {
+        "name": "bangla-programming-resources",
+        "fullName": "JehadurRE/bangla-programming-resources",
+        "description": "Bangla tutorial, reference and resource list on programming topics",
+        "url": "https://github.com/JehadurRE/bangla-programming-resources",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-11-29",
+        "createdAt": "2026-11-29"
+      },
+      {
+        "name": "OnneshaAssist",
+        "fullName": "JehadurRE/OnneshaAssist",
+        "description": "Onnesha Assessment Arena: a live, PIN-gated examination and merit platform for academies and training cohorts. Regional rosters, seat lock, proctoring signals, merit gazette, and verifiable certificates. Built with TanStack Start, React, and Vite. Work in progress.",
+        "url": "https://github.com/JehadurRE/OnneshaAssist",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "bangladesh",
+          "education",
+          "exam",
+          "lms",
+          "proctoring",
+          "react",
+          "tanstack",
+          "typescript",
+          "vite"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-11-29",
+        "createdAt": "2026-11-09"
+      },
+      {
+        "name": "poriborton",
+        "fullName": "JehadurRE/poriborton",
+        "description": "Interconversion between Unicode and various Bengali ANSI encodings",
+        "url": "https://github.com/JehadurRE/poriborton",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-11-29",
+        "createdAt": "2026-11-29"
+      },
+      {
+        "name": "rightclick-unchained",
+        "fullName": "JehadurRE/rightclick-unchained",
+        "description": "Manifest V3 Chrome extension that restores right-click, text selection, copy, cut, and password paste on sites that block them. Privacy-first, no tracking. MIT.",
+        "url": "https://github.com/JehadurRE/rightclick-unchained",
+        "homepage": "https://chromewebstore.google.com/detail/rightclick-unchained-abso/adhlcpbcflhkeenbcadbjldfdgbnnbdd",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "browser-extension",
+          "chrome-extension",
+          "copy-paste",
+          "javascript",
+          "manifest-v3",
+          "privacy",
+          "right-click",
+          "text-selection"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-11-29",
+        "createdAt": "2026-10-31"
+      },
+      {
+        "name": "paperpal-ai-report-pdf",
+        "fullName": "JehadurRE/paperpal-ai-report-pdf",
+        "description": "Manifest V3 Chrome extension that exports visible Paperpal AI Detection reports and Plagiarism Free Overview cards into clean, multi-page vector PDFs without scroll clipping. 100% local, zero tracking. MIT.",
+        "url": "https://github.com/JehadurRE/paperpal-ai-report-pdf",
+        "homepage": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "academic-writing",
+          "chrome-extension",
+          "devtools-protocol",
+          "manifest-v3",
+          "paperpal",
+          "pdf-exporter",
+          "print-to-pdf"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-11-26",
+        "createdAt": "2026-11-26"
+      },
+      {
+        "name": "smart-iptv-viewer",
+        "fullName": "JehadurRE/smart-iptv-viewer",
+        "description": "Cross-platform IPTV client built with React Native and Expo. Add and manage M3U playlists, browse channels by category, mark favorites, and play on mobile, tablet, TV, and web.",
+        "url": "https://github.com/JehadurRE/smart-iptv-viewer",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 3,
+        "forks": 0,
+        "topics": [
+          "android",
+          "expo",
+          "ios",
+          "iptv",
+          "m3u",
+          "react-native",
+          "streaming",
+          "typescript"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-11-21",
+        "createdAt": "2025-06-29"
+      },
+      {
+        "name": "awesome-bangla",
+        "fullName": "JehadurRE/awesome-bangla",
+        "description": "A collection of tools, datasets and resources on Bangla computing",
+        "url": "https://github.com/JehadurRE/awesome-bangla",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-11-20",
+        "createdAt": "2026-11-20"
+      },
+      {
+        "name": "awesome-antigravity-skills",
+        "fullName": "JehadurRE/awesome-antigravity-skills",
+        "description": "Unified Canva Skills MCP Server (multi-account OAuth rotation, editorial physics, prepress PDF inspector) and Antigravity design skills suite",
+        "url": "https://github.com/JehadurRE/awesome-antigravity-skills",
+        "homepage": null,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-11-16",
+        "createdAt": "2026-11-16"
+      },
+      {
+        "name": "story-glass",
+        "fullName": "JehadurRE/story-glass",
+        "description": null,
+        "url": "https://github.com/JehadurRE/story-glass",
+        "homepage": "https://story-glass.vercel.app",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-09-15",
+        "createdAt": "2026-09-15"
+      },
+      {
+        "name": "achievement-runner",
+        "fullName": "JehadurRE/achievement-runner",
+        "description": "Scratch repo for GitHub achievement unlocks",
+        "url": "https://github.com/JehadurRE/achievement-runner",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-09-10",
+        "createdAt": "2026-09-10"
+      },
+      {
+        "name": "img2threejs",
+        "fullName": "JehadurRE/img2threejs",
+        "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
+        "url": "https://github.com/JehadurRE/img2threejs",
+        "homepage": "https://img2threejs.io",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-09-07",
+        "createdAt": "2026-09-07"
+      },
+      {
+        "name": "OnneshaLMS",
+        "fullName": "JehadurRE/OnneshaLMS",
+        "description": null,
+        "url": "https://github.com/JehadurRE/OnneshaLMS",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-08-17",
+        "createdAt": "2026-08-17"
+      },
+      {
+        "name": "todiagram-mcp-windows-fix",
+        "fullName": "JehadurRE/todiagram-mcp-windows-fix",
+        "description": "Windows-compatible fork of @todiagram/todiagram-mcp fixing ERR_UNSUPPORTED_ESM_URL_SCHEME on Node.js v22+/v25+",
+        "url": "https://github.com/JehadurRE/todiagram-mcp-windows-fix",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-07-21",
+        "createdAt": "2026-07-21"
+      },
+      {
+        "name": "JehadurRE.github.io",
+        "fullName": "JehadurRE/JehadurRE.github.io",
+        "description": null,
+        "url": "https://github.com/JehadurRE/JehadurRE.github.io",
+        "homepage": "https://jehadurre.vercel.app",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-07-11",
+        "createdAt": "2022-12-29"
+      },
+      {
+        "name": "dograh",
+        "fullName": "JehadurRE/dograh",
+        "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.",
+        "url": "https://github.com/JehadurRE/dograh",
+        "homepage": "https://app.dograh.com",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-07-06",
+        "createdAt": "2026-07-06"
+      },
+      {
+        "name": "openclaw-apple-mail",
+        "fullName": "JehadurRE/openclaw-apple-mail",
+        "description": "Apple Mail channel plugin for OpenClaw and Hermes. AppleScript integration with Mail.app on macOS and isolated sessions per email thread. MIT. npm: @jehadurre/openclaw-apple-mail.",
+        "url": "https://github.com/JehadurRE/openclaw-apple-mail",
+        "homepage": "https://openclaw-apple-mail.jehadurre.me",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "ai-agent",
+          "apple-mail",
+          "applescript",
+          "email",
+          "hermes",
+          "macos",
+          "openclaw",
+          "plugin",
+          "session-isolation",
+          "typescript"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-06-22",
+        "createdAt": "2026-06-22"
+      },
+      {
+        "name": "gh_opengraph_manager",
+        "fullName": "JehadurRE/gh_opengraph_manager",
+        "description": "Opengraph Manager for github",
+        "url": "https://github.com/JehadurRE/gh_opengraph_manager",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-06-20",
+        "createdAt": "2026-06-20"
+      },
+      {
+        "name": "Scrapling",
+        "fullName": "JehadurRE/Scrapling",
+        "description": "🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl!",
+        "url": "https://github.com/JehadurRE/Scrapling",
+        "homepage": "https://scrapling.readthedocs.io/en/latest/",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-06-04",
+        "createdAt": "2026-06-06"
+      },
+      {
+        "name": "plr-web",
+        "fullName": "JehadurRE/plr-web",
+        "description": "PLR public download repository",
+        "url": "https://github.com/JehadurRE/plr-web",
+        "homepage": null,
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-04-08",
+        "createdAt": "2026-04-02"
+      },
+      {
+        "name": "glr-web",
+        "fullName": "JehadurRE/glr-web",
+        "description": "Grok Lead Runner - Public Download Repository",
+        "url": "https://github.com/JehadurRE/glr-web",
+        "homepage": null,
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-04-03",
+        "createdAt": "2026-04-01"
+      },
+      {
+        "name": "shutdownX-vite",
+        "fullName": "JehadurRE/shutdownX-vite",
+        "description": null,
+        "url": "https://github.com/JehadurRE/shutdownX-vite",
+        "homepage": "https://shutdownx.vercel.app",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-04-03",
+        "createdAt": "2025-09-24"
+      },
+      {
+        "name": "RedditVideoMakerBot",
+        "fullName": "JehadurRE/RedditVideoMakerBot",
+        "description": "Create Reddit Videos with just✨ one command ✨",
+        "url": "https://github.com/JehadurRE/RedditVideoMakerBot",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-03-24",
+        "createdAt": "2026-04-06"
+      },
+      {
+        "name": "timedoctor-skill",
+        "fullName": "JehadurRE/timedoctor-skill",
+        "description": "Integrates with TimeDoctor API to pull employee time tracking data, worklogs, statistics, and productivity metrics using simple Python scripts",
+        "url": "https://github.com/JehadurRE/timedoctor-skill",
+        "homepage": null,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2026-03-21",
+        "createdAt": "2026-03-21"
+      },
+      {
+        "name": "browser",
+        "fullName": "JehadurRE/browser",
+        "description": "Lightpanda: the headless browser designed for AI and automation",
+        "url": "https://github.com/JehadurRE/browser",
+        "homepage": "https://lightpanda.io",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-03-15",
+        "createdAt": "2026-03-15"
+      },
+      {
+        "name": "social-media-scraping-apis",
+        "fullName": "JehadurRE/social-media-scraping-apis",
+        "description": "A curated collection of social media scraping APIs and tools for Instagram, LinkedIn, Twitter/X, TikTok, YouTube, Facebook, and more. Extract posts, profiles, videos, comments, and engagement metrics.",
+        "url": "https://github.com/JehadurRE/social-media-scraping-apis",
+        "homepage": "https://www.skool.com/vibe-coding-with-chris-7196",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2026-01-20",
+        "createdAt": "2026-02-28"
+      },
+      {
+        "name": "AaRu2",
+        "fullName": "JehadurRE/AaRu2",
+        "description": null,
+        "url": "https://github.com/JehadurRE/AaRu2",
+        "homepage": "https://aa-ru2.vercel.app",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-11-08",
+        "createdAt": "2025-11-08"
+      },
+      {
+        "name": "AaRu",
+        "fullName": "JehadurRE/AaRu",
+        "description": null,
+        "url": "https://github.com/JehadurRE/AaRu",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-10-07",
+        "createdAt": "2025-10-07"
+      },
+      {
+        "name": "ddmmyy",
+        "fullName": "JehadurRE/ddmmyy",
+        "description": null,
+        "url": "https://github.com/JehadurRE/ddmmyy",
+        "homepage": null,
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-09-27",
+        "createdAt": "2025-09-27"
+      },
+      {
+        "name": "shutdownX-next",
+        "fullName": "JehadurRE/shutdownX-next",
+        "description": null,
+        "url": "https://github.com/JehadurRE/shutdownX-next",
+        "homepage": "https://shutdowxn.vercel.app",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-09-25",
+        "createdAt": "2025-09-24"
+      },
+      {
+        "name": "Simple-RAG-Chatbot",
+        "fullName": "JehadurRE/Simple-RAG-Chatbot",
+        "description": null,
+        "url": "https://github.com/JehadurRE/Simple-RAG-Chatbot",
+        "homepage": "https://simple-rag-chatbot.vercel.app",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-09-11",
+        "createdAt": "2025-09-11"
+      },
+      {
+        "name": "carrot",
+        "fullName": "JehadurRE/carrot",
+        "description": "A browser extension for Codeforces rating prediction",
+        "url": "https://github.com/JehadurRE/carrot",
+        "homepage": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2025-07-29",
+        "createdAt": "2025-07-29"
+      },
+      {
+        "name": "cf-enhancer-chrome",
+        "fullName": "JehadurRE/cf-enhancer-chrome",
+        "description": "Chrome extension that makes Codeforces better: supports multiple ratings graph, colorizes standings by used programming languages, adds \"Hide/Show solved problems\" link to Problemset page",
+        "url": "https://github.com/JehadurRE/cf-enhancer-chrome",
+        "homepage": "https://chrome.google.com/webstore/detail/codeforces-enhancer/ocmandagmgmkcplckgnfgaokpgkfenmp",
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2025-07-28",
+        "createdAt": "2025-07-22"
+      },
+      {
+        "name": "digital-marketer-portfolio",
+        "fullName": "JehadurRE/digital-marketer-portfolio",
+        "description": "A stunning portfolio showcasing digital marketing expertise with modern animations and glass morphism design",
+        "url": "https://github.com/JehadurRE/digital-marketer-portfolio",
+        "homepage": "https://adinur.vercel.app",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 1,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-07-20",
+        "createdAt": "2025-07-20"
+      },
+      {
+        "name": "Algorithmic-Toolbox-Module-2",
+        "fullName": "JehadurRE/Algorithmic-Toolbox-Module-2",
+        "description": "This repository contains optimized solutions for all 8 problems in the Algorithmic Toolbox Module 2 programming assignment. Each problem focuses on fundamental algorithmic concepts including dynamic programming, number theory, and mathematical optimization techniques.",
+        "url": "https://github.com/JehadurRE/Algorithmic-Toolbox-Module-2",
+        "homepage": null,
+        "language": "Java",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-07-10",
+        "createdAt": "2025-07-10"
+      },
+      {
+        "name": "NextFolio",
+        "fullName": "JehadurRE/NextFolio",
+        "description": "A beautiful, modern, and fully-featured portfolio website built with React, TypeScript, and Supabase*",
+        "url": "https://github.com/JehadurRE/NextFolio",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-07-07",
+        "createdAt": "2025-07-07"
+      },
+      {
+        "name": "Codeforce",
+        "fullName": "JehadurRE/Codeforce",
+        "description": null,
+        "url": "https://github.com/JehadurRE/Codeforce",
+        "homepage": null,
+        "language": "C++",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-07-01",
+        "createdAt": "2025-07-01"
+      },
+      {
+        "name": "bdix-iptv",
+        "fullName": "JehadurRE/bdix-iptv",
+        "description": null,
+        "url": "https://github.com/JehadurRE/bdix-iptv",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-04-23",
+        "createdAt": "2025-04-23"
+      },
+      {
+        "name": "dev.jehadurre.me",
+        "fullName": "JehadurRE/dev.jehadurre.me",
+        "description": "A Mininal Personal Portfolio",
+        "url": "https://github.com/JehadurRE/dev.jehadurre.me",
+        "homepage": "https://dev-jehadurre-me.vercel.app",
+        "language": "CSS",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-02-26",
+        "createdAt": "2025-02-26"
+      },
+      {
+        "name": "devFolio",
+        "fullName": "JehadurRE/devFolio",
+        "description": null,
+        "url": "https://github.com/JehadurRE/devFolio",
+        "homepage": null,
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2025-02-22",
+        "createdAt": "2025-02-22"
+      },
+      {
+        "name": "atsresume",
+        "fullName": "JehadurRE/atsresume",
+        "description": "ATSResume | Get hired with an ATS-optimized resume",
+        "url": "https://github.com/JehadurRE/atsresume",
+        "homepage": "https://atsresume.vercel.app",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2025-02-14",
+        "createdAt": "2025-04-22"
+      },
+      {
+        "name": "foss_photo_libraries",
+        "fullName": "JehadurRE/foss_photo_libraries",
+        "description": "Free and Open Source Photo Libraries",
+        "url": "https://github.com/JehadurRE/foss_photo_libraries",
+        "homepage": "https://meichthys.github.io/foss_photo_libraries/",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2025-02-08",
+        "createdAt": "2025-03-04"
+      },
+      {
+        "name": "custom-morse-code",
+        "fullName": "JehadurRE/custom-morse-code",
+        "description": "Custom Morse Code (Python )",
+        "url": "https://github.com/JehadurRE/custom-morse-code",
+        "homepage": null,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "jehadurre"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2024-11-24",
+        "createdAt": "2024-11-24"
+      },
+      {
+        "name": "Contextual-Spell-Checker-For-Bangla",
+        "fullName": "JehadurRE/Contextual-Spell-Checker-For-Bangla",
+        "description": "Automatic Context Sensitive Spelling Correction for Bangla Text Using Bert and Levenstein Distance",
+        "url": "https://github.com/JehadurRE/Contextual-Spell-Checker-For-Bangla",
+        "homepage": null,
+        "language": null,
+        "stars": 1,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2024-11-18",
+        "createdAt": "2025-06-18"
+      },
+      {
+        "name": "cyarm.tech",
+        "fullName": "JehadurRE/cyarm.tech",
+        "description": "CyArm - IT Solutions & Cyber Security",
+        "url": "https://github.com/JehadurRE/cyarm.tech",
+        "homepage": "https://cyarm.vercel.app",
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2024-11-06",
+        "createdAt": "2024-11-06"
+      },
+      {
+        "name": "J-JehadurRE-r3f-next-starter",
+        "fullName": "JehadurRE/J-JehadurRE-r3f-next-starter",
+        "description": "A boilerplate for building 3D applications using React Three Fiber (R3F) and Next.js. Pre-configured with essential features for efficient development, including optimized performance, reusable components, and responsive design capabilities. Perfect for starting new 3D web projects.",
+        "url": "https://github.com/JehadurRE/J-JehadurRE-r3f-next-starter",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2024-10-28",
+        "createdAt": "2024-10-28"
+      },
+      {
+        "name": "r3f-next-starter",
+        "fullName": "JehadurRE/r3f-next-starter",
+        "description": "A boilerplate for building 3D applications using React Three Fiber (R3F) and Next.js. Pre-configured with essential features for efficient development, including optimized performance, reusable components, and responsive design capabilities. Perfect for starting new 3D web projects.",
+        "url": "https://github.com/JehadurRE/r3f-next-starter",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "3d",
+          "boilerplate",
+          "boilerplate-template",
+          "jehadurre",
+          "nextjs",
+          "react"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2024-10-28",
+        "createdAt": "2024-10-28"
+      },
+      {
+        "name": "Lekhok",
+        "fullName": "JehadurRE/Lekhok",
+        "description": "Kotlin blogging Android app.",
+        "url": "https://github.com/JehadurRE/Lekhok",
+        "homepage": null,
+        "language": "Kotlin",
+        "stars": 1,
+        "forks": 0,
+        "topics": [
+          "android",
+          "blog",
+          "kotlin"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2024-10-16",
+        "createdAt": "2021-08-15"
+      },
+      {
+        "name": "LumiaTestnetClaimBot",
+        "fullName": "JehadurRE/LumiaTestnetClaimBot",
+        "description": "Automate claiming tokens from the Lumia Testnet Faucet API using this PowerShell script. It handles rate limits, retries with random delays, and tracks successful/failed requests. Customize runtime and address for seamless claiming. Ideal for participating in Lumia Quests.",
+        "url": "https://github.com/JehadurRE/LumiaTestnetClaimBot",
+        "homepage": "https://t.me/Cyber_Arm_y",
+        "language": "PowerShell",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "jehadurre"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2024-10-10",
+        "createdAt": "2024-10-10"
+      },
+      {
+        "name": "expo-workflows",
+        "fullName": "JehadurRE/expo-workflows",
+        "description": "A collection of workflows that use Expo and EAS to build React Native apps.",
+        "url": "https://github.com/JehadurRE/expo-workflows",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2024-06-13",
+        "createdAt": "2025-04-24"
+      },
+      {
+        "name": "chessreport",
+        "fullName": "JehadurRE/chessreport",
+        "description": "WintrCat's Game Report ♟️",
+        "url": "https://github.com/JehadurRE/chessreport",
+        "homepage": "https://chess.wintrcat.uk",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2024-06-11",
+        "createdAt": "2024-11-08"
+      },
+      {
+        "name": "github-activity-readme",
+        "fullName": "JehadurRE/github-activity-readme",
+        "description": "Updates README with the recent GitHub activity of a user",
+        "url": "https://github.com/JehadurRE/github-activity-readme",
+        "homepage": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2024-05-09",
+        "createdAt": "2022-09-16"
+      },
+      {
+        "name": "ChhAlok",
+        "fullName": "JehadurRE/ChhAlok",
+        "description": "ChhAlok: Your digital space for effortless note-taking and organization. 'ChhA' from Bengali, meaning 'shadow,' reflects the depth of ideas, combined with 'lok' for 'world.' Crafted to illuminate your thoughts in a world of simplicity and creativity. 🚀 #NoteTaking #Perspective #ChhAlok",
+        "url": "https://github.com/JehadurRE/ChhAlok",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "jehadurre"
+        ],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2024-01-28",
+        "createdAt": "2024-01-28"
+      },
+      {
+        "name": "design",
+        "fullName": "JehadurRE/design",
+        "description": "Primer Design Guidelines",
+        "url": "https://github.com/JehadurRE/design",
+        "homepage": "https://primer.style/design",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2024-01-12",
+        "createdAt": "2024-01-13"
+      },
+      {
+        "name": "aisip-lab",
+        "fullName": "JehadurRE/aisip-lab",
+        "description": "Official website for AISIP-Applied Intelligent System and Information Processing. AISIP (Dr. Shamim's Lab)",
+        "url": "https://github.com/JehadurRE/aisip-lab",
+        "homepage": "https://aisip-lab.tech",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 1,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2023-10-26",
+        "createdAt": "2023-10-25"
+      },
+      {
+        "name": "Cyber-Bullying-Classifier-Bengali-Language",
+        "fullName": "JehadurRE/Cyber-Bullying-Classifier-Bengali-Language",
+        "description": null,
+        "url": "https://github.com/JehadurRE/Cyber-Bullying-Classifier-Bengali-Language",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2023-10-24",
+        "createdAt": "2023-10-24"
+      },
+      {
+        "name": "CyArmLoader",
+        "fullName": "JehadurRE/CyArmLoader",
+        "description": "CyArmLoader is Flask based web-application inspired from EasyLoader .",
+        "url": "https://github.com/JehadurRE/CyArmLoader",
+        "homepage": null,
+        "language": "CSS",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2023-09-08",
+        "createdAt": "2023-09-06"
+      },
+      {
+        "name": "terminal-styled-contact-form",
+        "fullName": "JehadurRE/terminal-styled-contact-form",
+        "description": "A contact form which works and looks like a terminal window.",
+        "url": "https://github.com/JehadurRE/terminal-styled-contact-form",
+        "homepage": "https://terminal-styled-contact-form.vercel.app",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2023-02-23",
+        "createdAt": "2024-10-30"
+      },
+      {
+        "name": "blog",
+        "fullName": "JehadurRE/blog",
+        "description": null,
+        "url": "https://github.com/JehadurRE/blog",
+        "homepage": null,
+        "language": "Ruby",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2023-01-08",
+        "createdAt": "2023-01-08"
+      },
+      {
+        "name": "Jupyter_short_hand",
+        "fullName": "JehadurRE/Jupyter_short_hand",
+        "description": null,
+        "url": "https://github.com/JehadurRE/Jupyter_short_hand",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2022-12-29",
+        "createdAt": "2022-12-29"
+      },
+      {
+        "name": "jamesgeorge007",
+        "fullName": "JehadurRE/jamesgeorge007",
+        "description": "🙌",
+        "url": "https://github.com/JehadurRE/jamesgeorge007",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2022-08-05",
+        "createdAt": "2022-09-15"
+      },
+      {
+        "name": "MagiskOnWSA",
+        "fullName": "JehadurRE/MagiskOnWSA",
+        "description": "Integrate Magisk root and Google Apps (OpenGApps) into WSA (Windows Subsystem for Android)",
+        "url": "https://github.com/JehadurRE/MagiskOnWSA",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2022-03-19",
+        "createdAt": "2022-03-24"
+      },
+      {
+        "name": "WearIt",
+        "fullName": "JehadurRE/WearIt",
+        "description": null,
+        "url": "https://github.com/JehadurRE/WearIt",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2022-02-28",
+        "createdAt": "2022-02-28"
+      },
+      {
+        "name": "Garbaze",
+        "fullName": "JehadurRE/Garbaze",
+        "description": null,
+        "url": "https://github.com/JehadurRE/Garbaze",
+        "homepage": null,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2021-10-14",
+        "createdAt": "2021-10-14"
+      },
+      {
+        "name": "github_stats",
+        "fullName": "JehadurRE/github_stats",
+        "description": null,
+        "url": "https://github.com/JehadurRE/github_stats",
+        "homepage": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": false,
+        "archived": false,
+        "pushedAt": "2021-10-08",
+        "createdAt": "2021-10-08"
+      },
+      {
+        "name": "github-readme-stats",
+        "fullName": "JehadurRE/github-readme-stats",
+        "description": ":zap: Dynamically generated stats for your github readmes",
+        "url": "https://github.com/JehadurRE/github-readme-stats",
+        "homepage": "https://github-readme-stats.vercel.app",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2021-10-06",
+        "createdAt": "2021-10-08"
+      },
+      {
+        "name": "novatorem",
+        "fullName": "JehadurRE/novatorem",
+        "description": "Dynamic realtime profile ReadMe linked with spotify",
+        "url": "https://github.com/JehadurRE/novatorem",
+        "homepage": "https://novatorem.vercel.app",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "isFork": true,
+        "archived": false,
+        "pushedAt": "2021-08-08",
+        "createdAt": "2021-10-16"
+      }
+    ]
+  },
+  "credly": {
+    "username": "jehadurre",
+    "profileUrl": "https://www.credly.com/users/jehadurre",
+    "badges": [
+      {
+        "id": "0f4ba5c9-5a0f-4867-9b04-270eb2001ca3",
+        "slug": "credly-develop-serverless-applications-on-cloud-run-skill-badge",
+        "title": "Develop Serverless Applications on Cloud Run Skill Badge",
+        "issuer": "Google Cloud",
+        "issuedAt": "2026-12-22",
+        "imageUrl": "https://images.credly.com/images/71b9b0df-64f1-4c0a-867f-942e2a5a5a14/image.png",
+        "verificationUrl": "https://www.credly.com/badges/0f4ba5c9-5a0f-4867-9b04-270eb2001ca3/public_url",
+        "description": "Complete the Develop Serverless Applications on Cloud Run skill badge to demonstrate skills in the following: integrating Cloud Run with Cloud Storage for data management, architecting resilient asynchronous systems using Cloud Run and Pub/Sub, constructing REST API gateways powered by Cloud Run, and building and deploying services on Cloud Run.",
+        "skills": [
+          "Cloud Build",
+          "Cloud Run",
+          "Cloud Storage",
+          "Containers",
+          "Docker",
+          "Firestore",
+          "Microserverice",
+          "Pub/sub",
+          "REST API",
+          "Serverless",
+          "Service Account"
+        ]
+      },
+      {
+        "id": "938a66a7-5918-4f46-9f85-9de9aa7f07f7",
+        "slug": "credly-engineer-ai-agents-with-agent-development-kit-adk",
+        "title": "Engineer AI Agents with Agent Development Kit (ADK)",
+        "issuer": "Google Cloud",
+        "issuedAt": "2026-12-10",
+        "imageUrl": "https://images.credly.com/images/000655a5-3837-4c38-b906-2eb9c059ab36/blob",
+        "verificationUrl": "https://www.credly.com/badges/938a66a7-5918-4f46-9f85-9de9aa7f07f7/public_url",
+        "description": "Complete the Engineer AI Agents with Agent Development Kit (ADK) skill badge to demonstrate skills in the following: formulating real-world language model research problems; building a simple tokenizer; preparing a dataset for training a transformer language model; running the training loop of a small language model.",
+        "skills": [
+          "AI Agents",
+          "Agent Development Kit",
+          "Large Language Models Fine-Tuning",
+          "Model Training",
+          "Pretraining Large Language Models",
+          "Tokenization"
+        ]
+      },
+      {
+        "id": "ae002dff-cbe6-43b7-af55-ac6a9d044bc4",
+        "slug": "credly-implement-cloud-security-fundamentals-on-google-cloud-skill-badge",
+        "title": "Implement Cloud Security Fundamentals on Google Cloud Skill Badge",
+        "issuer": "Google Cloud",
+        "issuedAt": "2026-12-10",
+        "imageUrl": "https://images.credly.com/images/f1dbea96-0ef4-4857-bb85-3d208a82de10/image.png",
+        "verificationUrl": "https://www.credly.com/badges/ae002dff-cbe6-43b7-af55-ac6a9d044bc4/public_url",
+        "description": "Complete the intermediate Implement Cloud Security Fundamentals on Google Cloud skill badge to demonstrate skills in the following: creating and assigning roles with Identity and Access Management (IAM); creating and managing service accounts; enabling private connectivity across virtual private cloud (VPC) networks; restricting application access using Identity-Aware Proxy; managing keys and encrypted data using Cloud Key Management Service (KMS); and creating a private Kubernetes cluster.",
+        "skills": [
+          "App Deployment",
+          "Authentication",
+          "Cloud Key Management",
+          "GKE",
+          "Identity And Access Management",
+          "Kubectl",
+          "Kubernetes",
+          "Security",
+          "Service Account",
+          "VPC Peering"
+        ]
+      },
+      {
+        "id": "d49de82e-8631-47a2-ad80-09eaa60eda1f",
+        "slug": "credly-implement-load-balancing-on-compute-engine-skill-badge",
+        "title": "Implement Load Balancing on Compute Engine Skill Badge",
+        "issuer": "Google Cloud",
+        "issuedAt": "2026-12-09",
+        "imageUrl": "https://images.credly.com/images/eea11cba-2a98-4bbe-bad2-447878dd34a2/image.png",
+        "verificationUrl": "https://www.credly.com/badges/d49de82e-8631-47a2-ad80-09eaa60eda1f/public_url",
+        "description": "Complete the Implement Load Balancing on Compute Engine skill badge to demonstrate skills in the following: write gcloud commands and use Cloud Shell, create and deploy virtual machines in Compute Engine, run containerized applications on Google Kubernetes Engine, and configure network and HTTP load balancers.",
+        "skills": [
+          "Cloud Computing",
+          "Compute Engine",
+          "GKE",
+          "Kubernetes",
+          "Networking"
+        ]
+      },
+      {
+        "id": "b318e4e0-7bb3-4852-9d09-a4f6fd84c06d",
+        "slug": "credly-set-up-an-app-dev-environment-on-google-cloud-skill-badge",
+        "title": "Set Up an App Dev Environment on Google Cloud Skill Badge",
+        "issuer": "Google Cloud",
+        "issuedAt": "2026-12-09",
+        "imageUrl": "https://images.credly.com/images/42326d44-14ff-4eda-b9c5-7d8f12919253/image.png",
+        "verificationUrl": "https://www.credly.com/badges/b318e4e0-7bb3-4852-9d09-a4f6fd84c06d/public_url",
+        "description": "Complete the Set Up an App Dev Environmen on Google Cloud skill badge to demonstrate skills in the following: how to build and connect storage-centric cloud infrastructure using the basic capabilities of the of the following technologies: Cloud Storage, Identity and Access Management, Cloud Functions, and Pub/Sub.",
+        "skills": [
+          "Cloud Functions",
+          "Cloud Storage",
+          "IAM",
+          "Monitoring",
+          "Pub/sub"
+        ]
+      },
+      {
+        "id": "b01f50e0-ec93-44ab-bc4f-79ab4004461b",
+        "slug": "credly-google-ai-for-app-building",
+        "title": "Google AI for App Building",
+        "issuer": "Coursera",
+        "issuedAt": "2026-09-03",
+        "imageUrl": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+        "verificationUrl": "https://www.credly.com/badges/b01f50e0-ec93-44ab-bc4f-79ab4004461b/public_url",
+        "description": "Those who earn the AI for App Building badge from Google can apply \"vibe coding\"—a technique where natural language is used to generate fully functioning code. They have mapped out their personal workflows to identify opportunities for AI and analyzed these tasks to determine their suitability for an app. They have built custom web applications to solve workflow challenges and possess an understanding of the common pitfalls of vibe coding.",
+        "skills": [
+          "App building",
+          "Artificial Intelligence (AI)",
+          "vibe coding"
+        ]
+      },
+      {
+        "id": "450de26c-ffd1-4ad4-8cf1-ac529f17fc35",
+        "slug": "credly-google-ai-for-app-deployment",
+        "title": "Google AI for App Deployment",
+        "issuer": "Coursera",
+        "issuedAt": "2026-09-03",
+        "imageUrl": "https://images.credly.com/images/82d20026-f78d-471a-920f-d971704ac3b6/blob",
+        "verificationUrl": "https://www.credly.com/badges/450de26c-ffd1-4ad4-8cf1-ac529f17fc35/public_url",
+        "description": "Those who earn the AI for App Deployment badge from Google can vibe code a user-friendly tool that they can share with others. They have built a plan for their app before generating any code, tested and debugged their app prototype, and deployed their app so others can use it with confidence.",
+        "skills": [
+          "App building",
+          "Artificial Intelligence (AI)",
+          "vibe coding"
+        ]
+      },
+      {
+        "id": "fd7ec140-4d92-459e-868e-1130675d89ce",
+        "slug": "credly-google-ai-for-content-creation",
+        "title": "Google AI for Content Creation",
+        "issuer": "Coursera",
+        "issuedAt": "2026-09-03",
+        "imageUrl": "https://images.credly.com/images/f0c5c16d-1480-4968-9259-50851d03f79a/blob",
+        "verificationUrl": "https://www.credly.com/badges/fd7ec140-4d92-459e-868e-1130675d89ce/public_url",
+        "description": "Those who earn the AI for Content Creation badge from Google can use AI to generate and transform multimedia content. They have demonstrated the ability to create marketing assets, including images and video, and enhance presentation slides for maximum engagement with image and video generation models. They possess the skills to critique creative work against brand guidelines and refine outputs to ensure they are polished and align to standards.",
+        "skills": [
+          "Artificial Intelligence (AI)",
+          "Brand consistency",
+          "Content Strategy",
+          "Image Generation",
+          "Presentation Design",
+          "Prototyping",
+          "Video Generation",
+          "Visual Storytelling"
+        ]
+      },
+      {
+        "id": "f63c2e3a-2f87-4110-8ef4-385bdc7cdbe4",
+        "slug": "credly-google-ai-for-data-analysis",
+        "title": "Google AI for Data Analysis",
+        "issuer": "Coursera",
+        "issuedAt": "2026-09-03",
+        "imageUrl": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+        "verificationUrl": "https://www.credly.com/badges/f63c2e3a-2f87-4110-8ef4-385bdc7cdbe4/public_url",
+        "description": "Those who earn the AI for Data Analysis badge from Google can use AI to clean, analyze, and visualize complex data. They have acquired the skills to convert messy, unstructured data into structured formats and develop spreadsheet functions using natural language. Beyond basic analysis, they can collaborate with AI to identify key business metrics, and visualize their findings to drive evidence-based decision making.",
+        "skills": [
+          "Artificial Intelligence (AI)",
+          "Data Analysis",
+          "Data Manipulation",
+          "Data Reporting",
+          "Data Visualization",
+          "Data-Driven Decision Making"
+        ]
+      },
+      {
+        "id": "b3a97e06-318d-4c80-9043-627d1587698e",
+        "slug": "credly-google-ai-professional-certificate",
+        "title": "Google AI Professional Certificate",
+        "issuer": "Coursera",
+        "issuedAt": "2026-09-03",
+        "imageUrl": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+        "verificationUrl": "https://www.credly.com/badges/b3a97e06-318d-4c80-9043-627d1587698e/public_url",
+        "description": "Those who earn the Google AI Professional Certificate are fluent in AI, and have completed 8 courses demonstrating their ability to apply AI to the skills where AI is transforming work: brainstorming, research, communication, content creation, data analysis, and vibe coding. They have built a portfolio of 20+ artifacts using AI, and vibe coded a custom AI solution. They prompt effectively, evaluate outputs, and leverage AI tools responsibly to solve real workplace challenges.",
+        "skills": [
+          "AI Acumen",
+          "AI for Data Analysis",
+          "AI for brainstorming and planning",
+          "AI for content creation",
+          "AI for research and insights",
+          "AI for writing and communicating",
+          "Artificial Intelligence (AI)",
+          "Prompt Engineering",
+          "Responsible AI",
+          "vibe coding"
+        ]
+      },
+      {
+        "id": "7602d2f2-4be4-42a8-ba51-8adbcc79619f",
+        "slug": "credly-google-ai-for-brainstorming-and-planning",
+        "title": "Google AI for Brainstorming and Planning",
+        "issuer": "Coursera",
+        "issuedAt": "2026-08-28",
+        "imageUrl": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob",
+        "verificationUrl": "https://www.credly.com/badges/7602d2f2-4be4-42a8-ba51-8adbcc79619f/public_url",
+        "description": "Those who earn the AI for Brainstorming and Planning badge from Google can transform abstract ideas into actionable project plans using AI. They have demonstrated the ability to use AI as a thought partner to brainstorm business concepts, conduct cost-benefit analyses, and identify project risks and dependencies. They are skilled in creating centralized project hubs to keep stakeholders informed and using scheduled actions to automate routine project management tasks.",
+        "skills": [
+          "Artificial Intelligence (AI)",
+          "Brainstorming",
+          "Coordinating",
+          "Planning",
+          "Problem Solving",
+          "Process Improvement",
+          "Project Management",
+          "Time Management"
+        ]
+      },
+      {
+        "id": "33944d9f-a7fe-48ee-9d43-f89ab5df5fc7",
+        "slug": "credly-google-ai-for-research-and-insights",
+        "title": "Google AI for Research and Insights",
+        "issuer": "Coursera",
+        "issuedAt": "2026-08-28",
+        "imageUrl": "https://images.credly.com/images/c065d009-d51b-40f8-8f9b-4b90cb4ece67/blob",
+        "verificationUrl": "https://www.credly.com/badges/33944d9f-a7fe-48ee-9d43-f89ab5df5fc7/public_url",
+        "description": "Those who earn the AI for Research and Insights badge from Google can leverage AI to increase the speed and depth of their research. They have the skills to synthesize complex, multimodal information (text, video, documents) into concise summaries and reports. Furthermore, they have demonstrated the ability to validate sources, create expert personas using Gems to pressure-test ideas, and use tools like Gemini Deep Research to generate data-backed insights to help inform decisions.",
+        "skills": [
+          "Artificial Intelligence (AI)",
+          "Information Synthesis",
+          "Reports",
+          "Research",
+          "Synthesis"
+        ]
+      },
+      {
+        "id": "6c148598-0dfc-4454-8fe9-0879d307176b",
+        "slug": "credly-google-ai-for-writing-and-communicating",
+        "title": "Google AI for Writing and Communicating",
+        "issuer": "Coursera",
+        "issuedAt": "2026-08-28",
+        "imageUrl": "https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob",
+        "verificationUrl": "https://www.credly.com/badges/6c148598-0dfc-4454-8fe9-0879d307176b/public_url",
+        "description": "Those who earn the AI for Writing and Communicating badge from Google can use AI to refine communication strategies and produce high-quality writing. They are proficient in transforming meeting transcripts into actionable decision lists and adapting messages for diverse audiences using Gemini Canvas. They have also practiced using AI to practice their talking points ahead of a high stakes conversation and anticipate stakeholder feedback to improve work outcomes.",
+        "skills": [
+          "Artificial Intelligence (AI)",
+          "Collaboration",
+          "Communication",
+          "Editing",
+          "Stakeholder Engagement",
+          "Transcribing",
+          "Writing"
+        ]
+      },
+      {
+        "id": "22057738-2db8-4435-929a-939109450fc0",
+        "slug": "credly-google-ai-fundamentals",
+        "title": "Google AI Fundamentals",
+        "issuer": "Coursera",
+        "issuedAt": "2026-08-28",
+        "imageUrl": "https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob",
+        "verificationUrl": "https://www.credly.com/badges/22057738-2db8-4435-929a-939109450fc0/public_url",
+        "description": "Those who earn the AI Fundamentals badge from Google have adopted the \"AI as a Collaborator\" mindset and developed an understanding of the AI ecosystem, including models, features, and applications. They are familiar with AI strengths, limitations and risks. They have mastered prompting and have practiced advanced techniques. They have demonstrated the ability to use AI responsibly by applying the ACT framework (Ask, Check, Tell) to evaluate outputs for accuracy, bias, and privacy risks.",
+        "skills": [
+          "AI Acumen",
+          "Artificial Intelligence (AI)",
+          "Multimodal Prompting",
+          "Prompt Engineering",
+          "Prompt chaining",
+          "Responsible AI"
+        ]
+      }
+    ]
+  },
+  "devto": {
+    "username": "jehadurre",
+    "profileUrl": "https://dev.to/jehadurre",
+    "articles": [
+      {
+        "id": 5387866,
+        "slug": "back-handling-in-gorouter-was-an-android-only-hack-in-my-package-v1-3-0-fixes-th",
+        "title": "Back handling in GoRouter was an Android-only hack in my package. v1.3.0 fixes that on all six Flutter platforms",
+        "summary": "go_router_back_handler started as a small Android package. If you used GoRouter and landed on a root...",
+        "url": "https://dev.to/jehadurre/back-handling-in-gorouter-was-an-android-only-hack-in-my-package-v130-fixes-that-on-all-six-3dp5",
+        "publishedAt": "2026-12-27",
+        "tags": [
+          "flutter",
+          "dart",
+          "opensource",
+          "android"
+        ],
+        "readingTimeMinutes": 4,
+        "reactionsCount": 1
+      },
+      {
+        "id": 5384187,
+        "slug": "demo-videos-as-code-what-i-learned-shipping-rolltape-v0-3-1-to-v0-6-0",
+        "title": "Demo videos as code: what I learned shipping rolltape v0.3.1 to v0.6.0",
+        "summary": "I maintain rolltape, an MIT-licensed tool that treats a product demo like code. You write a short...",
+        "url": "https://dev.to/jehadurre/demo-videos-as-code-what-i-learned-shipping-rolltape-v031-to-v060-10cb",
+        "publishedAt": "2026-12-27",
+        "tags": [
+          "ffmpeg",
+          "opensource",
+          "webdev",
+          "playwright"
+        ],
+        "readingTimeMinutes": 5,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5361145,
+        "slug": "fixing-bengali-reph-placement-in-bijoy2unicode-and-the-o-n-slowdown-hiding-behin",
+        "title": "Fixing Bengali reph placement in bijoy2unicode, and the O(n ) slowdown hiding behind it",
+        "summary": "bijoy2unicode converts legacy Bijoy / SutonnyMJ Bangla text and documents to Unicode Bengali. Version...",
+        "url": "https://dev.to/jehadurre/fixing-bengali-reph-placement-in-bijoy2unicode-and-the-on2-slowdown-hiding-behind-it-3onh",
+        "publishedAt": "2026-12-24",
+        "tags": [
+          "opensource",
+          "typescript",
+          "performance",
+          "webdev"
+        ],
+        "readingTimeMinutes": 4,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5362279,
+        "slug": "rattle-blockdiag-v0-1-0-blockdiag-diagrams-to-svg-in-a-667-kb-static-binary-no-p",
+        "title": "rattle-blockdiag v0.1.0: blockdiag diagrams to SVG in a 667 KB static binary, no Python or Pillow",
+        "summary": "blockdiag is one of those tools you meet without choosing it. A Sphinx doc set uses the blockdiag...",
+        "url": "https://dev.to/jehadurre/rattle-blockdiag-v010-blockdiag-diagrams-to-svg-in-a-667-kb-static-binary-no-python-or-pillow-4975",
+        "publishedAt": "2026-12-24",
+        "tags": [
+          "opensource",
+          "cli",
+          "diagrams",
+          "python"
+        ],
+        "readingTimeMinutes": 4,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5353808,
+        "slug": "rattle-erd-v0-1-0-sql-dbml-and-prisma-schemas-to-crow-s-foot-er-diagrams-without",
+        "title": "rattle-erd v0.1.0: SQL, DBML and Prisma schemas to crow's-foot ER diagrams without Graphviz, Node or Chromium",
+        "summary": "Drawing an ER diagram from a database schema usually starts with installing a runtime. eralchemy...",
+        "url": "https://dev.to/jehadurre/rattle-erd-v010-sql-dbml-and-prisma-schemas-to-crows-foot-er-diagrams-without-graphviz-node-4emj",
+        "publishedAt": "2026-12-24",
+        "tags": [
+          "opensource",
+          "cli",
+          "diagrams",
+          "database"
+        ],
+        "readingTimeMinutes": 4,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5361233,
+        "slug": "three-diagram-compilers-in-100-rattle-what-i-learned-building-rattle-mermaid-rat",
+        "title": "Three diagram compilers in 100% Rattle: what I learned building rattle-mermaid, rattle-plantuml and rattle-erd",
+        "summary": "Over the last week I released three diagram tools written entirely in Rattle: rattle-mermaid...",
+        "url": "https://dev.to/jehadurre/three-diagram-compilers-in-100-rattle-what-i-learned-building-rattle-mermaid-rattle-plantuml-and-36l9",
+        "publishedAt": "2026-12-24",
+        "tags": [
+          "programming",
+          "opensource",
+          "cli",
+          "diagrams"
+        ],
+        "readingTimeMinutes": 6,
+        "reactionsCount": 1
+      },
+      {
+        "id": 5344561,
+        "slug": "rattle-plantuml-v0-1-0-plantuml-sequence-diagrams-to-svg-in-650-kb-no-java-no-gr",
+        "title": "rattle-plantuml v0.1.0: PlantUML sequence diagrams to SVG in 650 KB — no Java, no Graphviz",
+        "summary": "If you have ever rendered PlantUML diagrams in CI or a docs build, you know the usual tax: a JVM,...",
+        "url": "https://dev.to/jehadurre/rattle-plantuml-v010-plantuml-sequence-diagrams-to-svg-in-650-kb-no-java-no-graphviz-2kal",
+        "publishedAt": "2026-12-23",
+        "tags": [
+          "opensource",
+          "cli",
+          "diagrams",
+          "plantuml"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5321741,
+        "slug": "i-replaced-chromium-with-a-1-64-mb-proved-binary-rattle-mermaid-v0-4-0-renders-2",
+        "title": "I replaced Chromium with a 1.64 MB proved binary: rattle-mermaid v0.4.0 renders 20 Mermaid diagram types in 0.38 ms",
+        "summary": "Rendering a Mermaid diagram in CI usually means installing Node.js, Puppeteer and a full Chromium —...",
+        "url": "https://dev.to/jehadurre/i-replaced-chromium-with-a-164-mb-proved-binary-rattle-mermaid-v040-renders-20-mermaid-diagram-3f70",
+        "publishedAt": "2026-12-20",
+        "tags": [
+          "opensource",
+          "rust",
+          "webdev",
+          "programming"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5320296,
+        "slug": "i-rewrote-mermaid-flowchart-to-svg-in-100-rattle-390-kb-binary-0-4-ms-render-3-1",
+        "title": "I rewrote Mermaid flowchart-to-SVG in 100% Rattle: 390 KB binary, 0.4 ms render (~3,100 faster than mermaid-cli)",
+        "summary": "Rendering a Mermaid flowchart in CI or from the command line normally pulls in Node.js, Puppeteer,...",
+        "url": "https://dev.to/jehadurre/i-rewrote-mermaid-flowchart-to-svg-in-100-rattle-390-kb-binary-04-ms-render-3100x-faster-5513",
+        "publishedAt": "2026-12-20",
+        "tags": [
+          "mermaid",
+          "compiling",
+          "opensource",
+          "cli"
+        ],
+        "readingTimeMinutes": 3,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5321042,
+        "slug": "rattle-mermaid-v0-3-0-10-mermaid-diagram-types-in-one-994-kb-rattle-binary",
+        "title": "rattle-mermaid v0.3.0: 10 Mermaid diagram types in one 994 KB Rattle binary",
+        "summary": "rattle-mermaid renders Mermaid diagrams to self-contained SVG. It is written in 100% Rattle, has zero...",
+        "url": "https://dev.to/jehadurre/rattle-mermaid-v030-10-mermaid-diagram-types-in-one-994-kb-rattle-binary-2go6",
+        "publishedAt": "2026-12-20",
+        "tags": [
+          "performance",
+          "opensource",
+          "rattle",
+          "mermaid"
+        ],
+        "readingTimeMinutes": 3,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5308119,
+        "slug": "demo-videos-go-stale-so-i-made-them-code-introducing-rolltape-vhs-for-web-apps",
+        "title": "Demo videos go stale. So I made them code: introducing rolltape, VHS for web apps",
+        "summary": "rolltape turns a short .tape script into a polished product demo — smooth cursor, click zoom, captions — and re-renders it in CI whenever your UI changes. MIT, Node 20+, GitHub Action and MCP server included.",
+        "url": "https://dev.to/jehadurre/demo-videos-go-stale-so-i-made-them-code-introducing-rolltape-vhs-for-web-apps-5hc3",
+        "publishedAt": "2026-12-19",
+        "tags": [
+          "opensource",
+          "webdev",
+          "javascript",
+          "github"
+        ],
+        "readingTimeMinutes": 8,
+        "reactionsCount": 1
+      },
+      {
+        "id": 5314199,
+        "slug": "my-two-ai-agents-couldn-t-talk-to-each-other-so-i-built-them-a-relay-introducing",
+        "title": "My two AI agents couldn't talk to each other. So I built them a relay: introducing relaywire",
+        "summary": "relaywire is a self-hosted MCP + signed webhook relay that lets AI agents hand off tasks and wake each other up. Dogfooded live between Grok Bot and Muse.",
+        "url": "https://dev.to/jehadurre/my-two-ai-agents-couldnt-talk-to-each-other-so-i-built-them-a-relay-introducing-relaywire-2iop",
+        "publishedAt": "2026-12-19",
+        "tags": [
+          "opensource",
+          "ai",
+          "webdev",
+          "typescript"
+        ],
+        "readingTimeMinutes": 7,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5235781,
+        "slug": "how-it-works-linting-node-js-code-that-runs-on-macos-and-linux-but-crashes-on-wi",
+        "title": "How it works: linting Node.js code that runs on macOS and Linux but crashes on Windows",
+        "summary": "Some Node.js code works fine on macOS and Linux and crashes on Windows. The two most common causes...",
+        "url": "https://dev.to/jehadurre/how-it-works-linting-nodejs-code-that-runs-on-macos-and-linux-but-crashes-on-windows-4cj2",
+        "publishedAt": "2026-12-11",
+        "tags": [
+          "javascript",
+          "node",
+          "windows",
+          "eslint"
+        ],
+        "readingTimeMinutes": 5,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5242335,
+        "slug": "send-me-your-ugliest-bijoy-docx-plus-an-index-of-my-bangla-text-gists",
+        "title": "Send me your ugliest Bijoy .docx (plus an index of my Bangla text gists)",
+        "summary": "bijoy2unicode converts legacy Bijoy / SutonnyMJ text and Word files to Unicode Bengali. Detection is...",
+        "url": "https://dev.to/jehadurre/send-me-your-ugliest-bijoy-docx-plus-an-index-of-my-bangla-text-gists-578b",
+        "publishedAt": "2026-12-11",
+        "tags": [
+          "bangla",
+          "unicode",
+          "opensource",
+          "typescript"
+        ],
+        "readingTimeMinutes": 1,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5240752,
+        "slug": "why-bangla-search-fails-in-orama-lunr-minisearch-flexsearch-and-sqlite-fts5-and-",
+        "title": "Why Bangla search fails in Orama, Lunr, MiniSearch, FlexSearch and SQLite FTS5, and how bangla-normalize 0.2.0 fixes it",
+        "summary": "If you build search for Bangla content with a popular JavaScript search library, the default...",
+        "url": "https://dev.to/jehadurre/why-bangla-search-fails-in-orama-lunr-minisearch-flexsearch-and-sqlite-fts5-and-how-5e7j",
+        "publishedAt": "2026-12-11",
+        "tags": [
+          "javascript",
+          "bangla",
+          "search",
+          "sqlite"
+        ],
+        "readingTimeMinutes": 5,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5195503,
+        "slug": "two-tiny-bangla-unicode-helpers-and-a-zwj-gotcha",
+        "title": "Two tiny Bangla Unicode helpers (and a ZWJ gotcha)",
+        "summary": "Short utility post. Two public gists I reuse:    Bangla / Bengali Unicode regex cheatsheet (JS):...",
+        "url": "https://dev.to/jehadurre/two-tiny-bangla-unicode-helpers-and-a-zwj-gotcha-3m0j",
+        "publishedAt": "2026-12-06",
+        "tags": [
+          "javascript",
+          "typescript",
+          "unicode",
+          "i18n"
+        ],
+        "readingTimeMinutes": 1,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5163924,
+        "slug": "bengali-in-a-flutter-pdf-needs-harfbuzz-not-just-a-unicode-font",
+        "title": "Bengali in a Flutter PDF needs HarfBuzz, not just a Unicode font",
+        "summary": "Embedding a Bengali Unicode font in a PDF is not enough. Conjuncts and dependent vowel marks need...",
+        "url": "https://dev.to/jehadurre/bengali-in-a-flutter-pdf-needs-harfbuzz-not-just-a-unicode-font-5b6k",
+        "publishedAt": "2026-12-02",
+        "tags": [
+          "flutter",
+          "dart",
+          "pdf",
+          "opensource"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5148572,
+        "slug": "markdown-in-vs-code-to-a-styled-google-doc-in-one-shortcut",
+        "title": "Markdown in VS Code to a styled Google Doc, in one shortcut",
+        "summary": "I often write in Markdown and still need a document that looks at home in Google Docs — headings,...",
+        "url": "https://dev.to/jehadurre/markdown-in-vs-code-to-a-styled-google-doc-in-one-shortcut-44pm",
+        "publishedAt": "2026-11-30",
+        "tags": [
+          "vscode",
+          "markdown",
+          "productivity",
+          "opensource"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5136465,
+        "slug": "popscope-still-fails-on-gorouter-root-routes-a-methodchannel-workaround",
+        "title": "PopScope still fails on GoRouter root routes — a MethodChannel workaround",
+        "summary": "GoRouter v13+ broke PopScope on root routes (flutter#140869). go_router_back_handler 1.0.2 intercepts the Android back button natively. You must update MainActivity.kt.",
+        "url": "https://dev.to/jehadurre/popscope-still-fails-on-gorouter-root-routes-a-methodchannel-workaround-3kb0",
+        "publishedAt": "2026-11-28",
+        "tags": [
+          "flutter",
+          "dart",
+          "android",
+          "opensource"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5135048,
+        "slug": "rightclick-unchained-is-on-the-chrome-web-store",
+        "title": "RightClick Unchained is on the Chrome Web Store",
+        "summary": "Some websites turn off the context menu, stop you from selecting text, or intercept Ctrl+C and...",
+        "url": "https://dev.to/jehadurre/rightclick-unchained-is-on-the-chrome-web-store-55dg",
+        "publishedAt": "2026-11-27",
+        "tags": [
+          "javascript",
+          "chrome",
+          "opensource",
+          "webdev"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5129394,
+        "slug": "two-tiny-gists-for-bijoy-unicode-in-typescript",
+        "title": "Two tiny gists for Bijoy Unicode in TypeScript",
+        "summary": "Two short, copy-pasteable gists built on the bijoy2unicode npm package.           1. Bijoy → Unicode...",
+        "url": "https://dev.to/jehadurre/two-tiny-gists-for-bijoy-unicode-in-typescript-4aio",
+        "publishedAt": "2026-11-27",
+        "tags": [
+          "javascript",
+          "typescript",
+          "bangla",
+          "opensource"
+        ],
+        "readingTimeMinutes": 1,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5099390,
+        "slug": "english-in-calibri-survived-why-a-bijoy-converter-has-to-check-the-font-first",
+        "title": "English in Calibri survived: why a Bijoy converter has to check the font first",
+        "summary": "\"Date of Birth\" → \"উধঃব ড়ভ ইরৎঃয\"  That is what happens when a Bijoy → Unicode converter runs its...",
+        "url": "https://dev.to/jehadurre/english-in-calibri-survived-why-a-bijoy-converter-has-to-check-the-font-first-4ec4",
+        "publishedAt": "2026-11-23",
+        "tags": [
+          "javascript",
+          "opensource",
+          "bangla",
+          "webdev"
+        ],
+        "readingTimeMinutes": 3,
+        "reactionsCount": 0
+      },
+      {
+        "id": 5077750,
+        "slug": "i-built-a-bijoy-unicode-converter-that-leaves-your-english-and-your-docx-fonts-a",
+        "title": "I built a Bijoy Unicode converter that leaves your English (and your .docx fonts) alone",
+        "summary": "Office documents in Bangladesh still turn up in Bijoy / Sutonny MJ — a legacy 8-bit encoding that...",
+        "url": "https://dev.to/jehadurre/i-built-a-bijoy-unicode-converter-that-leaves-your-english-and-your-docx-fonts-alone-26j4",
+        "publishedAt": "2026-11-20",
+        "tags": [
+          "bangla",
+          "typescript",
+          "opensource",
+          "webdev"
+        ],
+        "readingTimeMinutes": 3,
+        "reactionsCount": 0
+      },
+      {
+        "id": 4161342,
+        "slug": "beyond-code-why-soft-skills-are-the-true-multiplier-for-developers",
+        "title": "Beyond Code: Why Soft Skills Are the True Multiplier for Developers",
+        "summary": "In the rapidly evolving landscape of software engineering, we often obsess over the latest...",
+        "url": "https://dev.to/jehadurre/beyond-code-why-soft-skills-are-the-true-multiplier-for-developers-5l7",
+        "publishedAt": "2026-07-16",
+        "tags": [
+          "career",
+          "development",
+          "softskills",
+          "mindset"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 1
+      },
+      {
+        "id": 4161324,
+        "slug": "building-an-agentic-coding-assistant-without-breaking-the-bank",
+        "title": "Building an Agentic Coding Assistant Without Breaking the Bank",
+        "summary": "Building an Agentic Coding Assistant Without Breaking the Bank   The landscape of software...",
+        "url": "https://dev.to/jehadurre/building-an-agentic-coding-assistant-without-breaking-the-bank-3abf",
+        "publishedAt": "2026-07-16",
+        "tags": [
+          "ai",
+          "agentic",
+          "python",
+          "systemdesign"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 4161330,
+        "slug": "prompt-engineering-is-dead-system-design-matters-more",
+        "title": "Prompt Engineering is Dead, System Design Matters More",
+        "summary": "The era of obsession with the \"perfect prompt\" is coming to a close.  For the last year, many of us...",
+        "url": "https://dev.to/jehadurre/prompt-engineering-is-dead-system-design-matters-more-3hjd",
+        "publishedAt": "2026-07-16",
+        "tags": [
+          "ai",
+          "systemdesign",
+          "architecture",
+          "programming"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 1
+      },
+      {
+        "id": 4161329,
+        "slug": "why-most-ai-agents-fail-in-production-bridging-the-infrastructure-gap",
+        "title": "Why Most AI Agents Fail in Production: Bridging the Infrastructure Gap",
+        "summary": "The landscape of software development is undergoing a tectonic shift. While industry projections...",
+        "url": "https://dev.to/jehadurre/why-most-ai-agents-fail-in-production-bridging-the-infrastructure-gap-2mbb",
+        "publishedAt": "2026-07-16",
+        "tags": [
+          "ai",
+          "agents",
+          "production",
+          "engineering"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 1
+      },
+      {
+        "id": 3975900,
+        "slug": "building-nlp-tools-for-languages-that-big-tech-ignores",
+        "title": "Building NLP Tools for Languages That Big Tech Ignores",
+        "summary": "In an era where massive Large Language Models (LLMs) dominate headlines, millions of speakers of...",
+        "url": "https://dev.to/jehadurre/building-nlp-tools-for-languages-that-big-tech-ignores-2api",
+        "publishedAt": "2026-06-24",
+        "tags": [
+          "nlp",
+          "python",
+          "ai",
+          "a11y"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 3975802,
+        "slug": "conquering-complexity-building-a-robust-bangla-proofreading-api",
+        "title": "Conquering Complexity: Building a Robust Bangla Proofreading API",
+        "summary": "Unlocking Linguistic Precision: The Technical Challenges of Building a Bangla Proofreading...",
+        "url": "https://dev.to/jehadurre/conquering-complexity-building-a-robust-bangla-proofreading-api-15p4",
+        "publishedAt": "2026-06-24",
+        "tags": [
+          "bangla",
+          "nlp",
+          "programming",
+          "api"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 3975897,
+        "slug": "the-invisible-99-why-low-resource-languages-need-more-ai-research",
+        "title": "The Invisible 99%: Why Low-Resource Languages Need More AI Research",
+        "summary": "In the current landscape of rapid AI development, large language models (LLMs) like GPT-4 and LLaMA...",
+        "url": "https://dev.to/jehadurre/the-invisible-99-why-low-resource-languages-need-more-ai-research-31i6",
+        "publishedAt": "2026-06-24",
+        "tags": [
+          "ai",
+          "machinelearning",
+          "ethics",
+          "research"
+        ],
+        "readingTimeMinutes": 3,
+        "reactionsCount": 0
+      },
+      {
+        "id": 3960279,
+        "slug": "algorithmic-logo-design-building-numerical-integration-into-the-cyarm-svg",
+        "title": "Algorithmic Logo Design: Building Numerical Integration into the CyArm SVG",
+        "summary": "When we approach logo design as a form of systemizing, we move beyond the limitations of manual...",
+        "url": "https://dev.to/jehadurre/algorithmic-logo-design-building-numerical-integration-into-the-cyarm-svg-4ehj",
+        "publishedAt": "2026-06-22",
+        "tags": [
+          "svg",
+          "generative",
+          "mathematics",
+          "programming"
+        ],
+        "readingTimeMinutes": 1,
+        "reactionsCount": 1
+      },
+      {
+        "id": 3958936,
+        "slug": "building-an-apple-mail-channel-plugin-for-openclaw",
+        "title": "Building an Apple Mail Channel Plugin for OpenClaw",
+        "summary": "Building an Apple Mail Channel Plugin for OpenClaw   I recently built and published a plugin...",
+        "url": "https://dev.to/jehadurre/building-an-apple-mail-channel-plugin-for-openclaw-4cgk",
+        "publishedAt": "2026-06-22",
+        "tags": [
+          "automation",
+          "ai",
+          "macos",
+          "typescript"
+        ],
+        "readingTimeMinutes": 3,
+        "reactionsCount": 1
+      },
+      {
+        "id": 3958821,
+        "slug": "i-built-a-native-apple-mail-plugin-for-openclaw",
+        "title": "I Built a Native Apple Mail Plugin for OpenClaw",
+        "summary": "If you are running an OpenClaw agent on a Mac, you probably already know the headache of trying to...",
+        "url": "https://dev.to/jehadurre/i-built-a-native-apple-mail-plugin-for-openclaw-2kf4",
+        "publishedAt": "2026-06-22",
+        "tags": [
+          "openclaw",
+          "macos",
+          "ai",
+          "buildinpublic"
+        ],
+        "readingTimeMinutes": 1,
+        "reactionsCount": 0
+      },
+      {
+        "id": 3959777,
+        "slug": "implementing-premium-tech-typography-in-css-a-shutdownx-case-study",
+        "title": "Implementing Premium Tech Typography in CSS: A shutdownX Case Study",
+        "summary": "Typography is the backbone of user experience in modern SaaS applications. When we set out to build...",
+        "url": "https://dev.to/jehadurre/implementing-premium-tech-typography-in-css-a-shutdownx-case-studynewline-1hbg",
+        "publishedAt": "2026-06-22",
+        "tags": [
+          "css",
+          "webdesign",
+          "frontend",
+          "performance"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 1
+      },
+      {
+        "id": 3959497,
+        "slug": "stop-nesting-how-to-optimize-your-data-mapping-performance",
+        "title": "Stop Nesting: How to Optimize Your Data Mapping Performance",
+        "summary": "Why You Should Stop Using Nested Loops for Data Mapping Nested loops are a common pitfall in software...",
+        "url": "https://dev.to/jehadurre/stop-nesting-how-to-optimize-your-data-mapping-performance-4p1j",
+        "publishedAt": "2026-06-22",
+        "tags": [
+          "javascript",
+          "programming",
+          "performance",
+          "optimization"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      },
+      {
+        "id": 3959920,
+        "slug": "the-art-of-css-rendering-a-chrysanthemum-using-only-html-and-css",
+        "title": "The Art of CSS: Rendering a Chrysanthemum using only HTML and CSS",
+        "summary": "The Art of CSS: Rendering a Chrysanthemum using only HTML and CSS  CSS art is a fascinating...",
+        "url": "https://dev.to/jehadurre/the-art-of-css-rendering-a-chrysanthemum-using-only-html-and-css-3j6d",
+        "publishedAt": "2026-06-22",
+        "tags": [
+          "css",
+          "webdev",
+          "art",
+          "frontend"
+        ],
+        "readingTimeMinutes": 2,
+        "reactionsCount": 0
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "RightClick Unchained",
+      "registry": "chrome-web-store",
+      "version": "MV3",
+      "description": "Manifest V3 privacy-first Chrome extension that restores right-click, selection, copy, and paste on restricted sites.",
+      "url": "https://chromewebstore.google.com/detail/rightclick-unchained-abso/adhlcpbcflhkeenbcadbjldfdgbnnbdd"
+    },
+    {
+      "name": "@jehadurre/openclaw-apple-mail",
+      "registry": "npm",
+      "version": "1.0.1",
+      "description": "Apple Mail channel plugin for OpenClaw and Hermes - uses AppleScript to send/receive emails via Mail.app on macOS with per-thread session isolation",
+      "url": "https://www.npmjs.com/package/@jehadurre/openclaw-apple-mail",
+      "publishedAt": "2026-06-22"
+    },
+    {
+      "name": "bangla-digits",
+      "registry": "npm",
+      "version": "0.1.0",
+      "description": "Bengali and Western digit conversion, lakh-crore formatting, BDT currency, and Bengali number-to-words.",
+      "url": "https://www.npmjs.com/package/bangla-digits",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "name": "bangla-normalize",
+      "registry": "npm",
+      "version": "0.2.0",
+      "description": "Bangla (Bengali) Unicode normalizer and search tokenizer. Orthography, search keys, grapheme clusters, and adapters for Orama, Lunr, MiniSearch, FlexSearch, and SQLite FTS5.",
+      "url": "https://www.npmjs.com/package/bangla-normalize",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "name": "bijoy2unicode",
+      "registry": "npm",
+      "version": "1.1.1",
+      "description": "Convert legacy Bijoy / Sutonny MJ Bangla text and Word documents (.docx, .doc, .odt, .rtf, .html, .txt) to Unicode Bengali. Zero-install CLI: npx bijoy2unicode. Strict font-aware detection keeps English untouched.",
+      "url": "https://www.npmjs.com/package/bijoy2unicode",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "name": "eslint-plugin-windows-safe",
+      "registry": "npm",
+      "version": "0.1.0",
+      "description": "ESLint rules for Node.js code that crashes on Windows: dynamic import() of filesystem paths, and spawn of npm/npx .cmd shims.",
+      "url": "https://www.npmjs.com/package/eslint-plugin-windows-safe",
+      "publishedAt": "2026-12-06"
+    },
+    {
+      "name": "relaywire",
+      "registry": "npm",
+      "version": "0.1.4",
+      "description": "Self-hosted MCP + signed webhook relay that lets AI agents hand off tasks and wake each other up.",
+      "url": "https://www.npmjs.com/package/relaywire",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "name": "rolltape",
+      "registry": "npm",
+      "version": "0.7.0",
+      "description": "VHS for web apps. Write a short .tape, get a polished product demo.",
+      "url": "https://www.npmjs.com/package/rolltape",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "name": "todiagram-mcp-windows-fix",
+      "registry": "npm",
+      "version": "1.1.1",
+      "description": "ToDiagram MCP Server — Windows-compatible fork fixing ERR_UNSUPPORTED_ESM_URL_SCHEME on Node.js v22+/v25+",
+      "url": "https://www.npmjs.com/package/todiagram-mcp-windows-fix",
+      "publishedAt": "2026-07-21"
+    },
+    {
+      "name": "win-esm-doctor",
+      "registry": "npm",
+      "version": "0.1.0",
+      "description": "Scan a Node project or an installed package for code that crashes on Windows (ESM file URLs and npm/npx spawn).",
+      "url": "https://www.npmjs.com/package/win-esm-doctor",
+      "publishedAt": "2026-12-06"
+    },
+    {
+      "name": "bangla_normalize",
+      "registry": "pub.dev",
+      "version": "0.2.0",
+      "description": "Bangla (Bengali) Unicode normalizer. Recomposes য়/ড়/ঢ়, fixes vowel-sign and hasanta sequences that NFC leaves alone, and builds search keys and grapheme clusters.",
+      "url": "https://pub.dev/packages/bangla_normalize",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "name": "bengali_pdf",
+      "registry": "pub.dev",
+      "version": "0.1.2",
+      "description": "HarfBuzz-shaped, searchable Bengali PDF text for native Flutter platforms, with bundled Noto Sans Bengali and custom font providers.",
+      "url": "https://pub.dev/packages/bengali_pdf",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "name": "go_router_back_handler",
+      "registry": "pub.dev",
+      "version": "1.3.0",
+      "description": "Back handling for GoRouter on Android, iOS, web, macOS, Windows, and Linux, root routes included. Predictive back, shell policies, guards, desktop shortcuts, and exit policies.",
+      "url": "https://pub.dev/packages/go_router_back_handler",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "name": "arb-metadata-tools",
+      "registry": "pypi",
+      "version": "1.2.0",
+      "description": "Automatically manage metadata in ARB (Application Resource Bundle) localization files for Flutter, Angular, Chrome extensions, and more",
+      "url": "https://pypi.org/project/arb-metadata-tools/"
+    },
+    {
+      "name": "JehadurRE.markdown-to-google-docs",
+      "registry": "vscode",
+      "version": "latest",
+      "description": "VS Code extension (md2gdocs) that converts Markdown to formatted Google Docs in one shortcut.",
+      "url": "https://marketplace.visualstudio.com/items?itemName=JehadurRE.markdown-to-google-docs"
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ReadingProgressBar } from "@/app/components/ReadingProgressBar";
 import { contentRepository } from "@/content";
+import { loadLocalBlogBlocks } from "@/lib/blog-markdown";
 import { formatPortfolioDate } from "@/lib/journey";
 import { canonicalUrl, socialMetadata } from "@/lib/seo";
 import {
@@ -32,7 +34,10 @@ export async function generateMetadata({
   if (!entry) notFound();
 
   const sourceUrl = getWritingSourceUrl(entry);
-  const canonical = sourceUrl ?? canonicalUrl(`/writing/${entry.slug}`);
+  const canonical =
+    entry.status === "published" && entry.localMarkdownFile
+      ? canonicalUrl(`/writing/${entry.slug}`)
+      : (sourceUrl ?? canonicalUrl(`/writing/${entry.slug}`));
   const title = `${entry.title} | Writing`;
 
   return {
@@ -66,18 +71,26 @@ export default async function WritingDetailPage({ params }: WritingDetailProps) 
   if (!entry) notFound();
 
   const sourceUrl = getWritingSourceUrl(entry);
-  const canonical = sourceUrl ?? canonicalUrl(`/writing/${entry.slug}`);
+  const localBlocks =
+    entry.status === "published" && entry.localMarkdownFile
+      ? loadLocalBlogBlocks(entry.localMarkdownFile)
+      : null;
+  const canonical =
+    localBlocks
+      ? canonicalUrl(`/writing/${entry.slug}`)
+      : (sourceUrl ?? canonicalUrl(`/writing/${entry.slug}`));
   const jsonLd = publishedWritingJsonLd(
     entry,
     contentRepository.profileFacts[0].name,
     canonical,
   );
-  const relatedEntries = sortWritingEntries(contentRepository.writing).filter(
-    (candidate) => candidate.slug !== entry.slug,
-  );
+  const relatedEntries = sortWritingEntries(contentRepository.writing)
+    .filter((candidate) => candidate.slug !== entry.slug)
+    .slice(0, 8);
 
   return (
     <article className={`${styles.detailPage} page-container`}>
+      <ReadingProgressBar />
       {jsonLd ? (
         <script
           dangerouslySetInnerHTML={{ __html: serializeWritingJsonLd(jsonLd) }}
@@ -91,11 +104,18 @@ export default async function WritingDetailPage({ params }: WritingDetailProps) 
 
       <header className={styles.detailHero}>
         <div>
-          <p className={styles.detailContext}>Writing record</p>
+          <p className={styles.detailContext}>
+            {entry.status === "published" && entry.sourceLabel
+              ? entry.sourceLabel
+              : "Writing record"}
+          </p>
           <h1>{entry.title}</h1>
         </div>
         <div>
-          <p className={styles.detailStatus}>{writingStatusLabels[entry.status]}</p>
+          <p className={styles.detailStatus}>
+            {writingStatusLabels[entry.status]}
+            {entry.readingTimeMinutes ? ` · ${entry.readingTimeMinutes} min read` : ""}
+          </p>
         </div>
       </header>
 
@@ -122,17 +142,57 @@ export default async function WritingDetailPage({ params }: WritingDetailProps) 
               <dd>{entry.topics.join(", ")}</dd>
             </div>
           </dl>
+
+          {localBlocks && localBlocks.length > 0 ? (
+            <div className={styles.articleBody}>
+              {localBlocks.map((block, index) => {
+                if (block.type === "heading") {
+                  return block.level === 3 ? (
+                    <h3 key={index}>{block.text}</h3>
+                  ) : (
+                    <h2 key={index}>{block.text}</h2>
+                  );
+                }
+                if (block.type === "code") {
+                  return (
+                    <pre className={styles.codeBlock} key={index}>
+                      <code data-language={block.language}>{block.code}</code>
+                    </pre>
+                  );
+                }
+                if (block.type === "list") {
+                  return (
+                    <ul key={index}>
+                      {block.items.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  );
+                }
+                if (block.type === "quote") {
+                  return <blockquote key={index}>{block.text}</blockquote>;
+                }
+                return <p key={index}>{block.text}</p>;
+              })}
+            </div>
+          ) : null}
         </div>
 
         <aside className={styles.sourcePanel} aria-labelledby="writing-source-title">
           <p className={styles.sourceLabel}>Source boundary</p>
           <h2 id="writing-source-title">
-            {sourceUrl ? "Read the complete article at its source" : "No published source yet"}
+            {localBlocks
+              ? "Authored directly in this portfolio"
+              : sourceUrl
+                ? "Read the complete article at its source"
+                : "No published source yet"}
           </h2>
           <p>
-            {sourceUrl
-              ? "This portfolio keeps only the verified summary and publication record. It does not reproduce or invent the article body."
-              : "This entry is not presented as published until a complete article and verified source are available."}
+            {localBlocks
+              ? "This full technical guide is stored in the repository under content/blog/ and rendered statically."
+              : sourceUrl
+                ? "This portfolio keeps only the verified summary and publication record. It does not reproduce or invent the article body."
+                : "This entry is not presented as published until a complete article and verified source are available."}
           </p>
           {sourceUrl ? (
             <>

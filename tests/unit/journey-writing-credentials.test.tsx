@@ -154,6 +154,9 @@ describe("writing routes", () => {
 
       const script = container.querySelector('script[type="application/ld+json"]');
       if (entry.status === "published") {
+        const expectedCanonical = entry.localMarkdownFile
+          ? siteUrl(`/writing/${entry.slug}`, { absolute: true })
+          : sourceUrl;
         const structuredData = JSON.parse(script?.textContent ?? "{}") as Record<
           string,
           unknown
@@ -164,7 +167,7 @@ describe("writing routes", () => {
           datePublished: entry.publicationDate,
           description: entry.summary,
           headline: entry.title,
-          url: sourceUrl,
+          url: expectedCanonical,
         });
       } else {
         expect(script).toBeNull();
@@ -190,12 +193,15 @@ describe("writing routes", () => {
 
     for (const { entry, metadata } of metadataEntries) {
       const sourceUrl = getWritingSourceUrl(entry);
+      const expectedCanonical =
+        entry.status === "published" && entry.localMarkdownFile
+          ? siteUrl(`/writing/${entry.slug}`, { absolute: true })
+          : (sourceUrl ?? siteUrl(`/writing/${entry.slug}`, { absolute: true }));
       expect(metadata).toMatchObject({
         title: `${entry.title} | Writing`,
         description: entry.summary,
         alternates: {
-          canonical:
-            sourceUrl ?? siteUrl(`/writing/${entry.slug}`, { absolute: true }),
+          canonical: expectedCanonical,
         },
       });
       expect(metadata.openGraph).toMatchObject({

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { contentRepository, type EvidenceLink } from "@/content";
+import { siteUrl } from "@/lib/site-url";
 import { EngagementLink } from "./EngagementLink";
+import { GithubActivityShowcase } from "./GithubActivityShowcase";
 import styles from "./SelectedWork.module.css";
 
 const previewLayouts = ["lead", "offset", "matrix", "dossier"] as const;
@@ -63,6 +65,7 @@ export function SelectedWorkSection() {
       return project?.featured ? [{ caseStudy, project }] : [];
     },
   );
+  const moreAuthoredCount = contentRepository.authoredProjects.length;
 
   return (
     <section
@@ -73,17 +76,26 @@ export function SelectedWorkSection() {
     >
       <div className="page-container">
         <div className={styles.sectionHeading}>
-          <h2 id="selected-work-title">Selected work</h2>
-          <p>
-            Four authored Case Studies, each grounded in public implementation
-            evidence and presented at its current level of maturity.
-          </p>
+          <div>
+            <h2 id="selected-work-title">Selected work</h2>
+            <p className={styles.headingLead}>
+              Four flagship Case Studies grounded in public implementation
+              evidence, backed by {moreAuthoredCount} authored projects across Bangla
+              tooling, native Rattle compilers, Flutter packages, and AI infrastructure.
+            </p>
+          </div>
+          <Link className={styles.catalogCta} href="/work">
+            Browse all {moreAuthoredCount} authored projects
+          </Link>
         </div>
 
         <div className={styles.workList}>
           {featuredCaseStudies.map(({ caseStudy, project }, index) => {
             const keyDecision = caseStudy.decisions[0];
             const layout = previewLayouts[index] ?? "lead";
+            const visualPreview = caseStudy.media.find(
+              (item) => item.kind === "screenshot" || item.kind === "diagram",
+            );
 
             return (
               <article
@@ -107,6 +119,23 @@ export function SelectedWorkSection() {
                   </p>
                   <h3>{project.title}</h3>
                   <p className={styles.projectSummary}>{project.summary}</p>
+
+                  {visualPreview &&
+                  (visualPreview.kind === "screenshot" ||
+                    visualPreview.kind === "diagram") ? (
+                    <figure className={styles.previewFigure}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        alt={visualPreview.alt}
+                        decoding="async"
+                        height={visualPreview.height}
+                        loading="lazy"
+                        src={siteUrl(visualPreview.src)}
+                        width={visualPreview.width}
+                      />
+                    </figure>
+                  ) : null}
+
                   <Link
                     className={styles.detailLink}
                     href={`/work/${project.slug}`}
@@ -161,6 +190,8 @@ export function SelectedWorkSection() {
             );
           })}
         </div>
+
+        <GithubActivityShowcase />
 
         <aside
           className={styles.catalogBoundary}

@@ -31,8 +31,8 @@ describe("initial content repository", () => {
     expect(profile?.headline).toContain("full-stack");
     expect(profile?.headline).toContain("machine-learning");
     expect(profile?.availability).toContain("Open to collaboration");
-    expect(profile?.remoteAvailability).toBe("Remote-work availability is not publicly stated.");
-    expect(profile?.opportunityStatus).toContain("employment availability is not publicly stated");
+    expect(profile?.remoteAvailability).toContain("Remote");
+    expect(profile?.opportunityStatus).toContain("Open to Work");
     expect(profile?.contactStatement).toContain("language, tooling, or research problem");
 
     const platforms = new Set(contentRepository.socialLinks.map(({ platform }) => platform));
@@ -80,11 +80,20 @@ describe("initial content repository", () => {
       ({ kind }) => kind === "credential",
     );
 
-    expect(contentRepository.credentials).toHaveLength(11);
+    expect(contentRepository.credentials.length).toBeGreaterThanOrEqual(25);
+    expect(
+      contentRepository.credentials.filter(({ source }) => source === "credly").length,
+    ).toBeGreaterThanOrEqual(14);
     expect(contentRepository.credentials.every(({ verification }) => verification)).toBe(true);
     expect(journeyCredentials.map(({ slug }) => slug)).toEqual(
       contentRepository.credentials.map(({ slug }) => slug),
     );
+    expect(
+      contentRepository.journeyEntries.filter(({ kind }) => kind === "experience").length,
+    ).toBeGreaterThan(0);
+    expect(
+      contentRepository.journeyEntries.filter(({ kind }) => kind === "education").length,
+    ).toBeGreaterThan(0);
   });
 
   it("links every published writing entry and journey claim to public evidence", () => {

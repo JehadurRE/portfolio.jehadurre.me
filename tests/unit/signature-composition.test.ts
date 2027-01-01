@@ -62,11 +62,10 @@ describe("procedural signature composition", () => {
     expect(compositionSource).toContain("<instancedMesh");
   });
 
-  it("loads the existing avatar with only the approved idle animation", () => {
+  it("loads the existing avatar with Idle by default and on-demand alternate poses without debug controls", () => {
     expect(avatarSource).toContain('/model/JehadurRE.glb');
     expect(avatarSource).toContain('/animations/Idle.fbx');
-    expect(avatarSource).not.toContain('/animations/Typing.fbx');
-    expect(avatarSource).not.toContain('/animations/Falling Idle.fbx');
+    expect(avatarSource).toContain("onDemandAnimations");
     expect(avatarSource).not.toContain("console.");
     expect(avatarSource).not.toContain("useControls");
   });

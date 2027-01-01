@@ -36,7 +36,7 @@ describe("evidence-linked capability matrix", () => {
           evidence.map(({ kind }) => kind),
         ),
       ),
-    ).toEqual(new Set(["project", "research", "writing"]));
+    ).toEqual(new Set(["project", "research", "writing", "credential"]));
   });
 
   it("fails with the capability and missing record identified", () => {
@@ -106,16 +106,17 @@ describe("evidence-linked capability matrix", () => {
     const journeyList = screen.getByRole("list", {
       name: "Chronological journey",
     });
-    const dates = [...container.querySelectorAll("time")].map((time) =>
-      time.getAttribute("datetime"),
-    );
+    const dates = [
+      ...container.querySelectorAll('time[data-role="start-date"]'),
+    ].map((time) => time.getAttribute("datetime"));
     const expectedDates = contentRepository.journeyEntries
       .map(({ startDate }) => startDate)
       .sort((left, right) => right.localeCompare(left));
 
     expect(dates).toEqual(expectedDates);
-    expect(within(journeyList).getAllByRole("listitem")).toHaveLength(
-      contentRepository.journeyEntries.length,
+    const directItems = [...journeyList.children].filter(
+      (element) => element.tagName === "LI",
     );
+    expect(directItems).toHaveLength(contentRepository.journeyEntries.length);
   });
 });

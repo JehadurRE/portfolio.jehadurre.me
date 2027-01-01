@@ -1,0 +1,343 @@
+.wrapper {
+  display: grid;
+  gap: var(--space-7);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.header h2 {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-title);
+  font-weight: 600;
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: var(--line-height-heading);
+}
+
+.subtitle {
+  max-inline-size: 62ch;
+  margin: var(--space-3) 0 0;
+  color: var(--color-ink-muted);
+}
+
+.credlyLink {
+  display: inline-flex;
+  min-block-size: var(--touch-target-min);
+  align-items: center;
+  padding: 0.55rem 1.05rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 999px;
+  color: var(--color-accent);
+  font-size: var(--font-size-small);
+  font-weight: 620;
+  text-decoration: none;
+}
+
+.credlyLink:hover {
+  color: var(--color-accent-contrast);
+  background: var(--color-accent);
+}
+
+.emptyMessage {
+  color: var(--color-ink-muted);
+}
+
+.subHeading {
+  margin: 0 0 var(--space-4);
+  font-family: var(--font-family-display);
+  font-size: clamp(1.25rem, 1.9vw, 1.65rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.badgeWallSection {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 24%, var(--color-border));
+  border-radius: 1.4rem;
+  background:
+    radial-gradient(
+      circle at 12% 14%,
+      color-mix(in srgb, var(--chrysanthemum-pollen) 10%, transparent) 0%,
+      transparent 48%
+    ),
+    var(--color-canvas);
+}
+
+.badgeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.badgeCard {
+  display: grid;
+  grid-template-columns: 5.25rem minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: var(--color-surface);
+  transition:
+    border-color var(--duration-fast) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
+}
+
+.badgeCard:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.badgeArtwork {
+  display: grid;
+  place-items: center;
+  inline-size: 5.25rem;
+  block-size: 5.25rem;
+  padding: 0.35rem;
+  border-radius: 0.85rem;
+  background: color-mix(in srgb, var(--color-surface-muted) 72%, transparent);
+}
+
+.badgeArtwork img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.badgeBody {
+  display: grid;
+  gap: 0.3rem;
+  min-inline-size: 0;
+}
+
+.badgeIssuer {
+  color: var(--color-verified);
+  font-size: 0.72rem;
+  font-weight: 650;
+}
+
+.badgeBody h4 {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 640;
+  line-height: 1.3;
+}
+
+.badgeDate {
+  color: var(--color-ink-muted);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+}
+
+.skillChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-block-start: 0.2rem;
+}
+
+.skillChips span {
+  padding: 0.14rem 0.45rem;
+  border-radius: 999px;
+  color: var(--color-ink-muted);
+  background: var(--color-surface-muted);
+  font-size: 0.68rem;
+  font-weight: 540;
+}
+
+.directorySection {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.directoryHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.directoryHeader .subHeading {
+  margin: 0;
+}
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.filterButton {
+  min-inline-size: var(--touch-target-min);
+  min-block-size: var(--touch-target-min);
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-ink-muted);
+  background: var(--color-surface);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 580;
+  cursor: pointer;
+}
+
+.filterButton:hover {
+  color: var(--color-ink);
+  border-color: var(--color-accent);
+}
+
+.filterButton[data-active="true"] {
+  border-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+  background: var(--color-accent);
+}
+
+.credentialList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.credentialCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  min-inline-size: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: var(--color-canvas);
+}
+
+.cardHeader,
+.cardFooter {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.issuerPill {
+  color: var(--color-accent);
+  font-size: 0.76rem;
+  font-weight: 650;
+}
+
+.gradeBadge {
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  color: var(--color-verified);
+  background: color-mix(in srgb, var(--color-verified) 14%, transparent);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 640;
+}
+
+.credentialCard h3 {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: 1.06rem;
+  font-weight: 610;
+  line-height: 1.28;
+}
+
+.cardDesc {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.credentialFacts {
+  margin: 0.25rem 0;
+  border-block-start: 1px solid var(--color-border);
+}
+
+.credentialFacts div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: 0.42rem;
+  border-block-end: 1px solid color-mix(in srgb, var(--color-border) 65%, transparent);
+  font-size: 0.8rem;
+}
+
+.credentialFacts dt {
+  color: var(--color-ink-muted);
+  font-weight: 560;
+}
+
+.credentialFacts dd {
+  margin: 0;
+  text-align: end;
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.76rem;
+  overflow-wrap: anywhere;
+}
+
+.verifyLink {
+  display: inline-flex;
+  min-block-size: var(--touch-target-min);
+  align-items: center;
+  color: var(--color-accent);
+  font-size: var(--font-size-small);
+  font-weight: 620;
+  text-underline-offset: 0.24em;
+}
+
+.externalNote {
+  font-size: 0.76em;
+  font-weight: 450;
+  color: var(--color-ink-muted);
+}
+
+.verificationUnavailable {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-size: var(--font-size-small);
+}
+
+.expandRow {
+  display: flex;
+  justify-content: center;
+}
+
+.expandButton {
+  padding: 0.65rem 1.35rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font: inherit;
+  font-size: var(--font-size-small);
+  font-weight: 610;
+  cursor: pointer;
+}
+
+.expandButton:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}

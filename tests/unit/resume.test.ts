@@ -15,7 +15,10 @@ describe("verified resume asset", () => {
     expect(generated).toEqual(checkedIn);
     expect(text).toContain("Jehadur Rahman Emran");
     expect(text).toContain("doi.org/10.1201/9781003485803-11");
-    expect(text).toContain("Remote-work and employment availability are not publicly stated");
+    expect(text).toContain("FE2023APR00005");
+    expect(text).toContain("Google Cloud Skill Badges");
+    expect(text).toContain("Ahsanullah University of Science and Technology");
+    expect(text).toContain("On-site / Hybrid / Remote");
     expect(text.toLowerCase()).not.toContain("multi-cloud technical certifications");
   });
 });

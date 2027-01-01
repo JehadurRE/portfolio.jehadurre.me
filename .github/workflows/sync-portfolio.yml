@@ -1,0 +1,105 @@
+name: Sync Live Portfolio Data
+
+on:
+  schedule:
+    # Runs automatically every 12 hours (00:15 and 12:15 UTC)
+    - cron: "15 */12 * * *"
+  workflow_dispatch:
+    inputs:
+      commit_mode:
+        description: "How to apply detected updates"
+        required: true
+        default: "direct-commit"
+        type: choice
+        options:
+          - direct-commit
+          - pull-request
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-portfolio-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Refresh GitHub, Credly, DEV.to & Package Registries
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.22.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Sync public APIs into live-snapshot.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: pnpm sync:data
+
+      - name: Check if snapshot changed
+        id: diff
+        run: |
+          if git diff --quiet content/generated/live-snapshot.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate, test, and build updated site before committing
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          NEXT_PUBLIC_BASE_PATH: /
+          NEXT_PUBLIC_SITE_URL: https://jehadurre.me
+        run: |
+          pnpm validate:content
+          pnpm typecheck
+          pnpm lint
+          pnpm test:unit
+          pnpm test:property
+          pnpm build
+          pnpm verify:output
+
+      - name: Commit and push updated snapshot directly to main
+        if: steps.diff.outputs.changed == 'true' && (github.event_name != 'workflow_dispatch' || inputs.commit_mode == 'direct-commit')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/generated/live-snapshot.json
+          git commit -m "chore(data): sync live GitHub, Credly, DEV.to, and package snapshot"
+          git push origin HEAD:main
+
+      - name: Open pull request with updated snapshot
+        if: steps.diff.outputs.changed == 'true' && github.event_name == 'workflow_dispatch' && inputs.commit_mode == 'pull-request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="chore/sync-portfolio-$(date -u +%Y%m%d-%H%M)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add content/generated/live-snapshot.json
+          git commit -m "chore(data): sync live GitHub, Credly, DEV.to, and package snapshot"
+          git push -u origin "$BRANCH"
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "chore(data): sync live portfolio snapshot" \
+            --body "Automated refresh of GitHub repositories/contributions, Credly digital badges, DEV Community articles, and npm/pub.dev/PyPI packages. All validation, test, and static export checks passed."
